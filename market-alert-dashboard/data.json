@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30 20:10",
+ "generated_at": "2026-12-01 07:20",
  "as_of": "2026-11-30",
  "next_session": "2026-12-01",
  "warning": [
@@ -12,7 +12,7 @@
    "act_date": "2026-11-27",
    "design_date": "2026-11-30",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 4005.0,
    "price_ok": true,
    "last_date": "2026-11-30",
    "stale": false,
@@ -293,7 +293,7 @@
    "act_date": "2026-11-25",
    "design_date": "2026-11-26",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 7360.0,
    "price_ok": true,
    "last_date": "2026-11-30",
    "stale": false,
@@ -572,7 +572,7 @@
    "act_date": "2026-11-24",
    "design_date": "2026-11-25",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 14450.0,
    "price_ok": true,
    "last_date": "2026-11-30",
    "stale": false,
@@ -857,7 +857,7 @@
    "act_date": "2026-11-24",
    "design_date": "2026-11-25",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 2475.0,
    "price_ok": true,
    "last_date": "2026-11-30",
    "stale": false,
@@ -1148,7 +1148,7 @@
    "act_date": "2026-11-19",
    "design_date": "2026-11-20",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 4870.0,
    "price_ok": true,
    "last_date": "2026-11-30",
    "stale": false,
@@ -1420,267 +1420,6 @@
   },
   {
    "tier": "warning",
-   "code": "301300",
-   "name": "바이브컴퍼니",
-   "market": "코스닥",
-   "reason": null,
-   "act_date": "2026-11-16",
-   "design_date": "2026-11-17",
-   "free_date": null,
-   "ref_price": null,
-   "price_ok": true,
-   "last_date": "2026-11-30",
-   "stale": false,
-   "halted_sessions": 0,
-   "halted": false,
-   "group": {
-    "key": "A",
-    "label": "급등형",
-    "th5": 0.6,
-    "th15": 1.0,
-    "note": "초단기·단기·중장기급등 / 투자주의종목 반복지정",
-    "group": "A",
-    "reason": "단기급등",
-    "confidence": "high",
-    "caution_days_15": 1
-   },
-   "sessions_since_design": 10,
-   "judge_start": {
-    "date": "2026-11-30",
-    "remaining_sessions": 0,
-    "projected": false,
-    "reached": true,
-    "earliest_release": "2026-12-01"
-   },
-   "latest": {
-    "close": 2120,
-    "r5": 0.14224137931034475,
-    "r15": 0.49506346967559933,
-    "base5": 1856,
-    "base15": 1418,
-    "high15_price": 2640,
-    "window": 15,
-    "cond": {
-     "surge5": false,
-     "surge15": false,
-     "high15": false
-    },
-    "hit": [],
-    "releasable": true,
-    "partial": false,
-    "date": "2026-11-30",
-    "chg_pct": 0.044334975369458185
-   },
-   "release_line": {
-    "caps": {
-     "surge5": 3187,
-     "surge15": 2838,
-     "high15": 2640
-    },
-    "binding": "high15",
-    "max_close": 2635,
-    "cap": 2640
-   },
-   "base_prev": {
-    "date": "2026-11-16",
-    "close": 2640
-   },
-   "halt": {
-    "trigger": 2845,
-    "ratio": 0.4,
-    "gap_pct": 0.34198113207547176
-   },
-   "since_design_pct": -0.19696969696969702,
-   "next_session": "2026-12-01",
-   "confirmed_release": "2026-12-01",
-   "status": "release_confirmed",
-   "expected_release_date": "2026-12-01",
-   "blockers": [],
-   "spark": [
-    {
-     "d": "2026-09-23",
-     "c": 1599
-    },
-    {
-     "d": "2026-09-28",
-     "c": 1580
-    },
-    {
-     "d": "2026-09-29",
-     "c": 1525
-    },
-    {
-     "d": "2026-09-30",
-     "c": 1547
-    },
-    {
-     "d": "2026-10-01",
-     "c": 1559
-    },
-    {
-     "d": "2026-10-02",
-     "c": 1591
-    },
-    {
-     "d": "2026-10-06",
-     "c": 1680
-    },
-    {
-     "d": "2026-10-07",
-     "c": 1722
-    },
-    {
-     "d": "2026-10-08",
-     "c": 1777
-    },
-    {
-     "d": "2026-10-12",
-     "c": 1680
-    },
-    {
-     "d": "2026-10-13",
-     "c": 1639
-    },
-    {
-     "d": "2026-10-14",
-     "c": 1699
-    },
-    {
-     "d": "2026-10-15",
-     "c": 1657
-    },
-    {
-     "d": "2026-10-16",
-     "c": 1644
-    },
-    {
-     "d": "2026-10-19",
-     "c": 1590
-    },
-    {
-     "d": "2026-10-20",
-     "c": 1626
-    },
-    {
-     "d": "2026-10-21",
-     "c": 1729
-    },
-    {
-     "d": "2026-10-22",
-     "c": 1670
-    },
-    {
-     "d": "2026-10-23",
-     "c": 1681
-    },
-    {
-     "d": "2026-10-26",
-     "c": 1535
-    },
-    {
-     "d": "2026-10-27",
-     "c": 1448
-    },
-    {
-     "d": "2026-10-28",
-     "c": 1525
-    },
-    {
-     "d": "2026-10-29",
-     "c": 1462
-    },
-    {
-     "d": "2026-10-30",
-     "c": 1463
-    },
-    {
-     "d": "2026-11-02",
-     "c": 1497
-    },
-    {
-     "d": "2026-11-03",
-     "c": 1469
-    },
-    {
-     "d": "2026-11-04",
-     "c": 1568
-    },
-    {
-     "d": "2026-11-05",
-     "c": 1533
-    },
-    {
-     "d": "2026-11-06",
-     "c": 1497
-    },
-    {
-     "d": "2026-11-09",
-     "c": 1418
-    },
-    {
-     "d": "2026-11-10",
-     "c": 1419
-    },
-    {
-     "d": "2026-11-11",
-     "c": 1419
-    },
-    {
-     "d": "2026-11-12",
-     "c": 1907
-    },
-    {
-     "d": "2026-11-13",
-     "c": 2365
-    },
-    {
-     "d": "2026-11-16",
-     "c": 2640
-    },
-    {
-     "d": "2026-11-17",
-     "c": 2300
-    },
-    {
-     "d": "2026-11-18",
-     "c": 2060
-    },
-    {
-     "d": "2026-11-19",
-     "c": 2035
-    },
-    {
-     "d": "2026-11-20",
-     "c": 2030
-    },
-    {
-     "d": "2026-11-23",
-     "c": 1856
-    },
-    {
-     "d": "2026-11-24",
-     "c": 1992
-    },
-    {
-     "d": "2026-11-25",
-     "c": 1932
-    },
-    {
-     "d": "2026-11-26",
-     "c": 1959
-    },
-    {
-     "d": "2026-11-27",
-     "c": 2030
-    },
-    {
-     "d": "2026-11-30",
-     "c": 2120
-    }
-   ]
-  },
-  {
-   "tier": "warning",
    "code": "012340",
    "name": "뉴인텍",
    "market": "코스닥",
@@ -1688,7 +1427,7 @@
    "act_date": "2026-10-19",
    "design_date": "2026-10-20",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 544.0,
    "price_ok": true,
    "last_date": "2026-10-22",
    "stale": true,
@@ -1967,7 +1706,7 @@
    "act_date": "2026-10-15",
    "design_date": "2026-10-16",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 171.0,
    "price_ok": true,
    "last_date": "2026-10-23",
    "stale": true,
@@ -2246,7 +1985,7 @@
    "act_date": "2026-10-13",
    "design_date": "2026-10-14",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 301.0,
    "price_ok": true,
    "last_date": "2026-10-22",
    "stale": true,
@@ -2525,7 +2264,7 @@
    "act_date": "2026-08-10",
    "design_date": "2026-08-11",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 1622.0,
    "price_ok": true,
    "last_date": "2026-08-19",
    "stale": true,
@@ -2808,7 +2547,7 @@
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "free_date": null,
-    "ref_price": null,
+    "ref_price": 31600.0,
     "spark": [
      {
       "d": "2026-09-23",
@@ -3001,7 +2740,7 @@
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "free_date": null,
-    "ref_price": null,
+    "ref_price": 8860.0,
     "spark": [
      {
       "d": "2026-09-23",
@@ -3198,7 +2937,7 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 21350.0,
    "latest": {
     "date": "2026-11-30",
     "close": 21550,
@@ -3403,7 +3142,7 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 6990.0,
    "latest": {
     "date": "2026-11-30",
     "close": 6980,
@@ -3608,7 +3347,7 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 16280.0,
    "latest": {
     "date": "2026-11-30",
     "close": 16450,
@@ -3813,7 +3552,7 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 305.0,
    "latest": {
     "date": "2026-11-30",
     "close": 305,
@@ -4018,7 +3757,7 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 48200.0,
    "latest": {
     "date": "2026-11-30",
     "close": 48100,
@@ -4223,7 +3962,7 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 7030.0,
    "latest": {
     "date": "2026-11-30",
     "close": 7220,
@@ -4428,7 +4167,7 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 6600.0,
    "latest": {
     "date": "2026-11-30",
     "close": 6630,
@@ -4633,7 +4372,7 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 21400.0,
    "latest": {
     "date": "2026-11-30",
     "close": 21400,
@@ -4838,7 +4577,7 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 1248.0,
    "latest": {
     "date": "2026-11-30",
     "close": 1248,
@@ -5043,7 +4782,7 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 153800.0,
    "latest": {
     "date": "2026-11-30",
     "close": 153900,
@@ -5248,7 +4987,7 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 4880.0,
    "latest": {
     "date": "2026-11-30",
     "close": 4885,
@@ -5453,7 +5192,7 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 9750.0,
    "latest": {
     "date": "2026-11-30",
     "close": 9770,
@@ -5658,7 +5397,7 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 63200.0,
    "latest": {
     "date": "2026-11-30",
     "close": 63400,
@@ -5863,7 +5602,7 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 24150.0,
    "latest": {
     "date": "2026-11-30",
     "close": 24150,
@@ -6068,7 +5807,7 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 4100.0,
    "latest": {
     "date": "2026-11-30",
     "close": 4115,
@@ -6273,7 +6012,7 @@
    "act_date": "2026-11-27",
    "design_date": "2026-11-30",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 8420.0,
    "latest": {
     "date": "2026-11-30",
     "close": 8730,
@@ -6478,7 +6217,7 @@
    "act_date": "2026-11-27",
    "design_date": "2026-11-30",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 178000.0,
    "latest": {
     "date": "2026-11-30",
     "close": 177100,
@@ -6683,7 +6422,7 @@
    "act_date": "2026-11-27",
    "design_date": "2026-11-30",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 19650.0,
    "latest": {
     "date": "2026-11-30",
     "close": 19790,
@@ -6888,7 +6627,7 @@
    "act_date": "2026-11-27",
    "design_date": "2026-11-30",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 8860.0,
    "latest": {
     "date": "2026-11-30",
     "close": 9230,
@@ -7093,7 +6832,7 @@
    "act_date": "2026-11-27",
    "design_date": "2026-11-30",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 62600.0,
    "latest": {
     "date": "2026-11-30",
     "close": 62800,
@@ -7298,7 +7037,7 @@
    "act_date": "2026-11-27",
    "design_date": "2026-11-30",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 31600.0,
    "latest": {
     "date": "2026-11-30",
     "close": 31850,
@@ -7503,7 +7242,7 @@
    "act_date": "2026-11-27",
    "design_date": "2026-11-30",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 5820.0,
    "latest": {
     "date": "2026-11-30",
     "close": 5870,
@@ -7708,7 +7447,7 @@
    "act_date": "2026-11-25",
    "design_date": "2026-11-26",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 2280.0,
    "latest": {
     "date": "2026-11-30",
     "close": 2295,
@@ -7913,7 +7652,7 @@
    "act_date": "2026-11-24",
    "design_date": "2026-11-25",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 7010.0,
    "latest": {
     "date": "2026-11-30",
     "close": 7050,
@@ -8118,7 +7857,7 @@
    "act_date": "2026-11-20",
    "design_date": "2026-11-23",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 2240.0,
    "latest": {
     "date": "2026-11-30",
     "close": 2265,
@@ -8323,7 +8062,7 @@
    "act_date": "2026-11-17",
    "design_date": "2026-11-18",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 26000.0,
    "latest": {
     "date": "2026-11-30",
     "close": 25800,
@@ -8528,7 +8267,7 @@
    "act_date": "2026-11-16",
    "design_date": "2026-11-17",
    "free_date": null,
-   "ref_price": null,
+   "ref_price": 905.0,
    "latest": {
     "date": "2026-11-30",
     "close": 905,
@@ -8735,7 +8474,7 @@
     "code": "056730",
     "name": "CNT85",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 650.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -8747,7 +8486,7 @@
     "code": "060720",
     "name": "KH바텍",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 16280.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -8760,7 +8499,7 @@
     "code": "073490",
     "name": "LIG아큐버",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 48200.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -8773,7 +8512,7 @@
     "code": "474610",
     "name": "RF시스템즈",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 7830.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -8785,7 +8524,7 @@
     "code": "042510",
     "name": "라온시큐어",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 21350.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -8797,7 +8536,7 @@
     "code": "195990",
     "name": "루트K",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 1248.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -8809,7 +8548,7 @@
     "code": "301300",
     "name": "바이브컴퍼니",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 2120.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -8821,7 +8560,7 @@
     "code": "382900",
     "name": "범한퓨얼셀",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 18930.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -8833,7 +8572,7 @@
     "code": "310210",
     "name": "보로노이",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 153800.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -8845,7 +8584,7 @@
     "code": "001000",
     "name": "신라섬유",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 2140.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -8857,7 +8596,7 @@
     "code": "036710",
     "name": "심텍홀딩스",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 6980.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -8869,7 +8608,7 @@
     "code": "475400",
     "name": "씨메스로보틱스",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 24150.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -8881,7 +8620,7 @@
     "code": "388210",
     "name": "씨엠티엑스",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 41700.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -8894,7 +8633,7 @@
     "code": "212710",
     "name": "아이에스티이",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 3860.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -8906,7 +8645,7 @@
     "code": "084850",
     "name": "아이티엠반도체",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 7030.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -8918,7 +8657,7 @@
     "code": "158430",
     "name": "아톤",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 6600.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -8930,7 +8669,7 @@
     "code": "317830",
     "name": "에스피시스템스",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 4880.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -8942,7 +8681,7 @@
     "code": "397030",
     "name": "에이프릴바이오",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 16070.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -8954,7 +8693,7 @@
     "code": "230240",
     "name": "에치에프알",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 11280.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -8966,7 +8705,7 @@
     "code": "226590",
     "name": "엠디바이스",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 8930.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -8978,7 +8717,7 @@
     "code": "046970",
     "name": "우리로",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 6990.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -8991,7 +8730,7 @@
     "code": "127120",
     "name": "제이에스링크",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 18250.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -9003,7 +8742,7 @@
     "code": "389030",
     "name": "지니너스",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 1530.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -9015,7 +8754,7 @@
     "code": "358570",
     "name": "지아이이노베이션",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 9750.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -9028,7 +8767,7 @@
     "code": "0082N0",
     "name": "카나프테라퓨틱스",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 9320.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -9040,7 +8779,7 @@
     "code": "487400",
     "name": "케이앤에스아이앤씨",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 4100.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -9052,7 +8791,7 @@
     "code": "070300",
     "name": "퀀텀레일",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 305.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -9065,7 +8804,7 @@
     "code": "494120",
     "name": "큐리오시스",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 13630.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -9077,7 +8816,7 @@
     "code": "160190",
     "name": "하이젠알앤엠",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 21400.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -9089,7 +8828,7 @@
     "code": "448900",
     "name": "한국피아이엠",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 63200.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -9101,7 +8840,7 @@
     "code": "353190",
     "name": "휴럼",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 1545.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -9113,7 +8852,7 @@
     "code": "00680K",
     "name": "미래에셋증권2우B",
     "market": "코스피",
-    "ref_price": null,
+    "ref_price": 8850.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -9125,7 +8864,7 @@
     "code": "006805",
     "name": "미래에셋증권우",
     "market": "코스피",
-    "ref_price": null,
+    "ref_price": 9510.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -9137,7 +8876,7 @@
     "code": "012160",
     "name": "영흥",
     "market": "코스피",
-    "ref_price": null,
+    "ref_price": 1904.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -9150,7 +8889,7 @@
     "code": "033250",
     "name": "체시스",
     "market": "코스피",
-    "ref_price": null,
+    "ref_price": 5050.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -9162,7 +8901,7 @@
     "code": "57M681",
     "name": "한국M681KOSPI200풋",
     "market": "코스피",
-    "ref_price": null,
+    "ref_price": 70.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "ELW"
@@ -9174,7 +8913,7 @@
     "code": "57MAFQ",
     "name": "한국MAFQKOSPI200콜",
     "market": "코스피",
-    "ref_price": null,
+    "ref_price": 70.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "ELW"
@@ -9186,7 +8925,7 @@
     "code": "57MAMK",
     "name": "한국MAMK삼성전자콜",
     "market": "코스피",
-    "ref_price": null,
+    "ref_price": 30.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "ELW"
@@ -9198,7 +8937,7 @@
     "code": "57MJ25",
     "name": "한국MJ25삼성전자콜",
     "market": "코스피",
-    "ref_price": null,
+    "ref_price": 230.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "ELW"
@@ -9210,7 +8949,7 @@
     "code": "003680",
     "name": "한성기업",
     "market": "코스피",
-    "ref_price": null,
+    "ref_price": 4240.0,
     "act_date": "2026-11-30",
     "design_date": "2026-12-01",
     "kind": "주권"
@@ -9228,7 +8967,7 @@
     "code": "026910",
     "name": "광진실업",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 1494.0,
     "days": 6,
     "last_date": "2026-11-23",
     "reasons": {
@@ -9245,7 +8984,7 @@
     "code": "224060",
     "name": "더코디",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 1431.0,
     "days": 6,
     "last_date": "2026-11-30",
     "reasons": {
@@ -9262,7 +9001,7 @@
     "code": "096870",
     "name": "엘디티",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 1700.0,
     "days": 6,
     "last_date": "2026-11-30",
     "reasons": {
@@ -9279,7 +9018,7 @@
     "code": "450520",
     "name": "인스웨이브",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 2240.0,
     "days": 6,
     "last_date": "2026-11-25",
     "reasons": {
@@ -9296,7 +9035,7 @@
     "code": "900270",
     "name": "헝셩그룹",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 1125.0,
     "days": 6,
     "last_date": "2026-11-26",
     "reasons": {
@@ -9312,7 +9051,7 @@
     "code": "056730",
     "name": "CNT85",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 650.0,
     "days": 5,
     "last_date": "2026-12-01",
     "reasons": {
@@ -9328,7 +9067,7 @@
     "code": "179530",
     "name": "애드바이오텍",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 923.0,
     "days": 5,
     "last_date": "2026-11-23",
     "reasons": {
@@ -9345,7 +9084,7 @@
     "code": "191410",
     "name": "육일씨엔에쓰",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 2840.0,
     "days": 5,
     "last_date": "2026-11-30",
     "reasons": {
@@ -9362,7 +9101,7 @@
     "code": "033250",
     "name": "체시스",
     "market": "코스피",
-    "ref_price": null,
+    "ref_price": 5050.0,
     "days": 5,
     "last_date": "2026-12-01",
     "reasons": {
@@ -9379,7 +9118,7 @@
     "code": "009140",
     "name": "케이아이이",
     "market": "코스피",
-    "ref_price": null,
+    "ref_price": 8220.0,
     "days": 5,
     "last_date": "2026-11-26",
     "reasons": {
@@ -9397,7 +9136,7 @@
     "code": "418620",
     "name": "E8",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 1620.0,
     "days": 4,
     "last_date": "2026-11-25",
     "reasons": {
@@ -9410,7 +9149,7 @@
     "code": "223250",
     "name": "드림씨아이에스",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 3910.0,
     "days": 4,
     "last_date": "2026-11-25",
     "reasons": {
@@ -9423,7 +9162,7 @@
     "code": "054090",
     "name": "삼진엘앤디",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 689.0,
     "days": 4,
     "last_date": "2026-11-27",
     "reasons": {
@@ -9436,7 +9175,7 @@
     "code": "036710",
     "name": "심텍홀딩스",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 6980.0,
     "days": 4,
     "last_date": "2026-12-01",
     "reasons": {
@@ -9449,7 +9188,7 @@
     "code": "0015N0",
     "name": "아로마티카",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 8420.0,
     "days": 4,
     "last_date": "2026-11-30",
     "reasons": {
@@ -9462,7 +9201,7 @@
     "code": "069510",
     "name": "에스텍",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 26000.0,
     "days": 4,
     "last_date": "2026-11-18",
     "reasons": {
@@ -9476,7 +9215,7 @@
     "code": "389030",
     "name": "지니너스",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 1530.0,
     "days": 4,
     "last_date": "2026-12-01",
     "reasons": {
@@ -9488,7 +9227,7 @@
     "code": "487400",
     "name": "케이앤에스아이앤씨",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 4100.0,
     "days": 4,
     "last_date": "2026-12-01",
     "reasons": {
@@ -9501,7 +9240,7 @@
     "code": "353190",
     "name": "휴럼",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 1545.0,
     "days": 4,
     "last_date": "2026-12-01",
     "reasons": {
@@ -9514,7 +9253,7 @@
     "code": "0099X0",
     "name": "IBKS제25호스팩",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 1710.0,
     "days": 3,
     "last_date": "2026-11-30",
     "reasons": {
@@ -9526,7 +9265,7 @@
     "code": "061970",
     "name": "LB세미콘",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 1930.0,
     "days": 3,
     "last_date": "2026-11-24",
     "reasons": {
@@ -9538,7 +9277,7 @@
     "code": "073490",
     "name": "LIG아큐버",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 48200.0,
     "days": 3,
     "last_date": "2026-12-01",
     "reasons": {
@@ -9552,7 +9291,7 @@
     "code": "123010",
     "name": "MSDI",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 2550.0,
     "days": 3,
     "last_date": "2026-11-25",
     "reasons": {
@@ -9564,7 +9303,7 @@
     "code": "069260",
     "name": "TKG휴켐스",
     "market": "코스피",
-    "ref_price": null,
+    "ref_price": 11090.0,
     "days": 3,
     "last_date": "2026-11-18",
     "reasons": {
@@ -9577,7 +9316,7 @@
     "code": "186230",
     "name": "그린플러스",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 3955.0,
     "days": 3,
     "last_date": "2026-11-23",
     "reasons": {
@@ -9590,7 +9329,7 @@
     "code": "002995",
     "name": "금호건설우",
     "market": "코스피",
-    "ref_price": null,
+    "ref_price": 18360.0,
     "days": 3,
     "last_date": "2026-11-16",
     "reasons": {
@@ -9603,7 +9342,7 @@
     "code": "092790",
     "name": "넥스틸",
     "market": "코스피",
-    "ref_price": null,
+    "ref_price": 7830.0,
     "days": 3,
     "last_date": "2026-11-18",
     "reasons": {
@@ -9616,7 +9355,7 @@
     "code": "340360",
     "name": "다보링크",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 321.0,
     "days": 3,
     "last_date": "2026-11-24",
     "reasons": {
@@ -9628,7 +9367,7 @@
     "code": "195990",
     "name": "루트K",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 1248.0,
     "days": 3,
     "last_date": "2026-12-01",
     "reasons": {
@@ -9642,7 +9381,7 @@
     "code": "025560",
     "name": "미래산업",
     "market": "코스피",
-    "ref_price": null,
+    "ref_price": 5970.0,
     "days": 3,
     "last_date": "2026-11-19",
     "reasons": {
@@ -9654,7 +9393,7 @@
     "code": "001000",
     "name": "신라섬유",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 2140.0,
     "days": 3,
     "last_date": "2026-12-01",
     "reasons": {
@@ -9667,7 +9406,7 @@
     "code": "208640",
     "name": "썸에이지",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 2475.0,
     "days": 3,
     "last_date": "2026-11-24",
     "reasons": {
@@ -9681,7 +9420,7 @@
     "code": "460470",
     "name": "아이빔테크놀로지",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 1665.0,
     "days": 3,
     "last_date": "2026-11-23",
     "reasons": {
@@ -9693,7 +9432,7 @@
     "code": "059100",
     "name": "아이컴포넌트",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 4610.0,
     "days": 3,
     "last_date": "2026-11-19",
     "reasons": {
@@ -9705,7 +9444,7 @@
     "code": "128540",
     "name": "에코캡",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 1095.0,
     "days": 3,
     "last_date": "2026-11-26",
     "reasons": {
@@ -9718,7 +9457,7 @@
     "code": "156100",
     "name": "엘앤케이바이오",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 5150.0,
     "days": 3,
     "last_date": "2026-11-30",
     "reasons": {
@@ -9730,7 +9469,7 @@
     "code": "179900",
     "name": "유티아이",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 2250.0,
     "days": 3,
     "last_date": "2026-11-23",
     "reasons": {
@@ -9742,7 +9481,7 @@
     "code": "115610",
     "name": "이미지스",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 1004.0,
     "days": 3,
     "last_date": "2026-11-26",
     "reasons": {
@@ -9754,7 +9493,7 @@
     "code": "060230",
     "name": "제이케이시냅스",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 768.0,
     "days": 3,
     "last_date": "2026-11-26",
     "reasons": {
@@ -9766,7 +9505,7 @@
     "code": "089790",
     "name": "제이티",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 3870.0,
     "days": 3,
     "last_date": "2026-11-19",
     "reasons": {
@@ -9778,7 +9517,7 @@
     "code": "010640",
     "name": "진양폴리",
     "market": "코스피",
-    "ref_price": null,
+    "ref_price": 4215.0,
     "days": 3,
     "last_date": "2026-11-19",
     "reasons": {
@@ -9790,7 +9529,7 @@
     "code": "055490",
     "name": "테이팩스",
     "market": "코스피",
-    "ref_price": null,
+    "ref_price": 18340.0,
     "days": 3,
     "last_date": "2026-11-19",
     "reasons": {
@@ -9802,7 +9541,7 @@
     "code": "0053F0",
     "name": "티앤이코리아",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 15330.0,
     "days": 3,
     "last_date": "2026-11-26",
     "reasons": {
@@ -9814,7 +9553,7 @@
     "code": "091440",
     "name": "한울소재과학",
     "market": "코스닥",
-    "ref_price": null,
+    "ref_price": 1601.0,
     "days": 3,
     "last_date": "2026-11-18",
     "reasons": {
@@ -9827,6 +9566,18 @@
  "released": [
   {
    "tier": "warning",
+   "code": "301300",
+   "name": "바이브컴퍼니",
+   "market": "코스닥",
+   "reason": null,
+   "act_date": "2026-11-16",
+   "design_date": "2026-11-17",
+   "free_date": "2026-12-01",
+   "ref_price": 2120.0,
+   "held_sessions": null
+  },
+  {
+   "tier": "warning",
    "code": "18064K",
    "name": "한진칼우",
    "market": "코스피",
@@ -9834,7 +9585,7 @@
    "act_date": "2026-11-05",
    "design_date": "2026-11-06",
    "free_date": "2026-11-30",
-   "ref_price": null,
+   "ref_price": 111400.0,
    "held_sessions": 16
   },
   {
@@ -9846,7 +9597,7 @@
    "act_date": "2026-11-09",
    "design_date": "2026-11-10",
    "free_date": "2026-11-26",
-   "ref_price": null,
+   "ref_price": 5560.0,
    "held_sessions": 12
   },
   {
@@ -9858,7 +9609,7 @@
    "act_date": "2026-11-11",
    "design_date": "2026-11-12",
    "free_date": "2026-11-26",
-   "ref_price": null,
+   "ref_price": 63400.0,
    "held_sessions": 10
   },
   {
@@ -9870,7 +9621,7 @@
    "act_date": "2026-11-11",
    "design_date": "2026-11-12",
    "free_date": "2026-11-26",
-   "ref_price": null,
+   "ref_price": 1657.0,
    "held_sessions": 10
   },
   {
@@ -9882,7 +9633,7 @@
    "act_date": "2026-11-09",
    "design_date": "2026-11-10",
    "free_date": "2026-11-24",
-   "ref_price": null,
+   "ref_price": 3700.0,
    "held_sessions": 10
   },
   {
@@ -9894,7 +9645,7 @@
    "act_date": "2026-11-09",
    "design_date": "2026-11-10",
    "free_date": "2026-11-24",
-   "ref_price": null,
+   "ref_price": 1525.0,
    "held_sessions": 10
   },
   {
@@ -9906,7 +9657,7 @@
    "act_date": "2026-11-06",
    "design_date": "2026-11-09",
    "free_date": "2026-11-23",
-   "ref_price": null,
+   "ref_price": 2660.0,
    "held_sessions": 10
   },
   {
@@ -9918,7 +9669,7 @@
    "act_date": "2026-11-04",
    "design_date": "2026-11-05",
    "free_date": "2026-11-20",
-   "ref_price": null,
+   "ref_price": 4485.0,
    "held_sessions": 11
   },
   {
@@ -9930,7 +9681,7 @@
    "act_date": "2026-10-26",
    "design_date": "2026-10-27",
    "free_date": "2026-11-10",
-   "ref_price": null,
+   "ref_price": 1487.0,
    "held_sessions": 10
   },
   {
@@ -9942,7 +9693,7 @@
    "act_date": "2026-10-23",
    "design_date": "2026-10-26",
    "free_date": "2026-11-09",
-   "ref_price": null,
+   "ref_price": 35700.0,
    "held_sessions": 10
   },
   {
@@ -9954,7 +9705,7 @@
    "act_date": "2026-10-23",
    "design_date": "2026-10-26",
    "free_date": "2026-11-09",
-   "ref_price": null,
+   "ref_price": 4400.0,
    "held_sessions": 10
   },
   {
@@ -9966,7 +9717,7 @@
    "act_date": "2026-10-13",
    "design_date": "2026-10-14",
    "free_date": "2026-11-02",
-   "ref_price": null,
+   "ref_price": 1657.0,
    "held_sessions": 13
   },
   {
@@ -9978,7 +9729,7 @@
    "act_date": "2026-10-15",
    "design_date": "2026-10-16",
    "free_date": "2026-10-30",
-   "ref_price": null,
+   "ref_price": 2130.0,
    "held_sessions": 10
   },
   {
@@ -9990,7 +9741,7 @@
    "act_date": "2026-10-15",
    "design_date": "2026-10-16",
    "free_date": "2026-10-30",
-   "ref_price": null,
+   "ref_price": 1442.0,
    "held_sessions": 10
   },
   {
@@ -10002,7 +9753,7 @@
    "act_date": "2026-10-08",
    "design_date": "2026-10-12",
    "free_date": "2026-10-29",
-   "ref_price": null,
+   "ref_price": 3270.0,
    "held_sessions": 13
   },
   {
@@ -10014,7 +9765,7 @@
    "act_date": "2026-10-13",
    "design_date": "2026-10-14",
    "free_date": "2026-10-29",
-   "ref_price": null,
+   "ref_price": 1543.0,
    "held_sessions": 11
   },
   {
@@ -10026,7 +9777,7 @@
    "act_date": "2026-10-14",
    "design_date": "2026-10-15",
    "free_date": "2026-10-29",
-   "ref_price": null,
+   "ref_price": 196300.0,
    "held_sessions": 10
   },
   {
@@ -10038,7 +9789,7 @@
    "act_date": "2026-10-13",
    "design_date": "2026-10-14",
    "free_date": "2026-10-28",
-   "ref_price": null,
+   "ref_price": 523.0,
    "held_sessions": 10
   },
   {
@@ -10050,7 +9801,7 @@
    "act_date": "2026-10-13",
    "design_date": "2026-10-14",
    "free_date": "2026-10-28",
-   "ref_price": null,
+   "ref_price": 6070.0,
    "held_sessions": 10
   },
   {
@@ -10062,7 +9813,7 @@
    "act_date": "2026-10-13",
    "design_date": "2026-10-14",
    "free_date": "2026-10-28",
-   "ref_price": null,
+   "ref_price": 61900.0,
    "held_sessions": 10
   },
   {
@@ -10074,7 +9825,7 @@
    "act_date": "2026-10-12",
    "design_date": "2026-10-13",
    "free_date": "2026-10-27",
-   "ref_price": null,
+   "ref_price": 36200.0,
    "held_sessions": 10
   },
   {
@@ -10086,7 +9837,7 @@
    "act_date": "2026-10-12",
    "design_date": "2026-10-13",
    "free_date": "2026-10-27",
-   "ref_price": null,
+   "ref_price": 1997.0,
    "held_sessions": 10
   },
   {
@@ -10098,7 +9849,7 @@
    "act_date": "2026-09-29",
    "design_date": "2026-09-30",
    "free_date": "2026-10-26",
-   "ref_price": null,
+   "ref_price": 3520.0,
    "held_sessions": 16
   },
   {
@@ -10110,7 +9861,7 @@
    "act_date": "2026-10-06",
    "design_date": "2026-10-07",
    "free_date": "2026-10-22",
-   "ref_price": null,
+   "ref_price": 25850.0,
    "held_sessions": 10
   },
   {
@@ -10122,7 +9873,7 @@
    "act_date": "2026-10-06",
    "design_date": "2026-10-07",
    "free_date": "2026-10-22",
-   "ref_price": null,
+   "ref_price": 1090.0,
    "held_sessions": 10
   },
   {
@@ -10134,7 +9885,7 @@
    "act_date": "2026-10-06",
    "design_date": "2026-10-07",
    "free_date": "2026-10-22",
-   "ref_price": null,
+   "ref_price": 7060.0,
    "held_sessions": 10
   },
   {
@@ -10146,7 +9897,7 @@
    "act_date": "2026-10-01",
    "design_date": "2026-10-02",
    "free_date": "2026-10-21",
-   "ref_price": null,
+   "ref_price": 127.0,
    "held_sessions": 11
   },
   {
@@ -10158,7 +9909,7 @@
    "act_date": "2026-10-02",
    "design_date": "2026-10-06",
    "free_date": "2026-10-21",
-   "ref_price": null,
+   "ref_price": 6650.0,
    "held_sessions": 10
   },
   {
@@ -10170,7 +9921,7 @@
    "act_date": "2026-10-01",
    "design_date": "2026-10-02",
    "free_date": "2026-10-20",
-   "ref_price": null,
+   "ref_price": 25500.0,
    "held_sessions": 10
   },
   {
@@ -10182,7 +9933,7 @@
    "act_date": "2026-09-23",
    "design_date": "2026-09-28",
    "free_date": "2026-10-16",
-   "ref_price": null,
+   "ref_price": 9840.0,
    "held_sessions": 12
   },
   {
@@ -10194,7 +9945,7 @@
    "act_date": "2026-09-29",
    "design_date": "2026-09-30",
    "free_date": "2026-10-16",
-   "ref_price": null,
+   "ref_price": 328000.0,
    "held_sessions": 10
   },
   {
@@ -10206,7 +9957,7 @@
    "act_date": "2026-09-29",
    "design_date": "2026-09-30",
    "free_date": "2026-10-16",
-   "ref_price": null,
+   "ref_price": 41000.0,
    "held_sessions": 10
   },
   {
@@ -10218,7 +9969,7 @@
    "act_date": "2026-09-29",
    "design_date": "2026-09-30",
    "free_date": "2026-10-16",
-   "ref_price": null,
+   "ref_price": 10550.0,
    "held_sessions": 10
   },
   {
@@ -10230,7 +9981,7 @@
    "act_date": "2026-09-22",
    "design_date": "2026-09-23",
    "free_date": "2026-10-15",
-   "ref_price": null,
+   "ref_price": 22200.0,
    "held_sessions": 12
   },
   {
@@ -10242,7 +9993,7 @@
    "act_date": "2026-09-28",
    "design_date": "2026-09-29",
    "free_date": "2026-10-15",
-   "ref_price": null,
+   "ref_price": 2880.0,
    "held_sessions": 10
   },
   {
@@ -10254,7 +10005,7 @@
    "act_date": "2026-09-23",
    "design_date": "2026-09-28",
    "free_date": "2026-10-14",
-   "ref_price": null,
+   "ref_price": 87500.0,
    "held_sessions": 10
   },
   {
@@ -10266,7 +10017,7 @@
    "act_date": "2026-09-23",
    "design_date": "2026-09-28",
    "free_date": "2026-10-14",
-   "ref_price": null,
+   "ref_price": 4400.0,
    "held_sessions": 10
   },
   {
@@ -10278,7 +10029,7 @@
    "act_date": "2026-09-21",
    "design_date": "2026-09-22",
    "free_date": "2026-10-13",
-   "ref_price": null,
+   "ref_price": 2300.0,
    "held_sessions": 11
   },
   {
@@ -10290,28 +10041,16 @@
    "act_date": "2026-09-22",
    "design_date": "2026-09-23",
    "free_date": "2026-10-13",
-   "ref_price": null,
-   "held_sessions": 10
-  },
-  {
-   "tier": "warning",
-   "code": "420770",
-   "name": "기가비스",
-   "market": "코스닥",
-   "reason": null,
-   "act_date": "2026-09-22",
-   "design_date": "2026-09-23",
-   "free_date": "2026-10-13",
-   "ref_price": null,
+   "ref_price": 1896.0,
    "held_sessions": 10
   }
  ],
  "stats": {
-  "warning": 10,
+  "warning": 9,
   "risk": 0,
   "caution": 40,
   "preannounce": 27,
-  "release_confirmed": 1,
+  "release_confirmed": 0,
   "upcoming_warning": 2,
   "release_ready": 0,
   "before_judge": 9,
@@ -10327,8 +10066,8 @@
    "7": 7,
    "8": 4,
    "9": 3,
-   "10": 707,
-   "11": 98,
+   "10": 706,
+   "11": 97,
    "12": 54,
    "13": 37,
    "14": 29,
@@ -10344,6 +10083,6 @@
    "27": 1,
    "100": 1
   },
-  "n": 1015
+  "n": 1013
  }
 }
