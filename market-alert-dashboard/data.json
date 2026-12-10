@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-10 07:20",
- "as_of": "2026-12-09",
- "next_session": "2026-12-10",
+ "generated_at": "2026-12-10 20:11",
+ "as_of": "2026-12-10",
+ "next_session": "2026-12-11",
  "warning": [
   {
    "tier": "warning",
-   "code": "053300",
-   "name": "한국정보인증",
+   "code": "067920",
+   "name": "이글루",
    "market": "코스닥",
    "reason": null,
-   "act_date": "2026-12-08",
-   "design_date": "2026-12-09",
+   "act_date": "2026-12-09",
+   "design_date": "2026-12-10",
    "free_date": null,
-   "ref_price": 10000.0,
+   "ref_price": 13240.0,
    "price_ok": true,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "stale": false,
    "halted_sessions": 0,
    "halted": false,
@@ -31,60 +31,803 @@
    },
    "sessions_since_design": 1,
    "judge_start": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "remaining_sessions": 9,
+    "projected": true,
+    "reached": false,
+    "earliest_release": "2026-12-24"
+   },
+   "latest": {
+    "close": 13240,
+    "r5": 0.6823379923761119,
+    "r15": 0.9556868537666174,
+    "base5": 7870,
+    "base15": 6770,
+    "high15_price": 13240,
+    "window": 15,
+    "cond": {
+     "surge5": true,
+     "surge15": false,
+     "high15": true
+    },
+    "hit": [
+     "surge5",
+     "high15"
+    ],
+    "releasable": false,
+    "partial": false,
+    "date": "2026-12-10",
+    "chg_pct": 0.05162827640984902
+   },
+   "release_line": {
+    "caps": {
+     "surge5": 12080,
+     "surge15": 13120,
+     "high15": 13240
+    },
+    "binding": "surge5",
+    "max_close": 12070,
+    "cap": 12080
+   },
+   "base_prev": {
+    "date": "2026-12-09",
+    "close": 12590
+   },
+   "halt": {
+    "trigger": 17630,
+    "ratio": 0.4,
+    "gap_pct": 0.33157099697885206
+   },
+   "since_design_pct": 0.05162827640984902,
+   "next_session": "2026-12-11",
+   "confirmed_release": null,
+   "status": "before_judge",
+   "expected_release_date": null,
+   "blockers": [
+    "surge5",
+    "high15"
+   ],
+   "alt": {
+    "group": "B",
+    "label": "불건전형",
+    "th5": 0.45,
+    "th15": 0.75,
+    "releasable": false,
+    "hit": [
+     "surge5",
+     "surge15",
+     "high15"
+    ],
+    "release_line": {
+     "caps": {
+      "surge5": 10948,
+      "surge15": 11480,
+      "high15": 13240
+     },
+     "binding": "surge5",
+     "max_close": 10940,
+     "cap": 10948
+    }
+   },
+   "spark": [
+    {
+     "d": "2026-10-08",
+     "c": 6130
+    },
+    {
+     "d": "2026-10-12",
+     "c": 5960
+    },
+    {
+     "d": "2026-10-13",
+     "c": 6150
+    },
+    {
+     "d": "2026-10-14",
+     "c": 6130
+    },
+    {
+     "d": "2026-10-15",
+     "c": 5920
+    },
+    {
+     "d": "2026-10-16",
+     "c": 6130
+    },
+    {
+     "d": "2026-10-19",
+     "c": 6130
+    },
+    {
+     "d": "2026-10-20",
+     "c": 6030
+    },
+    {
+     "d": "2026-10-21",
+     "c": 5880
+    },
+    {
+     "d": "2026-10-22",
+     "c": 5890
+    },
+    {
+     "d": "2026-10-23",
+     "c": 5730
+    },
+    {
+     "d": "2026-10-26",
+     "c": 5700
+    },
+    {
+     "d": "2026-10-27",
+     "c": 5880
+    },
+    {
+     "d": "2026-10-28",
+     "c": 6290
+    },
+    {
+     "d": "2026-10-29",
+     "c": 5830
+    },
+    {
+     "d": "2026-10-30",
+     "c": 6000
+    },
+    {
+     "d": "2026-11-02",
+     "c": 6190
+    },
+    {
+     "d": "2026-11-03",
+     "c": 6420
+    },
+    {
+     "d": "2026-11-04",
+     "c": 6040
+    },
+    {
+     "d": "2026-11-05",
+     "c": 5920
+    },
+    {
+     "d": "2026-11-06",
+     "c": 5650
+    },
+    {
+     "d": "2026-11-09",
+     "c": 5810
+    },
+    {
+     "d": "2026-11-10",
+     "c": 6090
+    },
+    {
+     "d": "2026-11-11",
+     "c": 6150
+    },
+    {
+     "d": "2026-11-12",
+     "c": 6430
+    },
+    {
+     "d": "2026-11-13",
+     "c": 6100
+    },
+    {
+     "d": "2026-11-16",
+     "c": 6120
+    },
+    {
+     "d": "2026-11-17",
+     "c": 5860
+    },
+    {
+     "d": "2026-11-18",
+     "c": 6240
+    },
+    {
+     "d": "2026-11-19",
+     "c": 6770
+    },
+    {
+     "d": "2026-11-20",
+     "c": 6560
+    },
+    {
+     "d": "2026-11-23",
+     "c": 6340
+    },
+    {
+     "d": "2026-11-24",
+     "c": 6240
+    },
+    {
+     "d": "2026-11-25",
+     "c": 7090
+    },
+    {
+     "d": "2026-11-26",
+     "c": 6950
+    },
+    {
+     "d": "2026-11-27",
+     "c": 7100
+    },
+    {
+     "d": "2026-11-30",
+     "c": 7450
+    },
+    {
+     "d": "2026-12-01",
+     "c": 7640
+    },
+    {
+     "d": "2026-12-02",
+     "c": 7170
+    },
+    {
+     "d": "2026-12-03",
+     "c": 7870
+    },
+    {
+     "d": "2026-12-04",
+     "c": 7550
+    },
+    {
+     "d": "2026-12-07",
+     "c": 9680
+    },
+    {
+     "d": "2026-12-08",
+     "c": 12580
+    },
+    {
+     "d": "2026-12-09",
+     "c": 12590
+    },
+    {
+     "d": "2026-12-10",
+     "c": 13240
+    }
+   ]
+  },
+  {
+   "tier": "warning",
+   "code": "465480",
+   "name": "인스피언",
+   "market": "코스닥",
+   "reason": null,
+   "act_date": "2026-12-09",
+   "design_date": "2026-12-10",
+   "free_date": null,
+   "ref_price": 6930.0,
+   "price_ok": true,
+   "last_date": "2026-12-10",
+   "stale": false,
+   "halted_sessions": 0,
+   "halted": false,
+   "group": {
+    "key": "A",
+    "label": "급등형",
+    "th5": 0.6,
+    "th15": 1.0,
+    "note": "초단기·단기·중장기급등 / 투자주의종목 반복지정",
+    "group": "A",
+    "reason": "단기급등",
+    "confidence": "high",
+    "caution_days_15": 1
+   },
+   "sessions_since_design": 1,
+   "judge_start": {
+    "date": "2026-12-23",
+    "remaining_sessions": 9,
+    "projected": true,
+    "reached": false,
+    "earliest_release": "2026-12-24"
+   },
+   "latest": {
+    "close": 6930,
+    "r5": 1.0533333333333332,
+    "r15": 1.31,
+    "base5": 3375,
+    "base15": 3000,
+    "high15_price": 6930,
+    "window": 15,
+    "cond": {
+     "surge5": true,
+     "surge15": true,
+     "high15": true
+    },
+    "hit": [
+     "surge5",
+     "surge15",
+     "high15"
+    ],
+    "releasable": false,
+    "partial": false,
+    "date": "2026-12-10",
+    "chg_pct": 0.0727554179566563
+   },
+   "release_line": {
+    "caps": {
+     "surge5": 5880,
+     "surge15": 5820,
+     "high15": 6930
+    },
+    "binding": "surge15",
+    "max_close": 5810,
+    "cap": 5820
+   },
+   "base_prev": {
+    "date": "2026-12-09",
+    "close": 6460
+   },
+   "halt": {
+    "trigger": 9050,
+    "ratio": 0.4,
+    "gap_pct": 0.3059163059163059
+   },
+   "since_design_pct": 0.0727554179566563,
+   "next_session": "2026-12-11",
+   "confirmed_release": null,
+   "status": "before_judge",
+   "expected_release_date": null,
+   "blockers": [
+    "surge5",
+    "surge15",
+    "high15"
+   ],
+   "alt": {
+    "group": "B",
+    "label": "불건전형",
+    "th5": 0.45,
+    "th15": 0.75,
+    "releasable": false,
+    "hit": [
+     "surge5",
+     "surge15",
+     "high15"
+    ],
+    "release_line": {
+     "caps": {
+      "surge5": 5329,
+      "surge15": 5092,
+      "high15": 6930
+     },
+     "binding": "surge15",
+     "max_close": 5090,
+     "cap": 5092
+    }
+   },
+   "spark": [
+    {
+     "d": "2026-10-08",
+     "c": 3780
+    },
+    {
+     "d": "2026-10-12",
+     "c": 3715
+    },
+    {
+     "d": "2026-10-13",
+     "c": 3890
+    },
+    {
+     "d": "2026-10-14",
+     "c": 3645
+    },
+    {
+     "d": "2026-10-15",
+     "c": 3630
+    },
+    {
+     "d": "2026-10-16",
+     "c": 3540
+    },
+    {
+     "d": "2026-10-19",
+     "c": 3680
+    },
+    {
+     "d": "2026-10-20",
+     "c": 3645
+    },
+    {
+     "d": "2026-10-21",
+     "c": 3480
+    },
+    {
+     "d": "2026-10-22",
+     "c": 3265
+    },
+    {
+     "d": "2026-10-23",
+     "c": 3150
+    },
+    {
+     "d": "2026-10-26",
+     "c": 3255
+    },
+    {
+     "d": "2026-10-27",
+     "c": 3245
+    },
+    {
+     "d": "2026-10-28",
+     "c": 3275
+    },
+    {
+     "d": "2026-10-29",
+     "c": 3345
+    },
+    {
+     "d": "2026-10-30",
+     "c": 3175
+    },
+    {
+     "d": "2026-11-02",
+     "c": 3160
+    },
+    {
+     "d": "2026-11-03",
+     "c": 3070
+    },
+    {
+     "d": "2026-11-04",
+     "c": 3190
+    },
+    {
+     "d": "2026-11-05",
+     "c": 3105
+    },
+    {
+     "d": "2026-11-06",
+     "c": 2945
+    },
+    {
+     "d": "2026-11-09",
+     "c": 2915
+    },
+    {
+     "d": "2026-11-10",
+     "c": 3160
+    },
+    {
+     "d": "2026-11-11",
+     "c": 3215
+    },
+    {
+     "d": "2026-11-12",
+     "c": 3325
+    },
+    {
+     "d": "2026-11-13",
+     "c": 3250
+    },
+    {
+     "d": "2026-11-16",
+     "c": 3070
+    },
+    {
+     "d": "2026-11-17",
+     "c": 2895
+    },
+    {
+     "d": "2026-11-18",
+     "c": 3000
+    },
+    {
+     "d": "2026-11-19",
+     "c": 3000
+    },
+    {
+     "d": "2026-11-20",
+     "c": 2910
+    },
+    {
+     "d": "2026-11-23",
+     "c": 2870
+    },
+    {
+     "d": "2026-11-24",
+     "c": 2940
+    },
+    {
+     "d": "2026-11-25",
+     "c": 2940
+    },
+    {
+     "d": "2026-11-26",
+     "c": 3030
+    },
+    {
+     "d": "2026-11-27",
+     "c": 3095
+    },
+    {
+     "d": "2026-11-30",
+     "c": 3345
+    },
+    {
+     "d": "2026-12-01",
+     "c": 3195
+    },
+    {
+     "d": "2026-12-02",
+     "c": 3200
+    },
+    {
+     "d": "2026-12-03",
+     "c": 3375
+    },
+    {
+     "d": "2026-12-04",
+     "c": 3675
+    },
+    {
+     "d": "2026-12-07",
+     "c": 4825
+    },
+    {
+     "d": "2026-12-08",
+     "c": 6270
+    },
+    {
+     "d": "2026-12-09",
+     "c": 6460
+    },
+    {
+     "d": "2026-12-10",
+     "c": 6930
+    }
+   ]
+  },
+  {
+   "tier": "warning",
+   "code": "471800",
+   "name": "에이엘로봇",
+   "market": "코스닥",
+   "reason": null,
+   "act_date": "2026-12-09",
+   "design_date": "2026-12-10",
+   "free_date": null,
+   "ref_price": 19670.0,
+   "price_ok": true,
+   "last_date": "2026-12-10",
+   "stale": false,
+   "halted_sessions": 0,
+   "halted": false,
+   "group": {
+    "key": "A",
+    "label": "급등형",
+    "th5": 0.6,
+    "th15": 1.0,
+    "note": "초단기·단기·중장기급등 / 투자주의종목 반복지정",
+    "group": "A",
+    "reason": "단기급등",
+    "confidence": "high",
+    "caution_days_15": 2
+   },
+   "sessions_since_design": 1,
+   "judge_start": {
+    "date": "2026-12-23",
+    "remaining_sessions": 9,
+    "projected": true,
+    "reached": false,
+    "earliest_release": "2026-12-24"
+   },
+   "latest": {
+    "close": 19670,
+    "r5": 0.24336283185840712,
+    "r15": 0.45811712379540404,
+    "base5": 15820,
+    "base15": 13490,
+    "high15_price": 20550,
+    "window": 15,
+    "cond": {
+     "surge5": false,
+     "surge15": false,
+     "high15": false
+    },
+    "hit": [],
+    "releasable": true,
+    "partial": false,
+    "date": "2026-12-10",
+    "chg_pct": -0.042822384428223836
+   },
+   "release_line": {
+    "caps": {
+     "surge5": 22960,
+     "surge15": 19940,
+     "high15": 20550
+    },
+    "binding": "surge15",
+    "max_close": 19930,
+    "cap": 19940
+   },
+   "base_prev": {
+    "date": "2026-12-09",
+    "close": 20550
+   },
+   "halt": {
+    "trigger": 28800,
+    "ratio": 0.4,
+    "gap_pct": 0.46415861718352813
+   },
+   "since_design_pct": -0.042822384428223836,
+   "next_session": "2026-12-11",
+   "confirmed_release": null,
+   "status": "before_judge",
+   "expected_release_date": null,
+   "blockers": [],
+   "alt": {
+    "group": "B",
+    "label": "불건전형",
+    "th5": 0.45,
+    "th15": 0.75,
+    "releasable": true,
+    "hit": [],
+    "release_line": {
+     "caps": {
+      "surge5": 20808,
+      "surge15": 17448,
+      "high15": 20550
+     },
+     "binding": "surge15",
+     "max_close": 17440,
+     "cap": 17448
+    }
+   },
+   "spark": [
+    {
+     "d": "2026-11-18",
+     "c": 13270
+    },
+    {
+     "d": "2026-11-19",
+     "c": 13490
+    },
+    {
+     "d": "2026-11-20",
+     "c": 9970
+    },
+    {
+     "d": "2026-11-23",
+     "c": 11160
+    },
+    {
+     "d": "2026-11-24",
+     "c": 11260
+    },
+    {
+     "d": "2026-11-25",
+     "c": 9580
+    },
+    {
+     "d": "2026-11-26",
+     "c": 9260
+    },
+    {
+     "d": "2026-11-27",
+     "c": 11340
+    },
+    {
+     "d": "2026-11-30",
+     "c": 11370
+    },
+    {
+     "d": "2026-12-01",
+     "c": 13190
+    },
+    {
+     "d": "2026-12-02",
+     "c": 12050
+    },
+    {
+     "d": "2026-12-03",
+     "c": 15820
+    },
+    {
+     "d": "2026-12-04",
+     "c": 14350
+    },
+    {
+     "d": "2026-12-07",
+     "c": 14180
+    },
+    {
+     "d": "2026-12-08",
+     "c": 17380
+    },
+    {
+     "d": "2026-12-09",
+     "c": 20550
+    },
+    {
+     "d": "2026-12-10",
+     "c": 19670
+    }
+   ]
+  },
+  {
+   "tier": "warning",
+   "code": "053300",
+   "name": "한국정보인증",
+   "market": "코스닥",
+   "reason": null,
+   "act_date": "2026-12-08",
+   "design_date": "2026-12-09",
+   "free_date": null,
+   "ref_price": 10130.0,
+   "price_ok": true,
+   "last_date": "2026-12-10",
+   "stale": false,
+   "halted_sessions": 0,
+   "halted": false,
+   "group": {
+    "key": "A",
+    "label": "급등형",
+    "th5": 0.6,
+    "th15": 1.0,
+    "note": "초단기·단기·중장기급등 / 투자주의종목 반복지정",
+    "group": "A",
+    "reason": "단기급등",
+    "confidence": "high",
+    "caution_days_15": 1
+   },
+   "sessions_since_design": 2,
+   "judge_start": {
+    "date": "2026-12-22",
+    "remaining_sessions": 8,
     "projected": true,
     "reached": false,
     "earliest_release": "2026-12-23"
    },
    "latest": {
-    "close": 10000,
-    "r5": 0.7064846416382253,
-    "r15": 0.834862385321101,
-    "base5": 5860,
-    "base15": 5450,
+    "close": 10130,
+    "r5": 0.5348484848484849,
+    "r15": 0.8186714542190305,
+    "base5": 6600,
+    "base15": 5570,
     "high15_price": 11030,
     "window": 15,
     "cond": {
-     "surge5": true,
+     "surge5": false,
      "surge15": false,
      "high15": false
     },
-    "hit": [
-     "surge5"
-    ],
-    "releasable": false,
+    "hit": [],
+    "releasable": true,
     "partial": false,
-    "date": "2026-12-09",
-    "chg_pct": -0.0933816863100635
+    "date": "2026-12-10",
+    "chg_pct": 0.0129999999999999
    },
    "release_line": {
     "caps": {
-     "surge5": 10560,
-     "surge15": 11140,
+     "surge5": 13472,
+     "surge15": 10620,
      "high15": 11030
     },
-    "binding": "surge5",
-    "max_close": 10550,
-    "cap": 10560
+    "binding": "surge15",
+    "max_close": 10610,
+    "cap": 10620
    },
    "base_prev": {
     "date": "2026-12-08",
     "close": 11030
    },
    "halt": {
-    "trigger": 15450,
+    "trigger": 14000,
     "ratio": 0.4,
-    "gap_pct": 0.5449999999999999
+    "gap_pct": 0.3820335636722607
    },
-   "since_design_pct": -0.0933816863100635,
-   "next_session": "2026-12-10",
+   "since_design_pct": -0.08159564823209431,
+   "next_session": "2026-12-11",
    "confirmed_release": null,
    "status": "before_judge",
    "expected_release_date": null,
-   "blockers": [
-    "surge5"
-   ],
+   "blockers": [],
    "alt": {
     "group": "B",
     "label": "불건전형",
@@ -97,20 +840,16 @@
     ],
     "release_line": {
      "caps": {
-      "surge5": 9570,
-      "surge15": 9748,
+      "surge5": 12209,
+      "surge15": 9292,
       "high15": 11030
      },
-     "binding": "surge5",
-     "max_close": 9560,
-     "cap": 9570
+     "binding": "surge15",
+     "max_close": 9290,
+     "cap": 9292
     }
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 5370
-    },
     {
      "d": "2026-10-08",
      "c": 5260
@@ -286,6 +1025,10 @@
     {
      "d": "2026-12-09",
      "c": 10000
+    },
+    {
+     "d": "2026-12-10",
+     "c": 10130
     }
    ]
   },
@@ -298,9 +1041,9 @@
    "act_date": "2026-12-07",
    "design_date": "2026-12-08",
    "free_date": null,
-   "ref_price": 13110.0,
+   "ref_price": 13360.0,
    "price_ok": true,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "stale": false,
    "halted_sessions": 0,
    "halted": false,
@@ -315,20 +1058,20 @@
     "confidence": "high",
     "caution_days_15": 1
    },
-   "sessions_since_design": 2,
+   "sessions_since_design": 3,
    "judge_start": {
     "date": "2026-12-21",
-    "remaining_sessions": 8,
+    "remaining_sessions": 7,
     "projected": true,
     "reached": false,
     "earliest_release": "2026-12-22"
    },
    "latest": {
-    "close": 13110,
-    "r5": 0.2321428571428572,
-    "r15": 0.6829268292682926,
-    "base5": 10640,
-    "base15": 7790,
+    "close": 13360,
+    "r5": -0.03746397694524495,
+    "r15": 0.6762860727728983,
+    "base5": 13880,
+    "base15": 7970,
     "high15_price": 16540,
     "window": 15,
     "cond": {
@@ -339,30 +1082,30 @@
     "hit": [],
     "releasable": true,
     "partial": false,
-    "date": "2026-12-09",
-    "chg_pct": -0.126
+    "date": "2026-12-10",
+    "chg_pct": 0.019069412662090057
    },
    "release_line": {
     "caps": {
-     "surge5": 22208,
-     "surge15": 15940,
+     "surge5": 22064,
+     "surge15": 15100,
      "high15": 16540
     },
     "binding": "surge15",
-    "max_close": 15930,
-    "cap": 15940
+    "max_close": 15090,
+    "cap": 15100
    },
    "base_prev": {
     "date": "2026-12-07",
     "close": 16540
    },
    "halt": {
-    "trigger": 21000,
+    "trigger": 18360,
     "ratio": 0.4,
-    "gap_pct": 0.6018306636155606
+    "gap_pct": 0.37425149700598803
    },
-   "since_design_pct": -0.20737605804111248,
-   "next_session": "2026-12-10",
+   "since_design_pct": -0.19226118500604594,
+   "next_session": "2026-12-11",
    "confirmed_release": null,
    "status": "before_judge",
    "expected_release_date": null,
@@ -376,20 +1119,16 @@
     "hit": [],
     "release_line": {
      "caps": {
-      "surge5": 20126,
-      "surge15": 13948,
+      "surge5": 19996,
+      "surge15": 13212,
       "high15": 16540
      },
      "binding": "surge15",
-     "max_close": 13940,
-     "cap": 13948
+     "max_close": 13210,
+     "cap": 13212
     }
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 11870
-    },
     {
      "d": "2026-10-08",
      "c": 11410
@@ -565,6 +1304,10 @@
     {
      "d": "2026-12-09",
      "c": 13110
+    },
+    {
+     "d": "2026-12-10",
+     "c": 13360
     }
    ]
   },
@@ -577,9 +1320,9 @@
    "act_date": "2026-12-07",
    "design_date": "2026-12-08",
    "free_date": null,
-   "ref_price": 10160.0,
+   "ref_price": 10340.0,
    "price_ok": true,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "stale": false,
    "halted_sessions": 0,
    "halted": false,
@@ -594,20 +1337,20 @@
     "confidence": "high",
     "caution_days_15": 1
    },
-   "sessions_since_design": 2,
+   "sessions_since_design": 3,
    "judge_start": {
     "date": "2026-12-21",
-    "remaining_sessions": 8,
+    "remaining_sessions": 7,
     "projected": true,
     "reached": false,
     "earliest_release": "2026-12-22"
    },
    "latest": {
-    "close": 10160,
-    "r5": 0.21096543504171628,
-    "r15": 0.8540145985401459,
-    "base5": 8390,
-    "base15": 5480,
+    "close": 10340,
+    "r5": 0.1898734177215189,
+    "r15": 0.6597110754414126,
+    "base5": 8690,
+    "base15": 6230,
     "high15_price": 11330,
     "window": 15,
     "cond": {
@@ -618,13 +1361,13 @@
     "hit": [],
     "releasable": true,
     "partial": false,
-    "date": "2026-12-09",
-    "chg_pct": -0.021194605009633882
+    "date": "2026-12-10",
+    "chg_pct": 0.017716535433070835
    },
    "release_line": {
     "caps": {
-     "surge5": 13904,
-     "surge15": 12460,
+     "surge5": 16400,
+     "surge15": 13020,
      "high15": 11330
     },
     "binding": "high15",
@@ -636,12 +1379,12 @@
     "close": 11330
    },
    "halt": {
-    "trigger": 14540,
+    "trigger": 14230,
     "ratio": 0.4,
-    "gap_pct": 0.4311023622047243
+    "gap_pct": 0.37620889748549313
    },
-   "since_design_pct": -0.10326566637246248,
-   "next_session": "2026-12-10",
+   "since_design_pct": -0.08737864077669899,
+   "next_session": "2026-12-11",
    "confirmed_release": null,
    "status": "before_judge",
    "expected_release_date": null,
@@ -651,26 +1394,20 @@
     "label": "불건전형",
     "th5": 0.45,
     "th15": 0.75,
-    "releasable": false,
-    "hit": [
-     "surge15"
-    ],
+    "releasable": true,
+    "hit": [],
     "release_line": {
      "caps": {
-      "surge5": 12600,
-      "surge15": 10902,
+      "surge5": 14862,
+      "surge15": 11392,
       "high15": 11330
      },
-     "binding": "surge15",
-     "max_close": 10900,
-     "cap": 10902
+     "binding": "high15",
+     "max_close": 11320,
+     "cap": 11330
     }
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 4235
-    },
     {
      "d": "2026-10-08",
      "c": 4120
@@ -846,6 +1583,10 @@
     {
      "d": "2026-12-09",
      "c": 10160
+    },
+    {
+     "d": "2026-12-10",
+     "c": 10340
     }
    ]
   },
@@ -858,9 +1599,9 @@
    "act_date": "2026-12-07",
    "design_date": "2026-12-08",
    "free_date": null,
-   "ref_price": 3120.0,
+   "ref_price": 3230.0,
    "price_ok": true,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "stale": false,
    "halted_sessions": 0,
    "halted": false,
@@ -875,20 +1616,20 @@
     "confidence": "medium",
     "caution_days_15": 1
    },
-   "sessions_since_design": 2,
+   "sessions_since_design": 3,
    "judge_start": {
     "date": "2026-12-21",
-    "remaining_sessions": 8,
+    "remaining_sessions": 7,
     "projected": true,
     "reached": false,
     "earliest_release": "2026-12-22"
    },
    "latest": {
-    "close": 3120,
-    "r5": 0.327659574468085,
-    "r15": 0.5,
-    "base5": 2350,
-    "base15": 2080,
+    "close": 3230,
+    "r5": 0.05211726384364823,
+    "r15": 0.5023255813953489,
+    "base5": 3070,
+    "base15": 2150,
     "high15_price": 3895,
     "window": 15,
     "cond": {
@@ -899,30 +1640,30 @@
     "hit": [],
     "releasable": true,
     "partial": false,
-    "date": "2026-12-09",
-    "chg_pct": -0.07692307692307687
+    "date": "2026-12-10",
+    "chg_pct": 0.03525641025641035
    },
    "release_line": {
     "caps": {
-     "surge5": 4452,
-     "surge15": 3762,
+     "surge5": 5017,
+     "surge15": 3474,
      "high15": 3895
     },
     "binding": "surge15",
-    "max_close": 3760,
-    "cap": 3762
+    "max_close": 3470,
+    "cap": 3474
    },
    "base_prev": {
     "date": "2026-12-07",
     "close": 3895
    },
    "halt": {
-    "trigger": 4735,
+    "trigger": 4370,
     "ratio": 0.4,
-    "gap_pct": 0.5176282051282051
+    "gap_pct": 0.3529411764705883
    },
-   "since_design_pct": -0.19897304236200253,
-   "next_session": "2026-12-10",
+   "since_design_pct": -0.1707317073170732,
+   "next_session": "2026-12-11",
    "confirmed_release": null,
    "status": "before_judge",
    "expected_release_date": null,
@@ -936,8 +1677,8 @@
     "hit": [],
     "release_line": {
      "caps": {
-      "surge5": 4912,
-      "surge15": 4300,
+      "surge5": 5536,
+      "surge15": 3970,
       "high15": 3895
      },
      "binding": "high15",
@@ -946,10 +1687,6 @@
     }
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 3000
-    },
     {
      "d": "2026-10-08",
      "c": 2870
@@ -1125,6 +1862,10 @@
     {
      "d": "2026-12-09",
      "c": 3120
+    },
+    {
+     "d": "2026-12-10",
+     "c": 3230
     }
    ]
   },
@@ -1137,9 +1878,9 @@
    "act_date": "2026-12-07",
    "design_date": "2026-12-08",
    "free_date": null,
-   "ref_price": 1578.0,
+   "ref_price": 1564.0,
    "price_ok": true,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "stale": false,
    "halted_sessions": 0,
    "halted": false,
@@ -1154,20 +1895,20 @@
     "confidence": "high",
     "caution_days_15": 1
    },
-   "sessions_since_design": 2,
+   "sessions_since_design": 3,
    "judge_start": {
     "date": "2026-12-21",
-    "remaining_sessions": 8,
+    "remaining_sessions": 7,
     "projected": true,
     "reached": false,
     "earliest_release": "2026-12-22"
    },
    "latest": {
-    "close": 1578,
-    "r5": 0.2902698282910874,
-    "r15": 0.48867924528301887,
-    "base5": 1223,
-    "base15": 1060,
+    "close": 1564,
+    "r5": 0.002564102564102555,
+    "r15": 0.42311191992720665,
+    "base5": 1560,
+    "base15": 1099,
     "high15_price": 2070,
     "window": 15,
     "cond": {
@@ -1178,13 +1919,13 @@
     "hit": [],
     "releasable": true,
     "partial": false,
-    "date": "2026-12-09",
-    "chg_pct": -0.06847697756788662
+    "date": "2026-12-10",
+    "chg_pct": -0.008871989860583018
    },
    "release_line": {
     "caps": {
-     "surge5": 2496,
-     "surge15": 2198,
+     "surge5": 2781,
+     "surge15": 2162,
      "high15": 2070
     },
     "binding": "high15",
@@ -1196,12 +1937,12 @@
     "close": 2070
    },
    "halt": {
-    "trigger": 2375,
+    "trigger": 2210,
     "ratio": 0.4,
-    "gap_pct": 0.5050697084917617
+    "gap_pct": 0.4130434782608696
    },
-   "since_design_pct": -0.2376811594202899,
-   "next_session": "2026-12-10",
+   "since_design_pct": -0.24444444444444446,
+   "next_session": "2026-12-11",
    "confirmed_release": null,
    "status": "before_judge",
    "expected_release_date": null,
@@ -1215,20 +1956,16 @@
     "hit": [],
     "release_line": {
      "caps": {
-      "surge5": 2262,
-      "surge15": 1923,
+      "surge5": 2520,
+      "surge15": 1892,
       "high15": 2070
      },
      "binding": "surge15",
-     "max_close": 1923,
-     "cap": 1923
+     "max_close": 1891,
+     "cap": 1892
     }
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 1584
-    },
     {
      "d": "2026-10-08",
      "c": 1589
@@ -1404,6 +2141,10 @@
     {
      "d": "2026-12-09",
      "c": 1578
+    },
+    {
+     "d": "2026-12-10",
+     "c": 1564
     }
    ]
   },
@@ -1416,9 +2157,9 @@
    "act_date": "2026-12-04",
    "design_date": "2026-12-07",
    "free_date": null,
-   "ref_price": 3320.0,
+   "ref_price": 3690.0,
    "price_ok": true,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "stale": false,
    "halted_sessions": 0,
    "halted": false,
@@ -1433,58 +2174,62 @@
     "confidence": "medium",
     "caution_days_15": 1
    },
-   "sessions_since_design": 3,
+   "sessions_since_design": 4,
    "judge_start": {
     "date": "2026-12-18",
-    "remaining_sessions": 7,
+    "remaining_sessions": 6,
     "projected": true,
     "reached": false,
     "earliest_release": "2026-12-21"
    },
    "latest": {
-    "close": 3320,
-    "r5": 0.2116788321167884,
-    "r15": 0.6195121951219513,
-    "base5": 2740,
-    "base15": 2050,
+    "close": 3690,
+    "r5": 0.02499999999999991,
+    "r15": 0.7613365155131264,
+    "base5": 3600,
+    "base15": 2095,
     "high15_price": 3795,
     "window": 15,
     "cond": {
      "surge5": false,
-     "surge15": false,
+     "surge15": true,
      "high15": false
     },
-    "hit": [],
-    "releasable": true,
+    "hit": [
+     "surge15"
+    ],
+    "releasable": false,
     "partial": false,
-    "date": "2026-12-09",
-    "chg_pct": -0.019202363367799125
+    "date": "2026-12-10",
+    "chg_pct": 0.11144578313253017
    },
    "release_line": {
     "caps": {
-     "surge5": 5220,
-     "surge15": 3666,
+     "surge5": 5140,
+     "surge15": 3378,
      "high15": 3795
     },
     "binding": "surge15",
-    "max_close": 3665,
-    "cap": 3666
+    "max_close": 3375,
+    "cap": 3378
    },
    "base_prev": {
     "date": "2026-12-04",
     "close": 3545
    },
    "halt": {
-    "trigger": 4740,
+    "trigger": 4650,
     "ratio": 0.4,
-    "gap_pct": 0.42771084337349397
+    "gap_pct": 0.26016260162601634
    },
-   "since_design_pct": -0.06346967559943584,
-   "next_session": "2026-12-10",
+   "since_design_pct": 0.04090267983074747,
+   "next_session": "2026-12-11",
    "confirmed_release": null,
    "status": "before_judge",
    "expected_release_date": null,
-   "blockers": [],
+   "blockers": [
+    "surge15"
+   ],
    "alt": {
     "group": "A",
     "label": "급등형",
@@ -1494,8 +2239,8 @@
     "hit": [],
     "release_line": {
      "caps": {
-      "surge5": 5760,
-      "surge15": 4190,
+      "surge5": 5672,
+      "surge15": 3860,
       "high15": 3795
      },
      "binding": "high15",
@@ -1504,10 +2249,6 @@
     }
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 2885
-    },
     {
      "d": "2026-10-08",
      "c": 2785
@@ -1683,6 +2424,10 @@
     {
      "d": "2026-12-09",
      "c": 3320
+    },
+    {
+     "d": "2026-12-10",
+     "c": 3690
     }
    ]
   },
@@ -1695,9 +2440,9 @@
    "act_date": "2026-12-04",
    "design_date": "2026-12-07",
    "free_date": null,
-   "ref_price": 28450.0,
+   "ref_price": 30050.0,
    "price_ok": true,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "stale": false,
    "halted_sessions": 0,
    "halted": false,
@@ -1712,20 +2457,20 @@
     "confidence": "high",
     "caution_days_15": 1
    },
-   "sessions_since_design": 3,
+   "sessions_since_design": 4,
    "judge_start": {
     "date": "2026-12-18",
-    "remaining_sessions": 7,
+    "remaining_sessions": 6,
     "projected": true,
     "reached": false,
     "earliest_release": "2026-12-21"
    },
    "latest": {
-    "close": 28450,
-    "r5": 0.4225000000000001,
-    "r15": 1.2122861586314153,
-    "base5": 20000,
-    "base15": 12860,
+    "close": 30050,
+    "r5": 0.1624758220502902,
+    "r15": 1.2342007434944238,
+    "base5": 25850,
+    "base15": 13450,
     "high15_price": 34000,
     "window": 15,
     "cond": {
@@ -1738,30 +2483,30 @@
     ],
     "releasable": false,
     "partial": false,
-    "date": "2026-12-09",
-    "chg_pct": -0.12730061349693256
+    "date": "2026-12-10",
+    "chg_pct": 0.05623901581722324
    },
    "release_line": {
     "caps": {
-     "surge5": 41360,
-     "surge15": 26900,
+     "surge5": 50640,
+     "surge15": 24560,
      "high15": 34000
     },
     "binding": "surge15",
-    "max_close": 26850,
-    "cap": 26900
+    "max_close": 24550,
+    "cap": 24560
    },
    "base_prev": {
     "date": "2026-12-04",
     "close": 31650
    },
    "halt": {
-    "trigger": 45650,
+    "trigger": 39850,
     "ratio": 0.4,
-    "gap_pct": 0.6045694200351495
+    "gap_pct": 0.32612312811980027
    },
-   "since_design_pct": -0.10110584518167454,
-   "next_session": "2026-12-10",
+   "since_design_pct": -0.050552922590837324,
+   "next_session": "2026-12-11",
    "confirmed_release": null,
    "status": "before_judge",
    "expected_release_date": null,
@@ -1779,20 +2524,16 @@
     ],
     "release_line": {
      "caps": {
-      "surge5": 37482,
-      "surge15": 23538,
+      "surge5": 45892,
+      "surge15": 21490,
       "high15": 34000
      },
      "binding": "surge15",
-     "max_close": 23500,
-     "cap": 23538
+     "max_close": 21450,
+     "cap": 21490
     }
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 18700
-    },
     {
      "d": "2026-10-08",
      "c": 17930
@@ -1968,6 +2709,10 @@
     {
      "d": "2026-12-09",
      "c": 28450
+    },
+    {
+     "d": "2026-12-10",
+     "c": 30050
     }
    ]
   },
@@ -1980,9 +2725,9 @@
    "act_date": "2026-12-03",
    "design_date": "2026-12-04",
    "free_date": null,
-   "ref_price": 22000.0,
+   "ref_price": 21350.0,
    "price_ok": true,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "stale": false,
    "halted_sessions": 0,
    "halted": false,
@@ -1997,20 +2742,20 @@
     "confidence": "high",
     "caution_days_15": 4
    },
-   "sessions_since_design": 4,
+   "sessions_since_design": 5,
    "judge_start": {
     "date": "2026-12-17",
-    "remaining_sessions": 6,
+    "remaining_sessions": 5,
     "projected": true,
     "reached": false,
     "earliest_release": "2026-12-18"
    },
    "latest": {
-    "close": 22000,
-    "r5": 0.05011933174224348,
-    "r15": 0.29487934078869915,
-    "base5": 20950,
-    "base15": 16990,
+    "close": 21350,
+    "r5": -0.06971677559912859,
+    "r15": 0.3410804020100502,
+    "base5": 22950,
+    "base15": 15920,
     "high15_price": 22950,
     "window": 15,
     "cond": {
@@ -2021,13 +2766,13 @@
     "hit": [],
     "releasable": true,
     "partial": false,
-    "date": "2026-12-09",
-    "chg_pct": 0.03529411764705892
+    "date": "2026-12-10",
+    "chg_pct": -0.02954545454545454
    },
    "release_line": {
     "caps": {
-     "surge5": 36720,
-     "surge15": 31840,
+     "surge5": 31616,
+     "surge15": 26500,
      "high15": 22950
     },
     "binding": "high15",
@@ -2039,12 +2784,12 @@
     "close": 22950
    },
    "halt": {
-    "trigger": 29750,
+    "trigger": 30800,
     "ratio": 0.4,
-    "gap_pct": 0.3522727272727273
+    "gap_pct": 0.4426229508196722
    },
-   "since_design_pct": -0.04139433551198257,
-   "next_session": "2026-12-10",
+   "since_design_pct": -0.06971677559912859,
+   "next_session": "2026-12-11",
    "confirmed_release": null,
    "status": "before_judge",
    "expected_release_date": null,
@@ -2058,8 +2803,8 @@
     "hit": [],
     "release_line": {
      "caps": {
-      "surge5": 33278,
-      "surge15": 27860,
+      "surge5": 28652,
+      "surge15": 23188,
       "high15": 22950
      },
      "binding": "high15",
@@ -2187,6 +2932,10 @@
     {
      "d": "2026-12-09",
      "c": 22000
+    },
+    {
+     "d": "2026-12-10",
+     "c": 21350
     }
    ]
   },
@@ -2199,9 +2948,9 @@
    "act_date": "2026-12-03",
    "design_date": "2026-12-04",
    "free_date": null,
-   "ref_price": 6440.0,
+   "ref_price": 6520.0,
    "price_ok": true,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "stale": false,
    "halted_sessions": 0,
    "halted": false,
@@ -2216,20 +2965,20 @@
     "confidence": "low",
     "caution_days_15": 1
    },
-   "sessions_since_design": 4,
+   "sessions_since_design": 5,
    "judge_start": {
     "date": "2026-12-17",
-    "remaining_sessions": 6,
+    "remaining_sessions": 5,
     "projected": true,
     "reached": false,
     "earliest_release": "2026-12-18"
    },
    "latest": {
-    "close": 6440,
-    "r5": 0.022222222222222143,
-    "r15": 0.047154471544715415,
-    "base5": 6300,
-    "base15": 6150,
+    "close": 6520,
+    "r5": -0.13297872340425532,
+    "r15": 0.07590759075907583,
+    "base5": 7520,
+    "base15": 6060,
     "high15_price": 7520,
     "window": 15,
     "cond": {
@@ -2240,13 +2989,13 @@
     "hit": [],
     "releasable": true,
     "partial": false,
-    "date": "2026-12-09",
-    "chg_pct": -0.04023845007451565
+    "date": "2026-12-10",
+    "chg_pct": 0.012422360248447228
    },
    "release_line": {
     "caps": {
-     "surge5": 10904,
-     "surge15": 10605,
+     "surge5": 9584,
+     "surge15": 9468,
      "high15": 7520
     },
     "binding": "high15",
@@ -2258,12 +3007,12 @@
     "close": 7520
    },
    "halt": {
-    "trigger": 9400,
+    "trigger": 9020,
     "ratio": 0.4,
-    "gap_pct": 0.45962732919254656
+    "gap_pct": 0.3834355828220859
    },
-   "since_design_pct": -0.1436170212765957,
-   "next_session": "2026-12-10",
+   "since_design_pct": -0.13297872340425532,
+   "next_session": "2026-12-11",
    "confirmed_release": null,
    "status": "before_judge",
    "expected_release_date": null,
@@ -2277,8 +3026,8 @@
     "hit": [],
     "release_line": {
      "caps": {
-      "surge5": 12032,
-      "surge15": 12120,
+      "surge5": 10576,
+      "surge15": 10820,
       "high15": 7520
      },
      "binding": "high15",
@@ -2287,10 +3036,6 @@
     }
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 8170
-    },
     {
      "d": "2026-10-08",
      "c": 8320
@@ -2466,6 +3211,10 @@
     {
      "d": "2026-12-09",
      "c": 6440
+    },
+    {
+     "d": "2026-12-10",
+     "c": 6520
     }
    ]
   },
@@ -2478,9 +3227,9 @@
    "act_date": "2026-12-03",
    "design_date": "2026-12-04",
    "free_date": null,
-   "ref_price": 7890.0,
+   "ref_price": 8280.0,
    "price_ok": true,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "stale": false,
    "halted_sessions": 0,
    "halted": false,
@@ -2495,81 +3244,83 @@
     "confidence": "low",
     "caution_days_15": 2
    },
-   "sessions_since_design": 4,
+   "sessions_since_design": 5,
    "judge_start": {
     "date": "2026-12-17",
-    "remaining_sessions": 6,
+    "remaining_sessions": 5,
     "projected": true,
     "reached": false,
     "earliest_release": "2026-12-18"
    },
    "latest": {
-    "close": 7890,
-    "r5": 0.022020725388601115,
-    "r15": 0.26239999999999997,
-    "base5": 7720,
-    "base15": 6250,
-    "high15_price": 8070,
+    "close": 8280,
+    "r5": 0.05343511450381677,
+    "r15": 0.2897196261682242,
+    "base5": 7860,
+    "base15": 6420,
+    "high15_price": 8280,
     "window": 15,
     "cond": {
      "surge5": false,
      "surge15": false,
-     "high15": false
+     "high15": true
     },
-    "hit": [],
-    "releasable": true,
+    "hit": [
+     "high15"
+    ],
+    "releasable": false,
     "partial": false,
-    "date": "2026-12-09",
-    "chg_pct": 0.00766283524904221
+    "date": "2026-12-10",
+    "chg_pct": 0.049429657794676896
    },
    "release_line": {
     "caps": {
-     "surge5": 11397,
-     "surge15": 11235,
-     "high15": 8070
+     "surge5": 10469,
+     "surge15": 10518,
+     "high15": 8280
     },
     "binding": "high15",
-    "max_close": 8060,
-    "cap": 8070
+    "max_close": 8270,
+    "cap": 8280
    },
    "base_prev": {
     "date": "2026-12-03",
     "close": 7860
    },
    "halt": {
-    "trigger": 10970,
+    "trigger": 11050,
     "ratio": 0.4,
-    "gap_pct": 0.3903675538656528
+    "gap_pct": 0.3345410628019323
    },
-   "since_design_pct": 0.003816793893129722,
-   "next_session": "2026-12-10",
+   "since_design_pct": 0.05343511450381677,
+   "next_session": "2026-12-11",
    "confirmed_release": null,
    "status": "before_judge",
    "expected_release_date": null,
-   "blockers": [],
+   "blockers": [
+    "high15"
+   ],
    "alt": {
     "group": "A",
     "label": "급등형",
     "th5": 0.6,
     "th15": 1.0,
-    "releasable": true,
-    "hit": [],
+    "releasable": false,
+    "hit": [
+     "high15"
+    ],
     "release_line": {
      "caps": {
-      "surge5": 12576,
-      "surge15": 12840,
-      "high15": 8070
+      "surge5": 11552,
+      "surge15": 12020,
+      "high15": 8280
      },
      "binding": "high15",
-     "max_close": 8060,
-     "cap": 8070
+     "max_close": 8270,
+     "cap": 8280
     }
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 5940
-    },
     {
      "d": "2026-10-08",
      "c": 5840
@@ -2745,6 +3496,10 @@
     {
      "d": "2026-12-09",
      "c": 7890
+    },
+    {
+     "d": "2026-12-10",
+     "c": 8280
     }
    ]
   },
@@ -2757,9 +3512,9 @@
    "act_date": "2026-12-03",
    "design_date": "2026-12-04",
    "free_date": null,
-   "ref_price": 361.0,
+   "ref_price": 326.0,
    "price_ok": true,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "stale": false,
    "halted_sessions": 0,
    "halted": false,
@@ -2774,20 +3529,20 @@
     "confidence": "high",
     "caution_days_15": 1
    },
-   "sessions_since_design": 4,
+   "sessions_since_design": 5,
    "judge_start": {
     "date": "2026-12-17",
-    "remaining_sessions": 6,
+    "remaining_sessions": 5,
     "projected": true,
     "reached": false,
     "earliest_release": "2026-12-18"
    },
    "latest": {
-    "close": 361,
-    "r5": 0.3884615384615384,
-    "r15": 0.6044444444444443,
-    "base5": 260,
-    "base15": 225,
+    "close": 326,
+    "r5": -0.035502958579881616,
+    "r15": 0.4818181818181819,
+    "base5": 338,
+    "base15": 220,
     "high15_price": 446,
     "window": 15,
     "cond": {
@@ -2798,30 +3553,30 @@
     "hit": [],
     "releasable": true,
     "partial": false,
-    "date": "2026-12-09",
-    "chg_pct": -0.054973821989528826
+    "date": "2026-12-10",
+    "chg_pct": -0.09695290858725758
    },
    "release_line": {
     "caps": {
-     "surge5": 541,
-     "surge15": 440,
+     "surge5": 702,
+     "surge15": 404,
      "high15": 446
     },
     "binding": "surge15",
-    "max_close": 439,
-    "cap": 440
+    "max_close": 403,
+    "cap": 404
    },
    "base_prev": {
     "date": "2026-12-03",
     "close": 338
    },
    "halt": {
-    "trigger": 535,
+    "trigger": 506,
     "ratio": 0.4,
-    "gap_pct": 0.4819944598337951
+    "gap_pct": 0.5521472392638036
    },
-   "since_design_pct": 0.06804733727810652,
-   "next_session": "2026-12-10",
+   "since_design_pct": -0.035502958579881616,
+   "next_session": "2026-12-11",
    "confirmed_release": null,
    "status": "before_judge",
    "expected_release_date": null,
@@ -2835,20 +3590,16 @@
     "hit": [],
     "release_line": {
      "caps": {
-      "surge5": 490,
-      "surge15": 385,
+      "surge5": 637,
+      "surge15": 354,
       "high15": 446
      },
      "binding": "surge15",
-     "max_close": 384,
-     "cap": 385
+     "max_close": 353,
+     "cap": 354
     }
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 660
-    },
     {
      "d": "2026-10-08",
      "c": 617
@@ -3024,6 +3775,10 @@
     {
      "d": "2026-12-09",
      "c": 361
+    },
+    {
+     "d": "2026-12-10",
+     "c": 326
     }
    ]
   },
@@ -3036,9 +3791,9 @@
    "act_date": "2026-12-03",
    "design_date": "2026-12-04",
    "free_date": null,
-   "ref_price": 23100.0,
+   "ref_price": 24250.0,
    "price_ok": true,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "stale": false,
    "halted_sessions": 0,
    "halted": false,
@@ -3053,20 +3808,20 @@
     "confidence": "low",
     "caution_days_15": 1
    },
-   "sessions_since_design": 4,
+   "sessions_since_design": 5,
    "judge_start": {
     "date": "2026-12-17",
-    "remaining_sessions": 6,
+    "remaining_sessions": 5,
     "projected": true,
     "reached": false,
     "earliest_release": "2026-12-18"
    },
    "latest": {
-    "close": 23100,
-    "r5": -0.05133470225872694,
-    "r15": 0.3999999999999999,
-    "base5": 24350,
-    "base15": 16500,
+    "close": 24250,
+    "r5": -0.06909788867562383,
+    "r15": 0.35474860335195535,
+    "base5": 26050,
+    "base15": 17900,
     "high15_price": 26350,
     "window": 15,
     "cond": {
@@ -3077,13 +3832,13 @@
     "hit": [],
     "releasable": true,
     "partial": false,
-    "date": "2026-12-09",
-    "chg_pct": 0.017621145374449254
+    "date": "2026-12-10",
+    "chg_pct": 0.04978354978354971
    },
    "release_line": {
     "caps": {
-     "surge5": 37772,
-     "surge15": 31325,
+     "surge5": 31175,
+     "surge15": 29278,
      "high15": 26350
     },
     "binding": "high15",
@@ -3095,12 +3850,12 @@
     "close": 26050
    },
    "halt": {
-    "trigger": 31800,
+    "trigger": 32350,
     "ratio": 0.4,
-    "gap_pct": 0.37662337662337664
+    "gap_pct": 0.33402061855670095
    },
-   "since_design_pct": -0.11324376199616126,
-   "next_session": "2026-12-10",
+   "since_design_pct": -0.06909788867562383,
+   "next_session": "2026-12-11",
    "confirmed_release": null,
    "status": "before_judge",
    "expected_release_date": null,
@@ -3114,8 +3869,8 @@
     "hit": [],
     "release_line": {
      "caps": {
-      "surge5": 41680,
-      "surge15": 35800,
+      "surge5": 34400,
+      "surge15": 33460,
       "high15": 26350
      },
      "binding": "high15",
@@ -3124,10 +3879,6 @@
     }
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 25350
-    },
     {
      "d": "2026-10-08",
      "c": 25400
@@ -3303,6 +4054,10 @@
     {
      "d": "2026-12-09",
      "c": 23100
+    },
+    {
+     "d": "2026-12-10",
+     "c": 24250
     }
    ]
   },
@@ -3315,9 +4070,9 @@
    "act_date": "2026-12-03",
    "design_date": "2026-12-04",
    "free_date": null,
-   "ref_price": 32950.0,
+   "ref_price": 34550.0,
    "price_ok": true,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "stale": false,
    "halted_sessions": 0,
    "halted": false,
@@ -3332,20 +4087,20 @@
     "confidence": "high",
     "caution_days_15": 1
    },
-   "sessions_since_design": 4,
+   "sessions_since_design": 5,
    "judge_start": {
     "date": "2026-12-17",
-    "remaining_sessions": 6,
+    "remaining_sessions": 5,
     "projected": true,
     "reached": false,
     "earliest_release": "2026-12-18"
    },
    "latest": {
-    "close": 32950,
-    "r5": 0.22263450834879417,
-    "r15": 1.0580886945658965,
-    "base5": 26950,
-    "base15": 16010,
+    "close": 34550,
+    "r5": -0.040277777777777746,
+    "r15": 1.0651524208009562,
+    "base5": 36000,
+    "base15": 16730,
     "high15_price": 39500,
     "window": 15,
     "cond": {
@@ -3358,30 +4113,30 @@
     ],
     "releasable": false,
     "partial": false,
-    "date": "2026-12-09",
-    "chg_pct": -0.10095497953615284
+    "date": "2026-12-10",
+    "chg_pct": 0.04855842185128978
    },
    "release_line": {
     "caps": {
-     "surge5": 57600,
-     "surge15": 33460,
+     "surge5": 53920,
+     "surge15": 30480,
      "high15": 39500
     },
     "binding": "surge15",
-    "max_close": 33450,
-    "cap": 33460
+    "max_close": 30450,
+    "cap": 30480
    },
    "base_prev": {
     "date": "2026-12-03",
     "close": 36000
    },
    "halt": {
-    "trigger": 51400,
+    "trigger": 46150,
     "ratio": 0.4,
-    "gap_pct": 0.5599393019726859
+    "gap_pct": 0.33574529667149067
    },
-   "since_design_pct": -0.08472222222222225,
-   "next_session": "2026-12-10",
+   "since_design_pct": -0.040277777777777746,
+   "next_session": "2026-12-11",
    "confirmed_release": null,
    "status": "before_judge",
    "expected_release_date": null,
@@ -3399,20 +4154,16 @@
     ],
     "release_line": {
      "caps": {
-      "surge5": 52200,
-      "surge15": 29278,
+      "surge5": 48865,
+      "surge15": 26670,
       "high15": 39500
      },
      "binding": "surge15",
-     "max_close": 29250,
-     "cap": 29278
+     "max_close": 26650,
+     "cap": 26670
     }
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 24850
-    },
     {
      "d": "2026-10-08",
      "c": 23800
@@ -3588,6 +4339,10 @@
     {
      "d": "2026-12-09",
      "c": 32950
+    },
+    {
+     "d": "2026-12-10",
+     "c": 34550
     }
    ]
   },
@@ -3600,9 +4355,9 @@
    "act_date": "2026-12-02",
    "design_date": "2026-12-03",
    "free_date": null,
-   "ref_price": 2770.0,
+   "ref_price": 2480.0,
    "price_ok": true,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "stale": false,
    "halted_sessions": 0,
    "halted": false,
@@ -3617,62 +4372,58 @@
     "confidence": "high",
     "caution_days_15": 2
    },
-   "sessions_since_design": 5,
+   "sessions_since_design": 6,
    "judge_start": {
     "date": "2026-12-16",
-    "remaining_sessions": 5,
+    "remaining_sessions": 4,
     "projected": true,
     "reached": false,
     "earliest_release": "2026-12-17"
    },
    "latest": {
-    "close": 2770,
-    "r5": 0.10358565737051784,
-    "r15": 1.3083333333333331,
-    "base5": 2510,
-    "base15": 1200,
+    "close": 2480,
+    "r5": -0.23926380368098155,
+    "r15": 0.982414068745004,
+    "base5": 3260,
+    "base15": 1251,
     "high15_price": 3420,
     "window": 15,
     "cond": {
      "surge5": false,
-     "surge15": true,
+     "surge15": false,
      "high15": false
     },
-    "hit": [
-     "surge15"
-    ],
-    "releasable": false,
+    "hit": [],
+    "releasable": true,
     "partial": false,
-    "date": "2026-12-09",
-    "chg_pct": 0.1663157894736842
+    "date": "2026-12-10",
+    "chg_pct": -0.10469314079422387
    },
    "release_line": {
     "caps": {
-     "surge5": 5216,
-     "surge15": 2502,
+     "surge5": 5472,
+     "surge15": 2294,
      "high15": 3420
     },
     "binding": "surge15",
-    "max_close": 2500,
-    "cap": 2502
+    "max_close": 2290,
+    "cap": 2294
    },
    "base_prev": {
     "date": "2026-12-02",
     "close": 2510
    },
    "halt": {
-    "trigger": 3325,
+    "trigger": 3880,
     "ratio": 0.4,
-    "gap_pct": 0.20036101083032487
+    "gap_pct": 0.564516129032258
    },
-   "since_design_pct": 0.10358565737051784,
-   "next_session": "2026-12-10",
+   "since_design_pct": -0.01195219123505975,
+   "next_session": "2026-12-11",
    "confirmed_release": null,
    "status": "before_judge",
    "expected_release_date": null,
-   "blockers": [
-    "surge15"
-   ],
+   "blockers": [],
    "alt": {
     "group": "B",
     "label": "불건전형",
@@ -3684,20 +4435,16 @@
     ],
     "release_line": {
      "caps": {
-      "surge5": 4727,
-      "surge15": 2189,
+      "surge5": 4959,
+      "surge15": 2007,
       "high15": 3420
      },
      "binding": "surge15",
-     "max_close": 2185,
-     "cap": 2189
+     "max_close": 2005,
+     "cap": 2007
     }
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 1805
-    },
     {
      "d": "2026-10-08",
      "c": 1750
@@ -3873,6 +4620,10 @@
     {
      "d": "2026-12-09",
      "c": 2770
+    },
+    {
+     "d": "2026-12-10",
+     "c": 2480
     }
    ]
   },
@@ -3885,11 +4636,11 @@
    "act_date": "2026-12-02",
    "design_date": "2026-12-03",
    "free_date": null,
-   "ref_price": 301.0,
+   "ref_price": 256.0,
    "price_ok": true,
-   "last_date": "2026-12-08",
-   "stale": true,
-   "halted_sessions": 1,
+   "last_date": "2026-12-10",
+   "stale": false,
+   "halted_sessions": 0,
    "halted": false,
    "group": {
     "key": "A",
@@ -3902,20 +4653,20 @@
     "confidence": "high",
     "caution_days_15": 1
    },
-   "sessions_since_design": 3,
+   "sessions_since_design": 4,
    "judge_start": {
-    "date": "2026-12-17",
-    "remaining_sessions": 7,
+    "date": "2026-12-18",
+    "remaining_sessions": 6,
     "projected": true,
     "reached": false,
-    "earliest_release": "2026-12-18"
+    "earliest_release": "2026-12-21"
    },
    "latest": {
-    "close": 285,
-    "r5": -0.18103448275862066,
-    "r15": 0.30733944954128445,
-    "base5": 348,
-    "base15": 218,
+    "close": 256,
+    "r5": -0.36,
+    "r15": -0.08896797153024916,
+    "base5": 400,
+    "base15": 281,
     "high15_price": 460,
     "window": 15,
     "cond": {
@@ -3926,13 +4677,13 @@
     "hit": [],
     "releasable": true,
     "partial": false,
-    "date": "2026-12-08",
-    "chg_pct": -0.14925373134328357
+    "date": "2026-12-10",
+    "chg_pct": -0.10175438596491226
    },
    "release_line": {
     "caps": {
-     "surge5": 640,
-     "surge15": 562,
+     "surge5": 736,
+     "surge15": 478,
      "high15": 460
     },
     "binding": "high15",
@@ -3946,10 +4697,10 @@
    "halt": {
     "trigger": 461,
     "ratio": 0.2,
-    "gap_pct": 0.6175438596491227
+    "gap_pct": 0.80078125
    },
-   "since_design_pct": -0.3804347826086957,
-   "next_session": "2026-12-09",
+   "since_design_pct": -0.4434782608695652,
+   "next_session": "2026-12-11",
    "confirmed_release": null,
    "status": "before_judge",
    "expected_release_date": null,
@@ -3963,20 +4714,16 @@
     "hit": [],
     "release_line": {
      "caps": {
-      "surge5": 580,
-      "surge15": 492,
+      "surge5": 667,
+      "surge15": 418,
       "high15": 460
      },
-     "binding": "high15",
-     "max_close": 459,
-     "cap": 460
+     "binding": "surge15",
+     "max_close": 418,
+     "cap": 418
     }
    },
    "spark": [
-    {
-     "d": "2026-08-06",
-     "c": 702
-    },
     {
      "d": "2026-08-10",
      "c": 607
@@ -4152,6 +4899,10 @@
     {
      "d": "2026-12-08",
      "c": 285
+    },
+    {
+     "d": "2026-12-10",
+     "c": 256
     }
    ]
   },
@@ -4164,9 +4915,9 @@
    "act_date": "2026-12-02",
    "design_date": "2026-12-03",
    "free_date": null,
-   "ref_price": 202.0,
+   "ref_price": 218.0,
    "price_ok": true,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "stale": false,
    "halted_sessions": 0,
    "halted": false,
@@ -4181,21 +4932,21 @@
     "confidence": "high",
     "caution_days_15": 1
    },
-   "sessions_since_design": 5,
+   "sessions_since_design": 6,
    "judge_start": {
     "date": "2026-12-16",
-    "remaining_sessions": 5,
+    "remaining_sessions": 4,
     "projected": true,
     "reached": false,
     "earliest_release": "2026-12-17"
    },
    "latest": {
-    "close": 202,
-    "r5": 0.2168674698795181,
-    "r15": 1.7671232876712328,
-    "base5": 166,
-    "base15": 73,
-    "high15_price": 202,
+    "close": 218,
+    "r5": 0.20441988950276246,
+    "r15": 2.353846153846154,
+    "base5": 181,
+    "base15": 65,
+    "high15_price": 218,
     "window": 15,
     "cond": {
      "surge5": false,
@@ -4208,30 +4959,30 @@
     ],
     "releasable": false,
     "partial": false,
-    "date": "2026-12-09",
-    "chg_pct": 0.0802139037433156
+    "date": "2026-12-10",
+    "chg_pct": 0.07920792079207928
    },
    "release_line": {
     "caps": {
-     "surge5": 290,
-     "surge15": 130,
-     "high15": 202
+     "surge5": 318,
+     "surge15": 148,
+     "high15": 218
     },
     "binding": "surge15",
-    "max_close": 129,
-    "cap": 130
+    "max_close": 147,
+    "cap": 148
    },
    "base_prev": {
     "date": "2026-12-02",
     "close": 166
    },
    "halt": {
-    "trigger": 225,
+    "trigger": 243,
     "ratio": 0.2,
-    "gap_pct": 0.11386138613861396
+    "gap_pct": 0.1146788990825689
    },
-   "since_design_pct": 0.2168674698795181,
-   "next_session": "2026-12-10",
+   "since_design_pct": 0.31325301204819267,
+   "next_session": "2026-12-11",
    "confirmed_release": null,
    "status": "before_judge",
    "expected_release_date": null,
@@ -4251,20 +5002,16 @@
     ],
     "release_line": {
      "caps": {
-      "surge5": 262,
-      "surge15": 114,
-      "high15": 202
+      "surge5": 289,
+      "surge15": 130,
+      "high15": 218
      },
      "binding": "surge15",
-     "max_close": 113,
-     "cap": 114
+     "max_close": 129,
+     "cap": 130
     }
    },
    "spark": [
-    {
-     "d": "2026-10-02",
-     "c": 578
-    },
     {
      "d": "2026-10-06",
      "c": 500
@@ -4440,6 +5187,10 @@
     {
      "d": "2026-12-09",
      "c": 202
+    },
+    {
+     "d": "2026-12-10",
+     "c": 218
     }
    ]
   },
@@ -4452,9 +5203,9 @@
    "act_date": "2026-12-01",
    "design_date": "2026-12-02",
    "free_date": null,
-   "ref_price": 24950.0,
+   "ref_price": 25650.0,
    "price_ok": true,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "stale": false,
    "halted_sessions": 0,
    "halted": false,
@@ -4469,21 +5220,21 @@
     "confidence": "high",
     "caution_days_15": 1
    },
-   "sessions_since_design": 6,
+   "sessions_since_design": 7,
    "judge_start": {
     "date": "2026-12-15",
-    "remaining_sessions": 4,
+    "remaining_sessions": 3,
     "projected": true,
     "reached": false,
     "earliest_release": "2026-12-16"
    },
    "latest": {
-    "close": 24950,
-    "r5": 0.27491057741440983,
-    "r15": 0.7484232655921514,
-    "base5": 19570,
-    "base15": 14270,
-    "high15_price": 24950,
+    "close": 25650,
+    "r5": 0.23913043478260865,
+    "r15": 0.7389830508474575,
+    "base5": 20700,
+    "base15": 14750,
+    "high15_price": 25650,
     "window": 15,
     "cond": {
      "surge5": false,
@@ -4495,18 +5246,18 @@
     ],
     "releasable": false,
     "partial": false,
-    "date": "2026-12-09",
-    "chg_pct": 0.0
+    "date": "2026-12-10",
+    "chg_pct": 0.028056112224448926
    },
    "release_line": {
     "caps": {
-     "surge5": 33120,
-     "surge15": 29500,
-     "high15": 24950
+     "surge5": 33440,
+     "surge15": 27000,
+     "high15": 25650
     },
     "binding": "high15",
-    "max_close": 24900,
-    "cap": 24950
+    "max_close": 25600,
+    "cap": 25650
    },
    "base_prev": {
     "date": "2026-12-01",
@@ -4515,10 +5266,10 @@
    "halt": {
     "trigger": 34950,
     "ratio": 0.4,
-    "gap_pct": 0.4008016032064128
+    "gap_pct": 0.36257309941520477
    },
-   "since_design_pct": 0.1631701631701632,
-   "next_session": "2026-12-10",
+   "since_design_pct": 0.19580419580419584,
+   "next_session": "2026-12-11",
    "confirmed_release": null,
    "status": "before_judge",
    "expected_release_date": null,
@@ -4536,20 +5287,16 @@
     ],
     "release_line": {
      "caps": {
-      "surge5": 30015,
-      "surge15": 25812,
-      "high15": 24950
+      "surge5": 30305,
+      "surge15": 23625,
+      "high15": 25650
      },
-     "binding": "high15",
-     "max_close": 24900,
-     "cap": 24950
+     "binding": "surge15",
+     "max_close": 23600,
+     "cap": 23625
     }
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 16350
-    },
     {
      "d": "2026-10-08",
      "c": 15510
@@ -4725,6 +5472,10 @@
     {
      "d": "2026-12-09",
      "c": 24950
+    },
+    {
+     "d": "2026-12-10",
+     "c": 25650
     }
    ]
   },
@@ -4737,9 +5488,9 @@
    "act_date": "2026-12-01",
    "design_date": "2026-12-02",
    "free_date": null,
-   "ref_price": 193300.0,
+   "ref_price": 213500.0,
    "price_ok": true,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "stale": false,
    "halted_sessions": 0,
    "halted": false,
@@ -4754,85 +5505,85 @@
     "confidence": "medium",
     "caution_days_15": 1
    },
-   "sessions_since_design": 6,
+   "sessions_since_design": 7,
    "judge_start": {
     "date": "2026-12-15",
-    "remaining_sessions": 4,
+    "remaining_sessions": 3,
     "projected": true,
     "reached": false,
     "earliest_release": "2026-12-16"
    },
    "latest": {
-    "close": 193300,
-    "r5": 0.13572267920094006,
-    "r15": 0.8550863723608446,
-    "base5": 170200,
-    "base15": 104200,
-    "high15_price": 199000,
+    "close": 213500,
+    "r5": 0.2341040462427746,
+    "r15": 0.8279109589041096,
+    "base5": 173000,
+    "base15": 116800,
+    "high15_price": 213500,
     "window": 15,
     "cond": {
      "surge5": false,
      "surge15": true,
-     "high15": false
+     "high15": true
     },
     "hit": [
-     "surge15"
+     "surge15",
+     "high15"
     ],
     "releasable": false,
     "partial": false,
-    "date": "2026-12-09",
-    "chg_pct": -0.02864321608040199
+    "date": "2026-12-10",
+    "chg_pct": 0.10450077599586138
    },
    "release_line": {
     "caps": {
-     "surge5": 250850,
-     "surge15": 204400,
-     "high15": 199000
+     "surge5": 241280,
+     "surge15": 191975,
+     "high15": 213500
     },
-    "binding": "high15",
-    "max_close": 198900,
-    "cap": 199000
+    "binding": "surge15",
+    "max_close": 191900,
+    "cap": 191975
    },
    "base_prev": {
     "date": "2026-12-01",
     "close": 184800
    },
    "halt": {
-    "trigger": 279000,
+    "trigger": 271000,
     "ratio": 0.4,
-    "gap_pct": 0.44335230212105525
+    "gap_pct": 0.26932084309133497
    },
-   "since_design_pct": 0.045995670995671034,
-   "next_session": "2026-12-10",
+   "since_design_pct": 0.15530303030303028,
+   "next_session": "2026-12-11",
    "confirmed_release": null,
    "status": "before_judge",
    "expected_release_date": null,
    "blockers": [
-    "surge15"
+    "surge15",
+    "high15"
    ],
    "alt": {
     "group": "A",
     "label": "급등형",
     "th5": 0.6,
     "th15": 1.0,
-    "releasable": true,
-    "hit": [],
+    "releasable": false,
+    "hit": [
+     "high15"
+    ],
     "release_line": {
      "caps": {
-      "surge5": 276800,
-      "surge15": 233600,
-      "high15": 199000
+      "surge5": 266240,
+      "surge15": 219400,
+      "high15": 213500
      },
      "binding": "high15",
-     "max_close": 198900,
-     "cap": 199000
+     "max_close": 213000,
+     "cap": 213500
     }
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 76800
-    },
     {
      "d": "2026-10-08",
      "c": 75200
@@ -5008,6 +5759,10 @@
     {
      "d": "2026-12-09",
      "c": 193300
+    },
+    {
+     "d": "2026-12-10",
+     "c": 213500
     }
    ]
   },
@@ -5020,9 +5775,9 @@
    "act_date": "2026-12-01",
    "design_date": "2026-12-02",
    "free_date": null,
-   "ref_price": 4100.0,
+   "ref_price": 4130.0,
    "price_ok": true,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "stale": false,
    "halted_sessions": 0,
    "halted": false,
@@ -5037,20 +5792,20 @@
     "confidence": "high",
     "caution_days_15": 4
    },
-   "sessions_since_design": 6,
+   "sessions_since_design": 7,
    "judge_start": {
     "date": "2026-12-15",
-    "remaining_sessions": 4,
+    "remaining_sessions": 3,
     "projected": true,
     "reached": false,
     "earliest_release": "2026-12-16"
    },
    "latest": {
-    "close": 4100,
-    "r5": -0.010856453558504175,
-    "r15": 0.42114384748700173,
-    "base5": 4145,
-    "base15": 2885,
+    "close": 4130,
+    "r5": -0.05383734249713634,
+    "r15": 0.44153577661431065,
+    "base5": 4365,
+    "base15": 2865,
     "high15_price": 4395,
     "window": 15,
     "cond": {
@@ -5061,13 +5816,13 @@
     "hit": [],
     "releasable": true,
     "partial": false,
-    "date": "2026-12-09",
-    "chg_pct": 0.0012210012210012167
+    "date": "2026-12-10",
+    "chg_pct": 0.007317073170731714
    },
    "release_line": {
     "caps": {
-     "surge5": 6984,
-     "surge15": 5730,
+     "surge5": 6464,
+     "surge15": 5210,
      "high15": 4395
     },
     "binding": "high15",
@@ -5081,10 +5836,10 @@
    "halt": {
     "trigger": 5740,
     "ratio": 0.4,
-    "gap_pct": 0.3999999999999999
+    "gap_pct": 0.38983050847457634
    },
-   "since_design_pct": -0.06712172923777016,
-   "next_session": "2026-12-10",
+   "since_design_pct": -0.060295790671217264,
+   "next_session": "2026-12-11",
    "confirmed_release": null,
    "status": "before_judge",
    "expected_release_date": null,
@@ -5098,8 +5853,8 @@
     "hit": [],
     "release_line": {
      "caps": {
-      "surge5": 6329,
-      "surge15": 5014,
+      "surge5": 5858,
+      "surge15": 4559,
       "high15": 4395
      },
      "binding": "high15",
@@ -5108,10 +5863,6 @@
     }
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 6100
-    },
     {
      "d": "2026-10-08",
      "c": 5690
@@ -5287,6 +6038,10 @@
     {
      "d": "2026-12-09",
      "c": 4100
+    },
+    {
+     "d": "2026-12-10",
+     "c": 4130
     }
    ]
   },
@@ -5299,9 +6054,9 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": 11690.0,
+   "ref_price": 12080.0,
    "price_ok": true,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "stale": false,
    "halted_sessions": 0,
    "halted": false,
@@ -5316,21 +6071,21 @@
     "confidence": "high",
     "caution_days_15": 2
    },
-   "sessions_since_design": 7,
+   "sessions_since_design": 8,
    "judge_start": {
     "date": "2026-12-14",
-    "remaining_sessions": 3,
+    "remaining_sessions": 2,
     "projected": true,
     "reached": false,
     "earliest_release": "2026-12-15"
    },
    "latest": {
-    "close": 11690,
-    "r5": 0.2026748971193415,
-    "r15": 1.6210762331838566,
-    "base5": 9720,
-    "base15": 4460,
-    "high15_price": 11690,
+    "close": 12080,
+    "r5": 0.06057945566286227,
+    "r15": 1.66079295154185,
+    "base5": 11390,
+    "base15": 4540,
+    "high15_price": 12080,
     "window": 15,
     "cond": {
      "surge5": false,
@@ -5343,30 +6098,30 @@
     ],
     "releasable": false,
     "partial": false,
-    "date": "2026-12-09",
-    "chg_pct": 0.05031446540880502
+    "date": "2026-12-10",
+    "chg_pct": 0.03336184773310524
    },
    "release_line": {
     "caps": {
-     "surge5": 18224,
-     "surge15": 9080,
-     "high15": 11690
+     "surge5": 18080,
+     "surge15": 8610,
+     "high15": 12080
     },
     "binding": "surge15",
-    "max_close": 9070,
-    "cap": 9080
+    "max_close": 8600,
+    "cap": 8610
    },
    "base_prev": {
     "date": "2026-11-30",
     "close": 9230
    },
    "halt": {
-    "trigger": 15590,
+    "trigger": 16370,
     "ratio": 0.4,
-    "gap_pct": 0.3336184773310522
+    "gap_pct": 0.3551324503311257
    },
-   "since_design_pct": 0.266522210184182,
-   "next_session": "2026-12-10",
+   "since_design_pct": 0.3087757313109425,
+   "next_session": "2026-12-11",
    "confirmed_release": null,
    "status": "before_judge",
    "expected_release_date": null,
@@ -5386,20 +6141,16 @@
     ],
     "release_line": {
      "caps": {
-      "surge5": 16516,
-      "surge15": 7945,
-      "high15": 11690
+      "surge5": 16385,
+      "surge15": 7534,
+      "high15": 12080
      },
      "binding": "surge15",
-     "max_close": 7940,
-     "cap": 7945
+     "max_close": 7530,
+     "cap": 7534
     }
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 7270
-    },
     {
      "d": "2026-10-08",
      "c": 6980
@@ -5575,6 +6326,10 @@
     {
      "d": "2026-12-09",
      "c": 11690
+    },
+    {
+     "d": "2026-12-10",
+     "c": 12080
     }
    ]
   },
@@ -5587,9 +6342,9 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": 26600.0,
+   "ref_price": 28750.0,
    "price_ok": true,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "stale": false,
    "halted_sessions": 0,
    "halted": false,
@@ -5604,20 +6359,20 @@
     "confidence": "low",
     "caution_days_15": 1
    },
-   "sessions_since_design": 7,
+   "sessions_since_design": 8,
    "judge_start": {
     "date": "2026-12-14",
-    "remaining_sessions": 3,
+    "remaining_sessions": 2,
     "projected": true,
     "reached": false,
     "earliest_release": "2026-12-15"
    },
    "latest": {
-    "close": 26600,
-    "r5": -0.10437710437710435,
-    "r15": -0.08591065292096223,
-    "base5": 29700,
-    "base15": 29100,
+    "close": 28750,
+    "r5": -0.07556270096463025,
+    "r15": -0.013722126929674117,
+    "base5": 31100,
+    "base15": 29150,
     "high15_price": 31850,
     "window": 15,
     "cond": {
@@ -5628,13 +6383,13 @@
     "hit": [],
     "releasable": true,
     "partial": false,
-    "date": "2026-12-09",
-    "chg_pct": -0.050000000000000044
+    "date": "2026-12-10",
+    "chg_pct": 0.08082706766917291
    },
    "release_line": {
     "caps": {
-     "surge5": 45095,
-     "surge15": 51012,
+     "surge5": 40600,
+     "surge15": 44625,
      "high15": 31850
     },
     "binding": "high15",
@@ -5646,12 +6401,12 @@
     "close": 31850
    },
    "halt": {
-    "trigger": 39200,
+    "trigger": 37250,
     "ratio": 0.4,
-    "gap_pct": 0.4736842105263157
+    "gap_pct": 0.29565217391304355
    },
-   "since_design_pct": -0.1648351648351648,
-   "next_session": "2026-12-10",
+   "since_design_pct": -0.09733124018838302,
+   "next_session": "2026-12-11",
    "confirmed_release": null,
    "status": "before_judge",
    "expected_release_date": null,
@@ -5665,8 +6420,8 @@
     "hit": [],
     "release_line": {
      "caps": {
-      "surge5": 49760,
-      "surge15": 58300,
+      "surge5": 44800,
+      "surge15": 51000,
       "high15": 31850
      },
      "binding": "high15",
@@ -5675,10 +6430,6 @@
     }
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 52400
-    },
     {
      "d": "2026-10-08",
      "c": 53000
@@ -5854,6 +6605,10 @@
     {
      "d": "2026-12-09",
      "c": 26600
+    },
+    {
+     "d": "2026-12-10",
+     "c": 28750
     }
    ]
   },
@@ -5866,9 +6621,9 @@
    "act_date": "2026-11-27",
    "design_date": "2026-11-30",
    "free_date": null,
-   "ref_price": 3380.0,
+   "ref_price": 3445.0,
    "price_ok": true,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "stale": false,
    "halted_sessions": 0,
    "halted": false,
@@ -5883,20 +6638,20 @@
     "confidence": "high",
     "caution_days_15": 1
    },
-   "sessions_since_design": 8,
+   "sessions_since_design": 9,
    "judge_start": {
     "date": "2026-12-11",
-    "remaining_sessions": 2,
+    "remaining_sessions": 1,
     "projected": true,
     "reached": false,
     "earliest_release": "2026-12-14"
    },
    "latest": {
-    "close": 3380,
-    "r5": -0.06371191135734067,
-    "r15": 0.54337899543379,
-    "base5": 3610,
-    "base15": 2190,
+    "close": 3445,
+    "r5": -0.06891891891891888,
+    "r15": 0.5875576036866359,
+    "base5": 3700,
+    "base15": 2170,
     "high15_price": 4405,
     "window": 15,
     "cond": {
@@ -5907,30 +6662,30 @@
     "hit": [],
     "releasable": true,
     "partial": false,
-    "date": "2026-12-09",
-    "chg_pct": 0.005952380952380931
+    "date": "2026-12-10",
+    "chg_pct": 0.019230769230769162
    },
    "release_line": {
     "caps": {
-     "surge5": 5920,
-     "surge15": 4340,
+     "surge5": 5392,
+     "surge15": 4310,
      "high15": 4405
     },
     "binding": "surge15",
-    "max_close": 4335,
-    "cap": 4340
+    "max_close": 4305,
+    "cap": 4310
    },
    "base_prev": {
     "date": "2026-11-27",
     "close": 4405
    },
    "halt": {
-    "trigger": 4705,
+    "trigger": 4735,
     "ratio": 0.4,
-    "gap_pct": 0.3920118343195267
+    "gap_pct": 0.37445573294629897
    },
-   "since_design_pct": -0.2326901248581158,
-   "next_session": "2026-12-10",
+   "since_design_pct": -0.21793416572077184,
+   "next_session": "2026-12-11",
    "confirmed_release": null,
    "status": "before_judge",
    "expected_release_date": null,
@@ -5944,20 +6699,16 @@
     "hit": [],
     "release_line": {
      "caps": {
-      "surge5": 5365,
-      "surge15": 3798,
+      "surge5": 4886,
+      "surge15": 3771,
       "high15": 4405
      },
      "binding": "surge15",
-     "max_close": 3795,
-     "cap": 3798
+     "max_close": 3770,
+     "cap": 3771
     }
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 2735
-    },
     {
      "d": "2026-10-08",
      "c": 2735
@@ -6133,6 +6884,10 @@
     {
      "d": "2026-12-09",
      "c": 3380
+    },
+    {
+     "d": "2026-12-10",
+     "c": 3445
     }
    ]
   },
@@ -6145,9 +6900,9 @@
    "act_date": "2026-11-25",
    "design_date": "2026-11-26",
    "free_date": null,
-   "ref_price": 7830.0,
+   "ref_price": 7840.0,
    "price_ok": true,
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "stale": false,
    "halted_sessions": 0,
    "halted": false,
@@ -6162,7 +6917,7 @@
     "confidence": "medium",
     "caution_days_15": 1
    },
-   "sessions_since_design": 10,
+   "sessions_since_design": 11,
    "judge_start": {
     "date": "2026-12-09",
     "remaining_sessions": 0,
@@ -6171,12 +6926,12 @@
     "earliest_release": "2026-12-10"
    },
    "latest": {
-    "close": 7830,
-    "r5": 0.12017167381974247,
-    "r15": 0.6730769230769231,
-    "base5": 6990,
-    "base15": 4680,
-    "high15_price": 7830,
+    "close": 7840,
+    "r5": 0.0843706777316735,
+    "r15": 0.6592592592592592,
+    "base5": 7230,
+    "base15": 4725,
+    "high15_price": 7840,
     "window": 15,
     "cond": {
      "surge5": false,
@@ -6188,30 +6943,30 @@
     ],
     "releasable": false,
     "partial": false,
-    "date": "2026-12-09",
-    "chg_pct": 0.016883116883116944
+    "date": "2026-12-10",
+    "chg_pct": 0.0012771392081736277
    },
    "release_line": {
     "caps": {
-     "surge5": 10484,
-     "surge15": 8269,
-     "high15": 7830
+     "surge5": 9700,
+     "surge15": 7682,
+     "high15": 7840
     },
-    "binding": "high15",
-    "max_close": 7820,
-    "cap": 7830
+    "binding": "surge15",
+    "max_close": 7680,
+    "cap": 7682
    },
    "base_prev": {
     "date": "2026-11-25",
     "close": 7420
    },
    "halt": {
-    "trigger": 10780,
+    "trigger": 10970,
     "ratio": 0.4,
-    "gap_pct": 0.3767560664112388
+    "gap_pct": 0.39923469387755106
    },
-   "since_design_pct": 0.05525606469002686,
-   "next_session": "2026-12-10",
+   "since_design_pct": 0.05660377358490565,
+   "next_session": "2026-12-11",
    "confirmed_release": null,
    "status": "blocked",
    "expected_release_date": null,
@@ -6229,20 +6984,16 @@
     ],
     "release_line": {
      "caps": {
-      "surge5": 11568,
-      "surge15": 9450,
-      "high15": 7830
+      "surge5": 10704,
+      "surge15": 8780,
+      "high15": 7840
      },
      "binding": "high15",
-     "max_close": 7820,
-     "cap": 7830
+     "max_close": 7830,
+     "cap": 7840
     }
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 6280
-    },
     {
      "d": "2026-10-08",
      "c": 6070
@@ -6418,6 +7169,10 @@
     {
      "d": "2026-12-09",
      "c": 7830
+    },
+    {
+     "d": "2026-12-10",
+     "c": 7840
     }
    ]
   },
@@ -6434,7 +7189,7 @@
    "price_ok": true,
    "last_date": "2026-10-22",
    "stale": true,
-   "halted_sessions": 34,
+   "halted_sessions": 35,
    "halted": true,
    "group": {
     "key": "A",
@@ -6713,7 +7468,7 @@
    "price_ok": true,
    "last_date": "2026-10-23",
    "stale": true,
-   "halted_sessions": 33,
+   "halted_sessions": 34,
    "halted": true,
    "group": {
     "key": "A",
@@ -6992,7 +7747,7 @@
    "price_ok": true,
    "last_date": "2026-10-22",
    "stale": true,
-   "halted_sessions": 34,
+   "halted_sessions": 35,
    "halted": true,
    "group": {
     "key": "A",
@@ -7548,10 +8303,10 @@
    "act_date": "2026-12-02",
    "design_date": "2026-12-03",
    "free_date": null,
-   "ref_price": 2730.0,
+   "ref_price": 2675.0,
    "price_ok": true,
    "design_date_note": "지정일이 해당 종목 매매거래일에 없어 직전 거래일로 대체",
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "stale": false,
    "halted_sessions": 0,
    "halted": false,
@@ -7566,20 +8321,20 @@
     "confidence": "high",
     "caution_days_15": 3
    },
-   "sessions_since_design": 5,
+   "sessions_since_design": 6,
    "judge_start": {
     "date": "2026-12-16",
-    "remaining_sessions": 5,
+    "remaining_sessions": 4,
     "projected": true,
     "reached": false,
     "earliest_release": "2026-12-17"
    },
    "latest": {
-    "close": 2730,
-    "r5": 0.10303030303030303,
-    "r15": 2.7916666666666665,
-    "base5": 2475,
-    "base15": 720,
+    "close": 2675,
+    "r5": -0.06794425087108014,
+    "r15": 2.331257783312578,
+    "base5": 2870,
+    "base15": 803,
     "high15_price": 3020,
     "window": 15,
     "cond": {
@@ -7592,30 +8347,30 @@
     ],
     "releasable": false,
     "partial": false,
-    "date": "2026-12-09",
-    "chg_pct": -0.04878048780487809
+    "date": "2026-12-10",
+    "chg_pct": -0.020146520146520186
    },
    "release_line": {
     "caps": {
-     "surge5": 4592,
-     "surge15": 1606,
+     "surge5": 4832,
+     "surge15": 2086,
      "high15": 3020
     },
     "binding": "surge15",
-    "max_close": 1605,
-    "cap": 1606
+    "max_close": 2085,
+    "cap": 2086
    },
    "base_prev": {
     "date": "2026-11-30",
     "close": 2475
    },
    "halt": {
-    "trigger": 4020,
+    "trigger": 3825,
     "ratio": 0.4,
-    "gap_pct": 0.4725274725274726
+    "gap_pct": 0.4299065420560748
    },
-   "since_design_pct": 0.10303030303030303,
-   "next_session": "2026-12-10",
+   "since_design_pct": 0.08080808080808088,
+   "next_session": "2026-12-11",
    "confirmed_release": null,
    "status": "before_judge",
    "expected_release_date": null,
@@ -7633,20 +8388,16 @@
     ],
     "release_line": {
      "caps": {
-      "surge5": 4162,
-      "surge15": 1405,
+      "surge5": 4379,
+      "surge15": 1825,
       "high15": 3020
      },
      "binding": "surge15",
-     "max_close": 1405,
-     "cap": 1405
+     "max_close": 1825,
+     "cap": 1825
     }
    },
    "spark": [
-    {
-     "d": "2026-10-02",
-     "c": 696
-    },
     {
      "d": "2026-10-06",
      "c": 695
@@ -7822,6 +8573,10 @@
     {
      "d": "2026-12-09",
      "c": 2730
+    },
+    {
+     "d": "2026-12-10",
+     "c": 2675
     }
    ]
   }
@@ -7830,464 +8585,387 @@
   "warning": [
    {
     "tier": "warning",
-    "code": "471800",
-    "name": "에이엘로봇",
+    "code": "158430",
+    "name": "아톤",
     "market": "코스닥",
     "reason": null,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
+    "act_date": "2026-12-10",
+    "design_date": "2026-12-11",
     "free_date": null,
-    "ref_price": 20700.0,
+    "ref_price": 9680.0,
     "spark": [
-     {
-      "d": "2026-11-18",
-      "c": 13270
-     },
-     {
-      "d": "2026-11-19",
-      "c": 13490
-     },
-     {
-      "d": "2026-11-20",
-      "c": 9970
-     },
-     {
-      "d": "2026-11-23",
-      "c": 11160
-     },
-     {
-      "d": "2026-11-24",
-      "c": 11260
-     },
-     {
-      "d": "2026-11-25",
-      "c": 9580
-     },
-     {
-      "d": "2026-11-26",
-      "c": 9260
-     },
-     {
-      "d": "2026-11-27",
-      "c": 11340
-     },
-     {
-      "d": "2026-11-30",
-      "c": 11370
-     },
-     {
-      "d": "2026-12-01",
-      "c": 13190
-     },
-     {
-      "d": "2026-12-02",
-      "c": 12050
-     },
-     {
-      "d": "2026-12-03",
-      "c": 15820
-     },
-     {
-      "d": "2026-12-04",
-      "c": 14350
-     },
-     {
-      "d": "2026-12-07",
-      "c": 14180
-     },
-     {
-      "d": "2026-12-08",
-      "c": 17380
-     },
-     {
-      "d": "2026-12-09",
-      "c": 20550
-     }
-    ]
-   },
-   {
-    "tier": "warning",
-    "code": "067920",
-    "name": "이글루",
-    "market": "코스닥",
-    "reason": null,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
-    "free_date": null,
-    "ref_price": 13250.0,
-    "spark": [
-     {
-      "d": "2026-10-07",
-      "c": 6330
-     },
      {
       "d": "2026-10-08",
-      "c": 6130
+      "c": 6530
      },
      {
       "d": "2026-10-12",
-      "c": 5960
+      "c": 6110
      },
      {
       "d": "2026-10-13",
-      "c": 6150
+      "c": 6050
      },
      {
       "d": "2026-10-14",
-      "c": 6130
-     },
-     {
-      "d": "2026-10-15",
       "c": 5920
      },
      {
+      "d": "2026-10-15",
+      "c": 5140
+     },
+     {
       "d": "2026-10-16",
-      "c": 6130
+      "c": 5490
      },
      {
       "d": "2026-10-19",
-      "c": 6130
+      "c": 5620
      },
      {
       "d": "2026-10-20",
-      "c": 6030
+      "c": 5110
      },
      {
       "d": "2026-10-21",
-      "c": 5880
+      "c": 5190
      },
      {
       "d": "2026-10-22",
-      "c": 5890
+      "c": 4950
      },
      {
       "d": "2026-10-23",
-      "c": 5730
+      "c": 4950
      },
      {
       "d": "2026-10-26",
+      "c": 4955
+     },
+     {
+      "d": "2026-10-27",
+      "c": 5210
+     },
+     {
+      "d": "2026-10-28",
+      "c": 5580
+     },
+     {
+      "d": "2026-10-29",
+      "c": 5090
+     },
+     {
+      "d": "2026-10-30",
+      "c": 5060
+     },
+     {
+      "d": "2026-11-02",
+      "c": 5120
+     },
+     {
+      "d": "2026-11-03",
+      "c": 5070
+     },
+     {
+      "d": "2026-11-04",
+      "c": 4815
+     },
+     {
+      "d": "2026-11-05",
+      "c": 4480
+     },
+     {
+      "d": "2026-11-06",
+      "c": 4320
+     },
+     {
+      "d": "2026-11-09",
+      "c": 4315
+     },
+     {
+      "d": "2026-11-10",
+      "c": 4580
+     },
+     {
+      "d": "2026-11-11",
+      "c": 4700
+     },
+     {
+      "d": "2026-11-12",
+      "c": 4635
+     },
+     {
+      "d": "2026-11-13",
+      "c": 4575
+     },
+     {
+      "d": "2026-11-16",
+      "c": 4270
+     },
+     {
+      "d": "2026-11-17",
+      "c": 4015
+     },
+     {
+      "d": "2026-11-18",
+      "c": 4265
+     },
+     {
+      "d": "2026-11-19",
+      "c": 4355
+     },
+     {
+      "d": "2026-11-20",
+      "c": 4010
+     },
+     {
+      "d": "2026-11-23",
+      "c": 3940
+     },
+     {
+      "d": "2026-11-24",
+      "c": 3995
+     },
+     {
+      "d": "2026-11-25",
+      "c": 4120
+     },
+     {
+      "d": "2026-11-26",
+      "c": 4305
+     },
+     {
+      "d": "2026-11-27",
+      "c": 5100
+     },
+     {
+      "d": "2026-11-30",
+      "c": 6630
+     },
+     {
+      "d": "2026-12-01",
+      "c": 6380
+     },
+     {
+      "d": "2026-12-02",
       "c": 5700
      },
      {
-      "d": "2026-10-27",
-      "c": 5880
-     },
-     {
-      "d": "2026-10-28",
-      "c": 6290
-     },
-     {
-      "d": "2026-10-29",
-      "c": 5830
-     },
-     {
-      "d": "2026-10-30",
-      "c": 6000
-     },
-     {
-      "d": "2026-11-02",
-      "c": 6190
-     },
-     {
-      "d": "2026-11-03",
-      "c": 6420
-     },
-     {
-      "d": "2026-11-04",
-      "c": 6040
-     },
-     {
-      "d": "2026-11-05",
-      "c": 5920
-     },
-     {
-      "d": "2026-11-06",
-      "c": 5650
-     },
-     {
-      "d": "2026-11-09",
-      "c": 5810
-     },
-     {
-      "d": "2026-11-10",
-      "c": 6090
-     },
-     {
-      "d": "2026-11-11",
-      "c": 6150
-     },
-     {
-      "d": "2026-11-12",
-      "c": 6430
-     },
-     {
-      "d": "2026-11-13",
-      "c": 6100
-     },
-     {
-      "d": "2026-11-16",
-      "c": 6120
-     },
-     {
-      "d": "2026-11-17",
-      "c": 5860
-     },
-     {
-      "d": "2026-11-18",
-      "c": 6240
-     },
-     {
-      "d": "2026-11-19",
-      "c": 6770
-     },
-     {
-      "d": "2026-11-20",
-      "c": 6560
-     },
-     {
-      "d": "2026-11-23",
-      "c": 6340
-     },
-     {
-      "d": "2026-11-24",
-      "c": 6240
-     },
-     {
-      "d": "2026-11-25",
-      "c": 7090
-     },
-     {
-      "d": "2026-11-26",
-      "c": 6950
-     },
-     {
-      "d": "2026-11-27",
-      "c": 7100
-     },
-     {
-      "d": "2026-11-30",
-      "c": 7450
-     },
-     {
-      "d": "2026-12-01",
-      "c": 7640
-     },
-     {
-      "d": "2026-12-02",
-      "c": 7170
-     },
-     {
       "d": "2026-12-03",
-      "c": 7870
+      "c": 7400
      },
      {
       "d": "2026-12-04",
-      "c": 7550
+      "c": 7140
      },
      {
       "d": "2026-12-07",
-      "c": 9680
+      "c": 9170
      },
      {
       "d": "2026-12-08",
-      "c": 12580
+      "c": 9190
      },
      {
       "d": "2026-12-09",
-      "c": 12590
+      "c": 9020
+     },
+     {
+      "d": "2026-12-10",
+      "c": 9710
      }
     ]
    },
    {
     "tier": "warning",
-    "code": "465480",
-    "name": "인스피언",
+    "code": "263860",
+    "name": "지니언스",
     "market": "코스닥",
     "reason": null,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
+    "act_date": "2026-12-10",
+    "design_date": "2026-12-11",
     "free_date": null,
-    "ref_price": 6960.0,
+    "ref_price": 72100.0,
     "spark": [
      {
-      "d": "2026-10-07",
-      "c": 3790
-     },
-     {
       "d": "2026-10-08",
-      "c": 3780
+      "c": 24000
      },
      {
       "d": "2026-10-12",
-      "c": 3715
+      "c": 22050
      },
      {
       "d": "2026-10-13",
-      "c": 3890
+      "c": 22900
      },
      {
       "d": "2026-10-14",
-      "c": 3645
+      "c": 23100
      },
      {
       "d": "2026-10-15",
-      "c": 3630
+      "c": 20950
      },
      {
       "d": "2026-10-16",
-      "c": 3540
+      "c": 21900
      },
      {
       "d": "2026-10-19",
-      "c": 3680
+      "c": 21750
      },
      {
       "d": "2026-10-20",
-      "c": 3645
+      "c": 21350
      },
      {
       "d": "2026-10-21",
-      "c": 3480
+      "c": 20450
      },
      {
       "d": "2026-10-22",
-      "c": 3265
+      "c": 20650
      },
      {
       "d": "2026-10-23",
-      "c": 3150
+      "c": 19280
      },
      {
       "d": "2026-10-26",
-      "c": 3255
+      "c": 19390
      },
      {
       "d": "2026-10-27",
-      "c": 3245
+      "c": 21300
      },
      {
       "d": "2026-10-28",
-      "c": 3275
+      "c": 27300
      },
      {
       "d": "2026-10-29",
-      "c": 3345
+      "c": 25050
      },
      {
       "d": "2026-10-30",
-      "c": 3175
+      "c": 26650
      },
      {
       "d": "2026-11-02",
-      "c": 3160
+      "c": 27350
      },
      {
       "d": "2026-11-03",
-      "c": 3070
+      "c": 29200
      },
      {
       "d": "2026-11-04",
-      "c": 3190
+      "c": 25550
      },
      {
       "d": "2026-11-05",
-      "c": 3105
+      "c": 23250
      },
      {
       "d": "2026-11-06",
-      "c": 2945
+      "c": 23400
      },
      {
       "d": "2026-11-09",
-      "c": 2915
+      "c": 23900
      },
      {
       "d": "2026-11-10",
-      "c": 3160
+      "c": 25800
      },
      {
       "d": "2026-11-11",
-      "c": 3215
+      "c": 25800
      },
      {
       "d": "2026-11-12",
-      "c": 3325
+      "c": 33300
      },
      {
       "d": "2026-11-13",
-      "c": 3250
+      "c": 34150
      },
      {
       "d": "2026-11-16",
-      "c": 3070
+      "c": 34750
      },
      {
       "d": "2026-11-17",
-      "c": 2895
+      "c": 36600
      },
      {
       "d": "2026-11-18",
-      "c": 3000
+      "c": 35950
      },
      {
       "d": "2026-11-19",
-      "c": 3000
+      "c": 38550
      },
      {
       "d": "2026-11-20",
-      "c": 2910
+      "c": 34400
      },
      {
       "d": "2026-11-23",
-      "c": 2870
+      "c": 35600
      },
      {
       "d": "2026-11-24",
-      "c": 2940
+      "c": 34500
      },
      {
       "d": "2026-11-25",
-      "c": 2940
+      "c": 41750
      },
      {
       "d": "2026-11-26",
-      "c": 3030
+      "c": 40100
      },
      {
       "d": "2026-11-27",
-      "c": 3095
+      "c": 40850
      },
      {
       "d": "2026-11-30",
-      "c": 3345
+      "c": 48400
      },
      {
       "d": "2026-12-01",
-      "c": 3195
+      "c": 47450
      },
      {
       "d": "2026-12-02",
-      "c": 3200
+      "c": 47050
      },
      {
       "d": "2026-12-03",
-      "c": 3375
+      "c": 51900
      },
      {
       "d": "2026-12-04",
-      "c": 3675
+      "c": 54800
      },
      {
       "d": "2026-12-07",
-      "c": 4825
+      "c": 70700
      },
      {
       "d": "2026-12-08",
-      "c": 6270
+      "c": 67500
      },
      {
       "d": "2026-12-09",
-      "c": 6460
+      "c": 66000
+     },
+     {
+      "d": "2026-12-10",
+      "c": 72400
      }
     ]
    }
@@ -8297,20 +8975,20 @@
  "preannounce": [
   {
    "tier": "caution",
-   "code": "041460",
-   "name": "한국전자인증",
+   "code": "010280",
+   "name": "아이티센엔텍",
    "market": "코스닥",
    "reason": "투자경고 지정예고",
-   "act_date": "2026-12-09",
-   "design_date": "2026-12-10",
+   "act_date": "2026-12-10",
+   "design_date": "2026-12-11",
    "free_date": null,
-   "ref_price": 5300.0,
+   "ref_price": 10820.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 5120,
-    "r3": 0.31450577663671364,
-    "r5": 0.5802469135802468,
-    "r15": 0.7297297297297298,
+    "date": "2026-12-10",
+    "close": 10880,
+    "r3": 0.5609756097560976,
+    "r5": 0.6385542168674698,
+    "r15": 0.7806873977086743,
     "high15": true
    },
    "window": {
@@ -8319,9 +8997,1235 @@
    },
    "spark": [
     {
-     "d": "2026-10-07",
-     "c": 3385
+     "d": "2026-10-08",
+     "c": 5720
     },
+    {
+     "d": "2026-10-12",
+     "c": 5420
+    },
+    {
+     "d": "2026-10-13",
+     "c": 5420
+    },
+    {
+     "d": "2026-10-14",
+     "c": 5490
+    },
+    {
+     "d": "2026-10-15",
+     "c": 5270
+    },
+    {
+     "d": "2026-10-16",
+     "c": 5350
+    },
+    {
+     "d": "2026-10-19",
+     "c": 5520
+    },
+    {
+     "d": "2026-10-20",
+     "c": 5510
+    },
+    {
+     "d": "2026-10-21",
+     "c": 5290
+    },
+    {
+     "d": "2026-10-22",
+     "c": 5350
+    },
+    {
+     "d": "2026-10-23",
+     "c": 5280
+    },
+    {
+     "d": "2026-10-26",
+     "c": 5220
+    },
+    {
+     "d": "2026-10-27",
+     "c": 5250
+    },
+    {
+     "d": "2026-10-28",
+     "c": 5300
+    },
+    {
+     "d": "2026-10-29",
+     "c": 4930
+    },
+    {
+     "d": "2026-10-30",
+     "c": 4950
+    },
+    {
+     "d": "2026-11-02",
+     "c": 5020
+    },
+    {
+     "d": "2026-11-03",
+     "c": 4940
+    },
+    {
+     "d": "2026-11-04",
+     "c": 5080
+    },
+    {
+     "d": "2026-11-05",
+     "c": 4975
+    },
+    {
+     "d": "2026-11-06",
+     "c": 4800
+    },
+    {
+     "d": "2026-11-09",
+     "c": 4770
+    },
+    {
+     "d": "2026-11-10",
+     "c": 4895
+    },
+    {
+     "d": "2026-11-11",
+     "c": 5050
+    },
+    {
+     "d": "2026-11-12",
+     "c": 5080
+    },
+    {
+     "d": "2026-11-13",
+     "c": 5540
+    },
+    {
+     "d": "2026-11-16",
+     "c": 5680
+    },
+    {
+     "d": "2026-11-17",
+     "c": 5890
+    },
+    {
+     "d": "2026-11-18",
+     "c": 6100
+    },
+    {
+     "d": "2026-11-19",
+     "c": 6110
+    },
+    {
+     "d": "2026-11-20",
+     "c": 5660
+    },
+    {
+     "d": "2026-11-23",
+     "c": 5790
+    },
+    {
+     "d": "2026-11-24",
+     "c": 5840
+    },
+    {
+     "d": "2026-11-25",
+     "c": 5880
+    },
+    {
+     "d": "2026-11-26",
+     "c": 5770
+    },
+    {
+     "d": "2026-11-27",
+     "c": 5790
+    },
+    {
+     "d": "2026-11-30",
+     "c": 5930
+    },
+    {
+     "d": "2026-12-01",
+     "c": 6130
+    },
+    {
+     "d": "2026-12-02",
+     "c": 6540
+    },
+    {
+     "d": "2026-12-03",
+     "c": 6640
+    },
+    {
+     "d": "2026-12-04",
+     "c": 6440
+    },
+    {
+     "d": "2026-12-07",
+     "c": 6970
+    },
+    {
+     "d": "2026-12-08",
+     "c": 7150
+    },
+    {
+     "d": "2026-12-09",
+     "c": 9020
+    },
+    {
+     "d": "2026-12-10",
+     "c": 10880
+    }
+   ]
+  },
+  {
+   "tier": "caution",
+   "code": "065170",
+   "name": "비엘팜텍",
+   "market": "코스닥",
+   "reason": "투자경고 지정예고",
+   "act_date": "2026-12-10",
+   "design_date": "2026-12-11",
+   "free_date": null,
+   "ref_price": 1783.0,
+   "latest": {
+    "date": "2026-12-10",
+    "close": 1783,
+    "r3": 0.28736462093862825,
+    "r5": 0.18079470198675507,
+    "r15": 0.3217197924388435,
+    "high15": true
+   },
+   "window": {
+    "used_sessions": null,
+    "left_sessions": null
+   },
+   "spark": [
+    {
+     "d": "2026-10-08",
+     "c": 2380
+    },
+    {
+     "d": "2026-10-12",
+     "c": 2145
+    },
+    {
+     "d": "2026-10-13",
+     "c": 2130
+    },
+    {
+     "d": "2026-10-14",
+     "c": 2105
+    },
+    {
+     "d": "2026-10-15",
+     "c": 1975
+    },
+    {
+     "d": "2026-10-16",
+     "c": 2075
+    },
+    {
+     "d": "2026-10-19",
+     "c": 2085
+    },
+    {
+     "d": "2026-10-20",
+     "c": 1991
+    },
+    {
+     "d": "2026-10-21",
+     "c": 1991
+    },
+    {
+     "d": "2026-10-22",
+     "c": 1925
+    },
+    {
+     "d": "2026-10-23",
+     "c": 1901
+    },
+    {
+     "d": "2026-10-26",
+     "c": 1832
+    },
+    {
+     "d": "2026-10-27",
+     "c": 1870
+    },
+    {
+     "d": "2026-10-28",
+     "c": 1767
+    },
+    {
+     "d": "2026-10-29",
+     "c": 1791
+    },
+    {
+     "d": "2026-10-30",
+     "c": 1681
+    },
+    {
+     "d": "2026-11-02",
+     "c": 1684
+    },
+    {
+     "d": "2026-11-03",
+     "c": 1630
+    },
+    {
+     "d": "2026-11-04",
+     "c": 1712
+    },
+    {
+     "d": "2026-11-05",
+     "c": 1624
+    },
+    {
+     "d": "2026-11-06",
+     "c": 1612
+    },
+    {
+     "d": "2026-11-09",
+     "c": 1606
+    },
+    {
+     "d": "2026-11-10",
+     "c": 1693
+    },
+    {
+     "d": "2026-11-11",
+     "c": 1771
+    },
+    {
+     "d": "2026-11-12",
+     "c": 1676
+    },
+    {
+     "d": "2026-11-13",
+     "c": 1600
+    },
+    {
+     "d": "2026-11-16",
+     "c": 1528
+    },
+    {
+     "d": "2026-11-17",
+     "c": 1384
+    },
+    {
+     "d": "2026-11-18",
+     "c": 1404
+    },
+    {
+     "d": "2026-11-19",
+     "c": 1349
+    },
+    {
+     "d": "2026-11-20",
+     "c": 1317
+    },
+    {
+     "d": "2026-11-23",
+     "c": 1277
+    },
+    {
+     "d": "2026-11-24",
+     "c": 1350
+    },
+    {
+     "d": "2026-11-25",
+     "c": 1275
+    },
+    {
+     "d": "2026-11-26",
+     "c": 1370
+    },
+    {
+     "d": "2026-11-27",
+     "c": 1421
+    },
+    {
+     "d": "2026-11-30",
+     "c": 1480
+    },
+    {
+     "d": "2026-12-01",
+     "c": 1476
+    },
+    {
+     "d": "2026-12-02",
+     "c": 1476
+    },
+    {
+     "d": "2026-12-03",
+     "c": 1510
+    },
+    {
+     "d": "2026-12-04",
+     "c": 1430
+    },
+    {
+     "d": "2026-12-07",
+     "c": 1385
+    },
+    {
+     "d": "2026-12-08",
+     "c": 1497
+    },
+    {
+     "d": "2026-12-09",
+     "c": 1491
+    },
+    {
+     "d": "2026-12-10",
+     "c": 1783
+    }
+   ]
+  },
+  {
+   "tier": "caution",
+   "code": "217880",
+   "name": "틸론",
+   "market": "코넥스",
+   "reason": "투자경고 지정예고",
+   "act_date": "2026-12-10",
+   "design_date": "2026-12-11",
+   "free_date": null,
+   "ref_price": 1432.0,
+   "latest": {
+    "date": "2026-12-10",
+    "close": 1432,
+    "r3": 0.3161764705882353,
+    "r5": 0.6272727272727272,
+    "r15": 0.5633187772925765,
+    "high15": true
+   },
+   "window": {
+    "used_sessions": null,
+    "left_sessions": null
+   },
+   "spark": [
+    {
+     "d": "2026-10-08",
+     "c": 1014
+    },
+    {
+     "d": "2026-10-12",
+     "c": 1035
+    },
+    {
+     "d": "2026-10-13",
+     "c": 998
+    },
+    {
+     "d": "2026-10-14",
+     "c": 998
+    },
+    {
+     "d": "2026-10-15",
+     "c": 949
+    },
+    {
+     "d": "2026-10-16",
+     "c": 975
+    },
+    {
+     "d": "2026-10-19",
+     "c": 957
+    },
+    {
+     "d": "2026-10-20",
+     "c": 965
+    },
+    {
+     "d": "2026-10-21",
+     "c": 948
+    },
+    {
+     "d": "2026-10-22",
+     "c": 940
+    },
+    {
+     "d": "2026-10-23",
+     "c": 936
+    },
+    {
+     "d": "2026-10-26",
+     "c": 933
+    },
+    {
+     "d": "2026-10-27",
+     "c": 932
+    },
+    {
+     "d": "2026-10-28",
+     "c": 924
+    },
+    {
+     "d": "2026-10-29",
+     "c": 977
+    },
+    {
+     "d": "2026-10-30",
+     "c": 947
+    },
+    {
+     "d": "2026-11-02",
+     "c": 948
+    },
+    {
+     "d": "2026-11-03",
+     "c": 917
+    },
+    {
+     "d": "2026-11-04",
+     "c": 920
+    },
+    {
+     "d": "2026-11-05",
+     "c": 908
+    },
+    {
+     "d": "2026-11-06",
+     "c": 927
+    },
+    {
+     "d": "2026-11-09",
+     "c": 900
+    },
+    {
+     "d": "2026-11-10",
+     "c": 928
+    },
+    {
+     "d": "2026-11-11",
+     "c": 897
+    },
+    {
+     "d": "2026-11-12",
+     "c": 884
+    },
+    {
+     "d": "2026-11-13",
+     "c": 870
+    },
+    {
+     "d": "2026-11-16",
+     "c": 872
+    },
+    {
+     "d": "2026-11-17",
+     "c": 867
+    },
+    {
+     "d": "2026-11-18",
+     "c": 883
+    },
+    {
+     "d": "2026-11-19",
+     "c": 916
+    },
+    {
+     "d": "2026-11-20",
+     "c": 896
+    },
+    {
+     "d": "2026-11-23",
+     "c": 875
+    },
+    {
+     "d": "2026-11-24",
+     "c": 744
+    },
+    {
+     "d": "2026-11-25",
+     "c": 777
+    },
+    {
+     "d": "2026-11-26",
+     "c": 794
+    },
+    {
+     "d": "2026-11-27",
+     "c": 789
+    },
+    {
+     "d": "2026-11-30",
+     "c": 806
+    },
+    {
+     "d": "2026-12-01",
+     "c": 830
+    },
+    {
+     "d": "2026-12-02",
+     "c": 854
+    },
+    {
+     "d": "2026-12-03",
+     "c": 880
+    },
+    {
+     "d": "2026-12-04",
+     "c": 994
+    },
+    {
+     "d": "2026-12-07",
+     "c": 1088
+    },
+    {
+     "d": "2026-12-08",
+     "c": 1141
+    },
+    {
+     "d": "2026-12-09",
+     "c": 1246
+    },
+    {
+     "d": "2026-12-10",
+     "c": 1432
+    }
+   ]
+  },
+  {
+   "tier": "caution",
+   "code": "239340",
+   "name": "이스트에이드",
+   "market": "코스닥",
+   "reason": "투자경고 지정예고",
+   "act_date": "2026-12-10",
+   "design_date": "2026-12-11",
+   "free_date": null,
+   "ref_price": 2500.0,
+   "latest": {
+    "date": "2026-12-10",
+    "close": 2500,
+    "r3": 0.3850415512465375,
+    "r5": 0.5460729746444033,
+    "r15": 0.47145379635079454,
+    "high15": true
+   },
+   "window": {
+    "used_sessions": null,
+    "left_sessions": null
+   },
+   "spark": [
+    {
+     "d": "2026-10-08",
+     "c": 2200
+    },
+    {
+     "d": "2026-10-12",
+     "c": 2025
+    },
+    {
+     "d": "2026-10-13",
+     "c": 1897
+    },
+    {
+     "d": "2026-10-14",
+     "c": 2050
+    },
+    {
+     "d": "2026-10-15",
+     "c": 1950
+    },
+    {
+     "d": "2026-10-16",
+     "c": 1999
+    },
+    {
+     "d": "2026-10-19",
+     "c": 1931
+    },
+    {
+     "d": "2026-10-20",
+     "c": 1896
+    },
+    {
+     "d": "2026-10-21",
+     "c": 1820
+    },
+    {
+     "d": "2026-10-22",
+     "c": 1857
+    },
+    {
+     "d": "2026-10-23",
+     "c": 1679
+    },
+    {
+     "d": "2026-10-26",
+     "c": 1819
+    },
+    {
+     "d": "2026-10-27",
+     "c": 1732
+    },
+    {
+     "d": "2026-10-28",
+     "c": 1771
+    },
+    {
+     "d": "2026-10-29",
+     "c": 1759
+    },
+    {
+     "d": "2026-10-30",
+     "c": 1800
+    },
+    {
+     "d": "2026-11-02",
+     "c": 1860
+    },
+    {
+     "d": "2026-11-03",
+     "c": 1835
+    },
+    {
+     "d": "2026-11-04",
+     "c": 1796
+    },
+    {
+     "d": "2026-11-05",
+     "c": 1799
+    },
+    {
+     "d": "2026-11-06",
+     "c": 1750
+    },
+    {
+     "d": "2026-11-09",
+     "c": 1770
+    },
+    {
+     "d": "2026-11-10",
+     "c": 1829
+    },
+    {
+     "d": "2026-11-11",
+     "c": 1785
+    },
+    {
+     "d": "2026-11-12",
+     "c": 1775
+    },
+    {
+     "d": "2026-11-13",
+     "c": 1784
+    },
+    {
+     "d": "2026-11-16",
+     "c": 1757
+    },
+    {
+     "d": "2026-11-17",
+     "c": 1773
+    },
+    {
+     "d": "2026-11-18",
+     "c": 1734
+    },
+    {
+     "d": "2026-11-19",
+     "c": 1699
+    },
+    {
+     "d": "2026-11-20",
+     "c": 1620
+    },
+    {
+     "d": "2026-11-23",
+     "c": 1620
+    },
+    {
+     "d": "2026-11-24",
+     "c": 1557
+    },
+    {
+     "d": "2026-11-25",
+     "c": 1540
+    },
+    {
+     "d": "2026-11-26",
+     "c": 1407
+    },
+    {
+     "d": "2026-11-27",
+     "c": 1476
+    },
+    {
+     "d": "2026-11-30",
+     "c": 1617
+    },
+    {
+     "d": "2026-12-01",
+     "c": 1625
+    },
+    {
+     "d": "2026-12-02",
+     "c": 1608
+    },
+    {
+     "d": "2026-12-03",
+     "c": 1617
+    },
+    {
+     "d": "2026-12-04",
+     "c": 1655
+    },
+    {
+     "d": "2026-12-07",
+     "c": 1805
+    },
+    {
+     "d": "2026-12-08",
+     "c": 1712
+    },
+    {
+     "d": "2026-12-09",
+     "c": 1926
+    },
+    {
+     "d": "2026-12-10",
+     "c": 2500
+    }
+   ]
+  },
+  {
+   "tier": "caution",
+   "code": "289220",
+   "name": "자이언트스텝",
+   "market": "코스닥",
+   "reason": "투자경고 지정예고",
+   "act_date": "2026-12-10",
+   "design_date": "2026-12-11",
+   "free_date": null,
+   "ref_price": 1994.0,
+   "latest": {
+    "date": "2026-12-10",
+    "close": 1994,
+    "r3": 0.6941376380628717,
+    "r5": 0.6411522633744855,
+    "r15": 0.5901116427432216,
+    "high15": true
+   },
+   "window": {
+    "used_sessions": null,
+    "left_sessions": null
+   },
+   "spark": [
+    {
+     "d": "2026-10-08",
+     "c": 937
+    },
+    {
+     "d": "2026-10-12",
+     "c": 895
+    },
+    {
+     "d": "2026-10-13",
+     "c": 883
+    },
+    {
+     "d": "2026-10-14",
+     "c": 891
+    },
+    {
+     "d": "2026-10-15",
+     "c": 815
+    },
+    {
+     "d": "2026-10-16",
+     "c": 1021
+    },
+    {
+     "d": "2026-10-19",
+     "c": 994
+    },
+    {
+     "d": "2026-10-20",
+     "c": 1267
+    },
+    {
+     "d": "2026-10-21",
+     "c": 1428
+    },
+    {
+     "d": "2026-10-22",
+     "c": 1493
+    },
+    {
+     "d": "2026-10-23",
+     "c": 1504
+    },
+    {
+     "d": "2026-10-26",
+     "c": 1332
+    },
+    {
+     "d": "2026-10-27",
+     "c": 1322
+    },
+    {
+     "d": "2026-10-28",
+     "c": 1337
+    },
+    {
+     "d": "2026-10-29",
+     "c": 1184
+    },
+    {
+     "d": "2026-10-30",
+     "c": 1128
+    },
+    {
+     "d": "2026-11-02",
+     "c": 1232
+    },
+    {
+     "d": "2026-11-03",
+     "c": 1130
+    },
+    {
+     "d": "2026-11-04",
+     "c": 1135
+    },
+    {
+     "d": "2026-11-05",
+     "c": 1114
+    },
+    {
+     "d": "2026-11-06",
+     "c": 1043
+    },
+    {
+     "d": "2026-11-09",
+     "c": 1022
+    },
+    {
+     "d": "2026-11-10",
+     "c": 1040
+    },
+    {
+     "d": "2026-11-11",
+     "c": 1118
+    },
+    {
+     "d": "2026-11-12",
+     "c": 1054
+    },
+    {
+     "d": "2026-11-13",
+     "c": 1002
+    },
+    {
+     "d": "2026-11-16",
+     "c": 970
+    },
+    {
+     "d": "2026-11-17",
+     "c": 967
+    },
+    {
+     "d": "2026-11-18",
+     "c": 1017
+    },
+    {
+     "d": "2026-11-19",
+     "c": 1254
+    },
+    {
+     "d": "2026-11-20",
+     "c": 1173
+    },
+    {
+     "d": "2026-11-23",
+     "c": 1086
+    },
+    {
+     "d": "2026-11-24",
+     "c": 1118
+    },
+    {
+     "d": "2026-11-25",
+     "c": 1141
+    },
+    {
+     "d": "2026-11-26",
+     "c": 1145
+    },
+    {
+     "d": "2026-11-27",
+     "c": 1216
+    },
+    {
+     "d": "2026-11-30",
+     "c": 1217
+    },
+    {
+     "d": "2026-12-01",
+     "c": 1199
+    },
+    {
+     "d": "2026-12-02",
+     "c": 1203
+    },
+    {
+     "d": "2026-12-03",
+     "c": 1215
+    },
+    {
+     "d": "2026-12-04",
+     "c": 1154
+    },
+    {
+     "d": "2026-12-07",
+     "c": 1177
+    },
+    {
+     "d": "2026-12-08",
+     "c": 1193
+    },
+    {
+     "d": "2026-12-09",
+     "c": 1534
+    },
+    {
+     "d": "2026-12-10",
+     "c": 1994
+    }
+   ]
+  },
+  {
+   "tier": "caution",
+   "code": "438700",
+   "name": "버넥트",
+   "market": "코스닥",
+   "reason": "투자경고 지정예고",
+   "act_date": "2026-12-10",
+   "design_date": "2026-12-11",
+   "free_date": null,
+   "ref_price": 1626.0,
+   "latest": {
+    "date": "2026-12-10",
+    "close": 1688,
+    "r3": 0.6045627376425855,
+    "r5": 0.522091974752029,
+    "r15": 0.4885361552028218,
+    "high15": true
+   },
+   "window": {
+    "used_sessions": null,
+    "left_sessions": null
+   },
+   "spark": [
+    {
+     "d": "2026-10-08",
+     "c": 1818
+    },
+    {
+     "d": "2026-10-12",
+     "c": 1817
+    },
+    {
+     "d": "2026-10-13",
+     "c": 1789
+    },
+    {
+     "d": "2026-10-14",
+     "c": 1792
+    },
+    {
+     "d": "2026-10-15",
+     "c": 1703
+    },
+    {
+     "d": "2026-10-16",
+     "c": 1714
+    },
+    {
+     "d": "2026-10-19",
+     "c": 1790
+    },
+    {
+     "d": "2026-10-20",
+     "c": 1779
+    },
+    {
+     "d": "2026-10-21",
+     "c": 1755
+    },
+    {
+     "d": "2026-10-22",
+     "c": 1765
+    },
+    {
+     "d": "2026-10-23",
+     "c": 1727
+    },
+    {
+     "d": "2026-10-26",
+     "c": 1710
+    },
+    {
+     "d": "2026-10-27",
+     "c": 1780
+    },
+    {
+     "d": "2026-10-28",
+     "c": 1827
+    },
+    {
+     "d": "2026-10-29",
+     "c": 1768
+    },
+    {
+     "d": "2026-10-30",
+     "c": 1747
+    },
+    {
+     "d": "2026-11-02",
+     "c": 1763
+    },
+    {
+     "d": "2026-11-03",
+     "c": 1727
+    },
+    {
+     "d": "2026-11-04",
+     "c": 1761
+    },
+    {
+     "d": "2026-11-05",
+     "c": 1552
+    },
+    {
+     "d": "2026-11-06",
+     "c": 1471
+    },
+    {
+     "d": "2026-11-09",
+     "c": 1469
+    },
+    {
+     "d": "2026-11-10",
+     "c": 1468
+    },
+    {
+     "d": "2026-11-11",
+     "c": 1524
+    },
+    {
+     "d": "2026-11-12",
+     "c": 1407
+    },
+    {
+     "d": "2026-11-13",
+     "c": 1340
+    },
+    {
+     "d": "2026-11-16",
+     "c": 1226
+    },
+    {
+     "d": "2026-11-17",
+     "c": 1199
+    },
+    {
+     "d": "2026-11-18",
+     "c": 1196
+    },
+    {
+     "d": "2026-11-19",
+     "c": 1134
+    },
+    {
+     "d": "2026-11-20",
+     "c": 1122
+    },
+    {
+     "d": "2026-11-23",
+     "c": 1059
+    },
+    {
+     "d": "2026-11-24",
+     "c": 1040
+    },
+    {
+     "d": "2026-11-25",
+     "c": 992
+    },
+    {
+     "d": "2026-11-26",
+     "c": 1028
+    },
+    {
+     "d": "2026-11-27",
+     "c": 1057
+    },
+    {
+     "d": "2026-11-30",
+     "c": 1101
+    },
+    {
+     "d": "2026-12-01",
+     "c": 1090
+    },
+    {
+     "d": "2026-12-02",
+     "c": 1082
+    },
+    {
+     "d": "2026-12-03",
+     "c": 1109
+    },
+    {
+     "d": "2026-12-04",
+     "c": 1049
+    },
+    {
+     "d": "2026-12-07",
+     "c": 1052
+    },
+    {
+     "d": "2026-12-08",
+     "c": 1331
+    },
+    {
+     "d": "2026-12-09",
+     "c": 1448
+    },
+    {
+     "d": "2026-12-10",
+     "c": 1688
+    }
+   ]
+  },
+  {
+   "tier": "caution",
+   "code": "041460",
+   "name": "한국전자인증",
+   "market": "코스닥",
+   "reason": "투자경고 지정예고",
+   "act_date": "2026-12-09",
+   "design_date": "2026-12-10",
+   "free_date": null,
+   "ref_price": 5140.0,
+   "latest": {
+    "date": "2026-12-10",
+    "close": 5250,
+    "r3": 0.09147609147609148,
+    "r5": 0.5328467153284671,
+    "r15": 0.7355371900826446,
+    "high15": true
+   },
+   "window": {
+    "used_sessions": 1,
+    "left_sessions": 9
+   },
+   "spark": [
     {
      "d": "2026-10-08",
      "c": 3305
@@ -8497,6 +10401,10 @@
     {
      "d": "2026-12-09",
      "c": 5120
+    },
+    {
+     "d": "2026-12-10",
+     "c": 5250
     }
    ]
   },
@@ -8509,24 +10417,20 @@
    "act_date": "2026-12-08",
    "design_date": "2026-12-09",
    "free_date": null,
-   "ref_price": 1038.0,
+   "ref_price": 1048.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 1055,
-    "r3": 0.10355648535564854,
-    "r5": 0.40479360852197077,
-    "r15": 0.20159453302961272,
+    "date": "2026-12-10",
+    "close": 1045,
+    "r3": -0.02336448598130836,
+    "r5": 0.09081419624217113,
+    "r15": 0.25752105896510225,
     "high15": false
    },
    "window": {
-    "used_sessions": 1,
-    "left_sessions": 9
+    "used_sessions": 2,
+    "left_sessions": 8
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 1122
-    },
     {
      "d": "2026-10-08",
      "c": 1096
@@ -8702,211 +10606,10 @@
     {
      "d": "2026-12-09",
      "c": 1055
-    }
-   ]
-  },
-  {
-   "tier": "caution",
-   "code": "067920",
-   "name": "이글루",
-   "market": "코스닥",
-   "reason": "투자경고 지정예고",
-   "act_date": "2026-12-08",
-   "design_date": "2026-12-09",
-   "free_date": null,
-   "ref_price": 13250.0,
-   "latest": {
-    "date": "2026-12-09",
-    "close": 12590,
-    "r3": 0.6675496688741722,
-    "r5": 0.7559274755927476,
-    "r15": 1.0176282051282053,
-    "high15": true
-   },
-   "window": {
-    "used_sessions": 1,
-    "left_sessions": 9
-   },
-   "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 6330
     },
     {
-     "d": "2026-10-08",
-     "c": 6130
-    },
-    {
-     "d": "2026-10-12",
-     "c": 5960
-    },
-    {
-     "d": "2026-10-13",
-     "c": 6150
-    },
-    {
-     "d": "2026-10-14",
-     "c": 6130
-    },
-    {
-     "d": "2026-10-15",
-     "c": 5920
-    },
-    {
-     "d": "2026-10-16",
-     "c": 6130
-    },
-    {
-     "d": "2026-10-19",
-     "c": 6130
-    },
-    {
-     "d": "2026-10-20",
-     "c": 6030
-    },
-    {
-     "d": "2026-10-21",
-     "c": 5880
-    },
-    {
-     "d": "2026-10-22",
-     "c": 5890
-    },
-    {
-     "d": "2026-10-23",
-     "c": 5730
-    },
-    {
-     "d": "2026-10-26",
-     "c": 5700
-    },
-    {
-     "d": "2026-10-27",
-     "c": 5880
-    },
-    {
-     "d": "2026-10-28",
-     "c": 6290
-    },
-    {
-     "d": "2026-10-29",
-     "c": 5830
-    },
-    {
-     "d": "2026-10-30",
-     "c": 6000
-    },
-    {
-     "d": "2026-11-02",
-     "c": 6190
-    },
-    {
-     "d": "2026-11-03",
-     "c": 6420
-    },
-    {
-     "d": "2026-11-04",
-     "c": 6040
-    },
-    {
-     "d": "2026-11-05",
-     "c": 5920
-    },
-    {
-     "d": "2026-11-06",
-     "c": 5650
-    },
-    {
-     "d": "2026-11-09",
-     "c": 5810
-    },
-    {
-     "d": "2026-11-10",
-     "c": 6090
-    },
-    {
-     "d": "2026-11-11",
-     "c": 6150
-    },
-    {
-     "d": "2026-11-12",
-     "c": 6430
-    },
-    {
-     "d": "2026-11-13",
-     "c": 6100
-    },
-    {
-     "d": "2026-11-16",
-     "c": 6120
-    },
-    {
-     "d": "2026-11-17",
-     "c": 5860
-    },
-    {
-     "d": "2026-11-18",
-     "c": 6240
-    },
-    {
-     "d": "2026-11-19",
-     "c": 6770
-    },
-    {
-     "d": "2026-11-20",
-     "c": 6560
-    },
-    {
-     "d": "2026-11-23",
-     "c": 6340
-    },
-    {
-     "d": "2026-11-24",
-     "c": 6240
-    },
-    {
-     "d": "2026-11-25",
-     "c": 7090
-    },
-    {
-     "d": "2026-11-26",
-     "c": 6950
-    },
-    {
-     "d": "2026-11-27",
-     "c": 7100
-    },
-    {
-     "d": "2026-11-30",
-     "c": 7450
-    },
-    {
-     "d": "2026-12-01",
-     "c": 7640
-    },
-    {
-     "d": "2026-12-02",
-     "c": 7170
-    },
-    {
-     "d": "2026-12-03",
-     "c": 7870
-    },
-    {
-     "d": "2026-12-04",
-     "c": 7550
-    },
-    {
-     "d": "2026-12-07",
-     "c": 9680
-    },
-    {
-     "d": "2026-12-08",
-     "c": 12580
-    },
-    {
-     "d": "2026-12-09",
-     "c": 12590
+     "d": "2026-12-10",
+     "c": 1045
     }
    ]
   },
@@ -8919,24 +10622,20 @@
    "act_date": "2026-12-08",
    "design_date": "2026-12-09",
    "free_date": null,
-   "ref_price": 19310.0,
+   "ref_price": 19470.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 18820,
-    "r3": 0.45665634674922595,
-    "r5": 0.5019952114924182,
-    "r15": 0.8726368159203981,
-    "high15": false
+    "date": "2026-12-10",
+    "close": 20300,
+    "r3": 0.21995192307692313,
+    "r5": 0.6305220883534137,
+    "r15": 0.9882468168462293,
+    "high15": true
    },
    "window": {
-    "used_sessions": 1,
-    "left_sessions": 9
+    "used_sessions": 2,
+    "left_sessions": 8
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 8700
-    },
     {
      "d": "2026-10-08",
      "c": 8560
@@ -9112,6 +10811,10 @@
     {
      "d": "2026-12-09",
      "c": 18820
+    },
+    {
+     "d": "2026-12-10",
+     "c": 20300
     }
    ]
   },
@@ -9124,24 +10827,20 @@
    "act_date": "2026-12-08",
    "design_date": "2026-12-09",
    "free_date": null,
-   "ref_price": 4020.0,
+   "ref_price": 3830.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 4030,
-    "r3": 0.5207547169811322,
-    "r5": 0.6618556701030929,
-    "r15": 0.7991071428571428,
+    "date": "2026-12-10",
+    "close": 3960,
+    "r3": 0.19097744360902258,
+    "r5": 0.5057034220532319,
+    "r15": 0.6744186046511629,
     "high15": false
    },
    "window": {
-    "used_sessions": 1,
-    "left_sessions": 9
+    "used_sessions": 2,
+    "left_sessions": 8
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 2860
-    },
     {
      "d": "2026-10-08",
      "c": 2730
@@ -9317,6 +11016,10 @@
     {
      "d": "2026-12-09",
      "c": 4030
+    },
+    {
+     "d": "2026-12-10",
+     "c": 3960
     }
    ]
   },
@@ -9329,24 +11032,20 @@
    "act_date": "2026-12-08",
    "design_date": "2026-12-09",
    "free_date": null,
-   "ref_price": 9400.0,
+   "ref_price": 8970.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 9150,
-    "r3": 0.5199335548172757,
-    "r5": 0.6727605118829982,
-    "r15": 0.8846549948506695,
+    "date": "2026-12-10",
+    "close": 9200,
+    "r3": 0.1719745222929936,
+    "r5": 0.4285714285714286,
+    "r15": 0.8436873747494991,
     "high15": false
    },
    "window": {
-    "used_sessions": 1,
-    "left_sessions": 9
+    "used_sessions": 2,
+    "left_sessions": 8
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 5160
-    },
     {
      "d": "2026-10-08",
      "c": 4945
@@ -9522,211 +11221,10 @@
     {
      "d": "2026-12-09",
      "c": 9150
-    }
-   ]
-  },
-  {
-   "tier": "caution",
-   "code": "465480",
-   "name": "인스피언",
-   "market": "코스닥",
-   "reason": "투자경고 지정예고",
-   "act_date": "2026-12-08",
-   "design_date": "2026-12-09",
-   "free_date": null,
-   "ref_price": 6960.0,
-   "latest": {
-    "date": "2026-12-09",
-    "close": 6460,
-    "r3": 0.7578231292517006,
-    "r5": 1.0187499999999998,
-    "r15": 1.1533333333333333,
-    "high15": true
-   },
-   "window": {
-    "used_sessions": 1,
-    "left_sessions": 9
-   },
-   "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 3790
     },
     {
-     "d": "2026-10-08",
-     "c": 3780
-    },
-    {
-     "d": "2026-10-12",
-     "c": 3715
-    },
-    {
-     "d": "2026-10-13",
-     "c": 3890
-    },
-    {
-     "d": "2026-10-14",
-     "c": 3645
-    },
-    {
-     "d": "2026-10-15",
-     "c": 3630
-    },
-    {
-     "d": "2026-10-16",
-     "c": 3540
-    },
-    {
-     "d": "2026-10-19",
-     "c": 3680
-    },
-    {
-     "d": "2026-10-20",
-     "c": 3645
-    },
-    {
-     "d": "2026-10-21",
-     "c": 3480
-    },
-    {
-     "d": "2026-10-22",
-     "c": 3265
-    },
-    {
-     "d": "2026-10-23",
-     "c": 3150
-    },
-    {
-     "d": "2026-10-26",
-     "c": 3255
-    },
-    {
-     "d": "2026-10-27",
-     "c": 3245
-    },
-    {
-     "d": "2026-10-28",
-     "c": 3275
-    },
-    {
-     "d": "2026-10-29",
-     "c": 3345
-    },
-    {
-     "d": "2026-10-30",
-     "c": 3175
-    },
-    {
-     "d": "2026-11-02",
-     "c": 3160
-    },
-    {
-     "d": "2026-11-03",
-     "c": 3070
-    },
-    {
-     "d": "2026-11-04",
-     "c": 3190
-    },
-    {
-     "d": "2026-11-05",
-     "c": 3105
-    },
-    {
-     "d": "2026-11-06",
-     "c": 2945
-    },
-    {
-     "d": "2026-11-09",
-     "c": 2915
-    },
-    {
-     "d": "2026-11-10",
-     "c": 3160
-    },
-    {
-     "d": "2026-11-11",
-     "c": 3215
-    },
-    {
-     "d": "2026-11-12",
-     "c": 3325
-    },
-    {
-     "d": "2026-11-13",
-     "c": 3250
-    },
-    {
-     "d": "2026-11-16",
-     "c": 3070
-    },
-    {
-     "d": "2026-11-17",
-     "c": 2895
-    },
-    {
-     "d": "2026-11-18",
-     "c": 3000
-    },
-    {
-     "d": "2026-11-19",
-     "c": 3000
-    },
-    {
-     "d": "2026-11-20",
-     "c": 2910
-    },
-    {
-     "d": "2026-11-23",
-     "c": 2870
-    },
-    {
-     "d": "2026-11-24",
-     "c": 2940
-    },
-    {
-     "d": "2026-11-25",
-     "c": 2940
-    },
-    {
-     "d": "2026-11-26",
-     "c": 3030
-    },
-    {
-     "d": "2026-11-27",
-     "c": 3095
-    },
-    {
-     "d": "2026-11-30",
-     "c": 3345
-    },
-    {
-     "d": "2026-12-01",
-     "c": 3195
-    },
-    {
-     "d": "2026-12-02",
-     "c": 3200
-    },
-    {
-     "d": "2026-12-03",
-     "c": 3375
-    },
-    {
-     "d": "2026-12-04",
-     "c": 3675
-    },
-    {
-     "d": "2026-12-07",
-     "c": 4825
-    },
-    {
-     "d": "2026-12-08",
-     "c": 6270
-    },
-    {
-     "d": "2026-12-09",
-     "c": 6460
+     "d": "2026-12-10",
+     "c": 9200
     }
    ]
   },
@@ -9739,24 +11237,20 @@
    "act_date": "2026-12-07",
    "design_date": "2026-12-08",
    "free_date": null,
-   "ref_price": 6560.0,
+   "ref_price": 6700.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 6470,
-    "r3": 0.14109347442680775,
-    "r5": 0.5877300613496932,
-    "r15": 0.9085545722713864,
+    "date": "2026-12-10",
+    "close": 6720,
+    "r3": -0.11926605504587151,
+    "r5": 0.24675324675324672,
+    "r15": 0.8983050847457628,
     "high15": false
    },
    "window": {
-    "used_sessions": 2,
-    "left_sessions": 8
+    "used_sessions": 3,
+    "left_sessions": 7
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 5150
-    },
     {
      "d": "2026-10-08",
      "c": 4855
@@ -9932,6 +11426,10 @@
     {
      "d": "2026-12-09",
      "c": 6470
+    },
+    {
+     "d": "2026-12-10",
+     "c": 6720
     }
    ]
   },
@@ -9944,24 +11442,20 @@
    "act_date": "2026-12-07",
    "design_date": "2026-12-08",
    "free_date": null,
-   "ref_price": 9170.0,
+   "ref_price": 9680.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 9020,
-    "r3": 0.2633053221288515,
-    "r5": 0.5824561403508772,
-    "r15": 1.114888628370457,
-    "high15": false
+    "date": "2026-12-10",
+    "close": 9710,
+    "r3": 0.0588876772082878,
+    "r5": 0.3121621621621622,
+    "r15": 1.2296211251435132,
+    "high15": true
    },
    "window": {
-    "used_sessions": 2,
-    "left_sessions": 8
+    "used_sessions": 3,
+    "left_sessions": 7
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 6760
-    },
     {
      "d": "2026-10-08",
      "c": 6530
@@ -10137,6 +11631,10 @@
     {
      "d": "2026-12-09",
      "c": 9020
+    },
+    {
+     "d": "2026-12-10",
+     "c": 9710
     }
    ]
   },
@@ -10149,24 +11647,20 @@
    "act_date": "2026-12-07",
    "design_date": "2026-12-08",
    "free_date": null,
-   "ref_price": 66900.0,
+   "ref_price": 72100.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 66000,
-    "r3": 0.2043795620437956,
-    "r5": 0.40276301806588743,
-    "r15": 0.8358831710709318,
-    "high15": false
+    "date": "2026-12-10",
+    "close": 72400,
+    "r3": 0.0240452616690241,
+    "r5": 0.39499036608863203,
+    "r15": 0.8780804150453956,
+    "high15": true
    },
    "window": {
-    "used_sessions": 2,
-    "left_sessions": 8
+    "used_sessions": 3,
+    "left_sessions": 7
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 23050
-    },
     {
      "d": "2026-10-08",
      "c": 24000
@@ -10342,6 +11836,10 @@
     {
      "d": "2026-12-09",
      "c": 66000
+    },
+    {
+     "d": "2026-12-10",
+     "c": 72400
     }
    ]
   },
@@ -10354,24 +11852,20 @@
    "act_date": "2026-12-04",
    "design_date": "2026-12-07",
    "free_date": null,
-   "ref_price": 2515.0,
+   "ref_price": 2715.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 2580,
-    "r3": 0.023809523809523725,
-    "r5": 0.286783042394015,
-    "r15": 0.43492769744160187,
-    "high15": false
+    "date": "2026-12-10",
+    "close": 2735,
+    "r3": 0.005514705882353033,
+    "r5": 0.21286031042128606,
+    "r15": 0.5373805508712759,
+    "high15": true
    },
    "window": {
-    "used_sessions": 3,
-    "left_sessions": 7
+    "used_sessions": 4,
+    "left_sessions": 6
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 2000
-    },
     {
      "d": "2026-10-08",
      "c": 1900
@@ -10547,6 +12041,10 @@
     {
      "d": "2026-12-09",
      "c": 2580
+    },
+    {
+     "d": "2026-12-10",
+     "c": 2735
     }
    ]
   },
@@ -10559,24 +12057,20 @@
    "act_date": "2026-12-04",
    "design_date": "2026-12-07",
    "free_date": null,
-   "ref_price": 57100.0,
+   "ref_price": 57900.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 56300,
-    "r3": -0.14567526555386945,
-    "r5": -0.07095709570957098,
-    "r15": 0.01441441441441449,
+    "date": "2026-12-10",
+    "close": 57800,
+    "r3": 0.006968641114982521,
+    "r5": -0.07667731629392971,
+    "r15": 0.07037037037037042,
     "high15": false
    },
    "window": {
-    "used_sessions": 3,
-    "left_sessions": 7
+    "used_sessions": 4,
+    "left_sessions": 6
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 52400
-    },
     {
      "d": "2026-10-08",
      "c": 52900
@@ -10752,6 +12246,10 @@
     {
      "d": "2026-12-09",
      "c": 56300
+    },
+    {
+     "d": "2026-12-10",
+     "c": 57800
     }
    ]
   },
@@ -10764,24 +12262,20 @@
    "act_date": "2026-12-04",
    "design_date": "2026-12-07",
    "free_date": null,
-   "ref_price": 1286.0,
+   "ref_price": 1219.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 1286,
-    "r3": -0.1275440976933514,
-    "r5": 0.20074696545284776,
-    "r15": 0.6636481241914618,
+    "date": "2026-12-10",
+    "close": 1219,
+    "r3": -0.17967698519515474,
+    "r5": 0.0749559082892417,
+    "r15": 0.5333333333333334,
     "high15": false
    },
    "window": {
-    "used_sessions": 3,
-    "left_sessions": 7
+    "used_sessions": 4,
+    "left_sessions": 6
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 1285
-    },
     {
      "d": "2026-10-08",
      "c": 1288
@@ -10957,6 +12451,10 @@
     {
      "d": "2026-12-09",
      "c": 1286
+    },
+    {
+     "d": "2026-12-10",
+     "c": 1219
     }
    ]
   },
@@ -10969,24 +12467,20 @@
    "act_date": "2026-12-03",
    "design_date": "2026-12-04",
    "free_date": null,
-   "ref_price": 11360.0,
+   "ref_price": 11170.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 11210,
-    "r3": 0.025617566331198605,
-    "r5": 0.03604436229205166,
-    "r15": 0.38054187192118216,
+    "date": "2026-12-10",
+    "close": 11180,
+    "r3": -0.022727272727272707,
+    "r5": -0.04526046114432114,
+    "r15": 0.3700980392156863,
     "high15": false
    },
    "window": {
-    "used_sessions": 4,
-    "left_sessions": 6
+    "used_sessions": 5,
+    "left_sessions": 5
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 12900
-    },
     {
      "d": "2026-10-08",
      "c": 12590
@@ -11162,6 +12656,10 @@
     {
      "d": "2026-12-09",
      "c": 11210
+    },
+    {
+     "d": "2026-12-10",
+     "c": 11180
     }
    ]
   },
@@ -11174,24 +12672,20 @@
    "act_date": "2026-12-03",
    "design_date": "2026-12-04",
    "free_date": null,
-   "ref_price": 10260.0,
+   "ref_price": 10090.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 10100,
-    "r3": -0.026036644165863043,
-    "r5": 0.0348360655737705,
-    "r15": 0.3854595336076818,
+    "date": "2026-12-10",
+    "close": 10190,
+    "r3": -0.034123222748815185,
+    "r5": -0.14728033472803348,
+    "r15": 0.3901773533424284,
     "high15": false
    },
    "window": {
-    "used_sessions": 4,
-    "left_sessions": 6
+    "used_sessions": 5,
+    "left_sessions": 5
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 9820
-    },
     {
      "d": "2026-10-08",
      "c": 9810
@@ -11367,6 +12861,10 @@
     {
      "d": "2026-12-09",
      "c": 10100
+    },
+    {
+     "d": "2026-12-10",
+     "c": 10190
     }
    ]
   },
@@ -11379,24 +12877,20 @@
    "act_date": "2026-12-03",
    "design_date": "2026-12-04",
    "free_date": null,
-   "ref_price": 3805.0,
+   "ref_price": 3855.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 3825,
-    "r3": 0.02960969044414541,
-    "r5": 0.0805084745762712,
-    "r15": 0.5059055118110236,
-    "high15": false
+    "date": "2026-12-10",
+    "close": 3925,
+    "r3": 0.03425559947299073,
+    "r5": 0.07094133697135052,
+    "r15": 0.51252408477842,
+    "high15": true
    },
    "window": {
-    "used_sessions": 4,
-    "left_sessions": 6
+    "used_sessions": 5,
+    "left_sessions": 5
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 2990
-    },
     {
      "d": "2026-10-08",
      "c": 2925
@@ -11572,6 +13066,10 @@
     {
      "d": "2026-12-09",
      "c": 3825
+    },
+    {
+     "d": "2026-12-10",
+     "c": 3925
     }
    ]
   },
@@ -11584,24 +13082,20 @@
    "act_date": "2026-12-03",
    "design_date": "2026-12-04",
    "free_date": null,
-   "ref_price": 4595.0,
+   "ref_price": 4600.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 4545,
-    "r3": -0.0619195046439629,
-    "r5": -0.10707269155206289,
-    "r15": 0.11533742331288344,
+    "date": "2026-12-10",
+    "close": 4610,
+    "r3": -0.012847965738758016,
+    "r5": -0.1383177570093458,
+    "r15": 0.12851897184822514,
     "high15": false
    },
    "window": {
-    "used_sessions": 4,
-    "left_sessions": 6
+    "used_sessions": 5,
+    "left_sessions": 5
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 6050
-    },
     {
      "d": "2026-10-08",
      "c": 5880
@@ -11777,6 +13271,10 @@
     {
      "d": "2026-12-09",
      "c": 4545
+    },
+    {
+     "d": "2026-12-10",
+     "c": 4610
     }
    ]
   },
@@ -11789,24 +13287,20 @@
    "act_date": "2026-12-03",
    "design_date": "2026-12-04",
    "free_date": null,
-   "ref_price": 3555.0,
+   "ref_price": 3560.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 3540,
-    "r3": -0.06596306068601587,
-    "r5": 0.09259259259259256,
-    "r15": 0.22491349480968847,
+    "date": "2026-12-10",
+    "close": 3580,
+    "r3": -0.016483516483516536,
+    "r5": -0.14964370546318295,
+    "r15": 0.23661485319516418,
     "high15": false
    },
    "window": {
-    "used_sessions": 4,
-    "left_sessions": 6
+    "used_sessions": 5,
+    "left_sessions": 5
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 5140
-    },
     {
      "d": "2026-10-08",
      "c": 4945
@@ -11982,6 +13476,10 @@
     {
      "d": "2026-12-09",
      "c": 3540
+    },
+    {
+     "d": "2026-12-10",
+     "c": 3580
     }
    ]
   },
@@ -11994,24 +13492,20 @@
    "act_date": "2026-12-03",
    "design_date": "2026-12-04",
    "free_date": null,
-   "ref_price": 8760.0,
+   "ref_price": 9590.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 8660,
-    "r3": 0.0865746549560853,
-    "r5": 0.22143864598025398,
-    "r15": 0.3302611367127497,
-    "high15": false
+    "date": "2026-12-10",
+    "close": 9740,
+    "r3": 0.1018099547511313,
+    "r5": 0.14051522248243553,
+    "r15": 0.47352496217851736,
+    "high15": true
    },
    "window": {
-    "used_sessions": 4,
-    "left_sessions": 6
+    "used_sessions": 5,
+    "left_sessions": 5
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 8050
-    },
     {
      "d": "2026-10-08",
      "c": 7710
@@ -12187,6 +13681,10 @@
     {
      "d": "2026-12-09",
      "c": 8660
+    },
+    {
+     "d": "2026-12-10",
+     "c": 9740
     }
    ]
   },
@@ -12201,22 +13699,18 @@
    "free_date": null,
    "ref_price": 3705.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 3715,
-    "r3": -0.030026109660574396,
-    "r5": 0.004054054054054124,
-    "r15": 0.18500797448165862,
+    "date": "2026-12-10",
+    "close": 3800,
+    "r3": 0.04683195592286493,
+    "r5": -0.09090909090909094,
+    "r15": 0.22977346278317157,
     "high15": false
    },
    "window": {
-    "used_sessions": 4,
-    "left_sessions": 6
+    "used_sessions": 5,
+    "left_sessions": 5
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 3225
-    },
     {
      "d": "2026-10-08",
      "c": 3275
@@ -12392,6 +13886,10 @@
     {
      "d": "2026-12-09",
      "c": 3715
+    },
+    {
+     "d": "2026-12-10",
+     "c": 3800
     }
    ]
   },
@@ -12404,24 +13902,20 @@
    "act_date": "2026-12-03",
    "design_date": "2026-12-04",
    "free_date": null,
-   "ref_price": 20800.0,
+   "ref_price": 22400.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 20850,
-    "r3": 0.05730223123732259,
-    "r5": 0.10259122157588574,
-    "r15": 0.5478841870824054,
-    "high15": false
+    "date": "2026-12-10",
+    "close": 22000,
+    "r3": 0.12589559877175027,
+    "r5": 0.011494252873563315,
+    "r15": 0.5558698727015559,
+    "high15": true
    },
    "window": {
-    "used_sessions": 4,
-    "left_sessions": 6
+    "used_sessions": 5,
+    "left_sessions": 5
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 22692
-    },
     {
      "d": "2026-10-08",
      "c": 21309
@@ -12597,6 +14091,10 @@
     {
      "d": "2026-12-09",
      "c": 20850
+    },
+    {
+     "d": "2026-12-10",
+     "c": 22000
     }
    ]
   },
@@ -12609,24 +14107,20 @@
    "act_date": "2026-12-03",
    "design_date": "2026-12-04",
    "free_date": null,
-   "ref_price": 10440.0,
+   "ref_price": 12000.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 10440,
-    "r3": -0.09296264118158126,
-    "r5": 0.2282352941176471,
-    "r15": 0.5285505124450951,
+    "date": "2026-12-10",
+    "close": 12000,
+    "r3": -0.019607843137254943,
+    "r5": 0.0714285714285714,
+    "r15": 0.7266187050359711,
     "high15": false
    },
    "window": {
-    "used_sessions": 4,
-    "left_sessions": 6
+    "used_sessions": 5,
+    "left_sessions": 5
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 11360
-    },
     {
      "d": "2026-10-08",
      "c": 10910
@@ -12802,6 +14296,10 @@
     {
      "d": "2026-12-09",
      "c": 10440
+    },
+    {
+     "d": "2026-12-10",
+     "c": 12000
     }
    ]
   },
@@ -12814,24 +14312,20 @@
    "act_date": "2026-12-03",
    "design_date": "2026-12-04",
    "free_date": null,
-   "ref_price": 20100.0,
+   "ref_price": 23950.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 19970,
-    "r3": -0.021078431372549056,
-    "r5": 0.001002506265664227,
-    "r15": 0.2776711452335252,
-    "high15": false
+    "date": "2026-12-10",
+    "close": 23350,
+    "r3": 0.1998972250770812,
+    "r5": 0.0565610859728507,
+    "r15": 0.40240240240240244,
+    "high15": true
    },
    "window": {
-    "used_sessions": 4,
-    "left_sessions": 6
+    "used_sessions": 5,
+    "left_sessions": 5
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 27900
-    },
     {
      "d": "2026-10-08",
      "c": 28500
@@ -13007,6 +14501,10 @@
     {
      "d": "2026-12-09",
      "c": 19970
+    },
+    {
+     "d": "2026-12-10",
+     "c": 23350
     }
    ]
   },
@@ -13019,24 +14517,20 @@
    "act_date": "2026-12-03",
    "design_date": "2026-12-04",
    "free_date": null,
-   "ref_price": 13650.0,
+   "ref_price": 13490.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 13250,
-    "r3": 0.17360496014171845,
-    "r5": 0.5282583621683967,
-    "r15": 0.7526455026455026,
-    "high15": false
+    "date": "2026-12-10",
+    "close": 13470,
+    "r3": 0.0022321428571427937,
+    "r5": 0.17950963222416805,
+    "r15": 0.7007575757575757,
+    "high15": true
    },
    "window": {
-    "used_sessions": 4,
-    "left_sessions": 6
+    "used_sessions": 5,
+    "left_sessions": 5
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 9290
-    },
     {
      "d": "2026-10-08",
      "c": 8880
@@ -13212,6 +14706,10 @@
     {
      "d": "2026-12-09",
      "c": 13250
+    },
+    {
+     "d": "2026-12-10",
+     "c": 13470
     }
    ]
   },
@@ -13224,24 +14722,20 @@
    "act_date": "2026-12-03",
    "design_date": "2026-12-04",
    "free_date": null,
-   "ref_price": 1630.0,
+   "ref_price": 1635.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 1630,
-    "r3": -0.059976931949250245,
-    "r5": -0.00791235544735236,
-    "r15": 0.3471074380165289,
+    "date": "2026-12-10",
+    "close": 1635,
+    "r3": -0.010889292196007205,
+    "r5": -0.23419203747072603,
+    "r15": 0.333605220228385,
     "high15": false
    },
    "window": {
-    "used_sessions": 4,
-    "left_sessions": 6
+    "used_sessions": 5,
+    "left_sessions": 5
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 1950
-    },
     {
      "d": "2026-10-08",
      "c": 1873
@@ -13417,6 +14911,10 @@
     {
      "d": "2026-12-09",
      "c": 1630
+    },
+    {
+     "d": "2026-12-10",
+     "c": 1635
     }
    ]
   },
@@ -13429,24 +14927,20 @@
    "act_date": "2026-12-03",
    "design_date": "2026-12-04",
    "free_date": null,
-   "ref_price": 1588.0,
+   "ref_price": 1684.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 1560,
-    "r3": -0.04587155963302747,
-    "r5": 0.019607843137254832,
-    "r15": 0.20184899845916804,
+    "date": "2026-12-10",
+    "close": 1687,
+    "r3": 0.06234256926952142,
+    "r5": -0.03323782234957018,
+    "r15": 0.3410174880763117,
     "high15": false
    },
    "window": {
-    "used_sessions": 4,
-    "left_sessions": 6
+    "used_sessions": 5,
+    "left_sessions": 5
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 2080
-    },
     {
      "d": "2026-10-08",
      "c": 1960
@@ -13622,95 +15116,10 @@
     {
      "d": "2026-12-09",
      "c": 1560
-    }
-   ]
-  },
-  {
-   "tier": "caution",
-   "code": "471800",
-   "name": "에이엘로봇",
-   "market": "코스닥",
-   "reason": "투자경고 지정예고",
-   "act_date": "2026-12-03",
-   "design_date": "2026-12-04",
-   "free_date": null,
-   "ref_price": 20700.0,
-   "latest": {
-    "date": "2026-12-09",
-    "close": 20550,
-    "r3": 0.43205574912891986,
-    "r5": 0.7053941908713692,
-    "r15": 0.5486058779201206,
-    "high15": true
-   },
-   "window": {
-    "used_sessions": 4,
-    "left_sessions": 6
-   },
-   "spark": [
-    {
-     "d": "2026-11-18",
-     "c": 13270
     },
     {
-     "d": "2026-11-19",
-     "c": 13490
-    },
-    {
-     "d": "2026-11-20",
-     "c": 9970
-    },
-    {
-     "d": "2026-11-23",
-     "c": 11160
-    },
-    {
-     "d": "2026-11-24",
-     "c": 11260
-    },
-    {
-     "d": "2026-11-25",
-     "c": 9580
-    },
-    {
-     "d": "2026-11-26",
-     "c": 9260
-    },
-    {
-     "d": "2026-11-27",
-     "c": 11340
-    },
-    {
-     "d": "2026-11-30",
-     "c": 11370
-    },
-    {
-     "d": "2026-12-01",
-     "c": 13190
-    },
-    {
-     "d": "2026-12-02",
-     "c": 12050
-    },
-    {
-     "d": "2026-12-03",
-     "c": 15820
-    },
-    {
-     "d": "2026-12-04",
-     "c": 14350
-    },
-    {
-     "d": "2026-12-07",
-     "c": 14180
-    },
-    {
-     "d": "2026-12-08",
-     "c": 17380
-    },
-    {
-     "d": "2026-12-09",
-     "c": 20550
+     "d": "2026-12-10",
+     "c": 1687
     }
    ]
   },
@@ -13723,24 +15132,20 @@
    "act_date": "2026-12-03",
    "design_date": "2026-12-04",
    "free_date": null,
-   "ref_price": 16100.0,
+   "ref_price": 17310.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 15830,
-    "r3": 0.28594638505280257,
-    "r5": 0.4083629893238434,
-    "r15": 0.928136419001218,
+    "date": "2026-12-10",
+    "close": 17310,
+    "r3": 0.2765486725663717,
+    "r5": 0.2774907749077491,
+    "r15": 0.9233333333333333,
     "high15": true
    },
    "window": {
-    "used_sessions": 4,
-    "left_sessions": 6
+    "used_sessions": 5,
+    "left_sessions": 5
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 16260
-    },
     {
      "d": "2026-10-08",
      "c": 15910
@@ -13915,7 +15320,11 @@
     },
     {
      "d": "2026-12-09",
-     "c": 15830
+     "c": 15820
+    },
+    {
+     "d": "2026-12-10",
+     "c": 17310
     }
    ]
   },
@@ -13928,24 +15337,20 @@
    "act_date": "2026-12-02",
    "design_date": "2026-12-03",
    "free_date": null,
-   "ref_price": 1416.0,
+   "ref_price": 1552.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 1449,
-    "r3": -0.049212598425196874,
-    "r5": -0.18595505617977526,
-    "r15": 0.05921052631578938,
+    "date": "2026-12-10",
+    "close": 1588,
+    "r3": 0.15490909090909089,
+    "r5": -0.058684054534676955,
+    "r15": 0.28271405492730217,
     "high15": false
    },
    "window": {
-    "used_sessions": 5,
-    "left_sessions": 5
+    "used_sessions": 6,
+    "left_sessions": 4
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 2365
-    },
     {
      "d": "2026-10-08",
      "c": 2350
@@ -14121,6 +15526,10 @@
     {
      "d": "2026-12-09",
      "c": 1449
+    },
+    {
+     "d": "2026-12-10",
+     "c": 1588
     }
    ]
   },
@@ -14133,24 +15542,20 @@
    "act_date": "2026-12-02",
    "design_date": "2026-12-03",
    "free_date": null,
-   "ref_price": 10660.0,
+   "ref_price": 9910.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 10640,
-    "r3": -0.05590062111801242,
-    "r5": -0.2222222222222222,
-    "r15": 0.36585365853658547,
+    "date": "2026-12-10",
+    "close": 9920,
+    "r3": -0.11822222222222223,
+    "r5": -0.24042879019908114,
+    "r15": 0.2216748768472907,
     "high15": false
    },
    "window": {
-    "used_sessions": 5,
-    "left_sessions": 5
+    "used_sessions": 6,
+    "left_sessions": 4
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 11090
-    },
     {
      "d": "2026-10-08",
      "c": 10650
@@ -14326,6 +15731,10 @@
     {
      "d": "2026-12-09",
      "c": 10640
+    },
+    {
+     "d": "2026-12-10",
+     "c": 9920
     }
    ]
   },
@@ -14338,24 +15747,20 @@
    "act_date": "2026-12-02",
    "design_date": "2026-12-03",
    "free_date": null,
-   "ref_price": 39600.0,
+   "ref_price": 39350.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 39650,
-    "r3": -0.01856435643564358,
-    "r5": 0.036601307189542576,
-    "r15": 0.5398058252427185,
+    "date": "2026-12-10",
+    "close": 39500,
+    "r3": -0.037758830694275325,
+    "r5": 0.06182795698924726,
+    "r15": 0.5163147792706333,
     "high15": false
    },
    "window": {
-    "used_sessions": 5,
-    "left_sessions": 5
+    "used_sessions": 6,
+    "left_sessions": 4
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 29250
-    },
     {
      "d": "2026-10-08",
      "c": 37200
@@ -14531,6 +15936,10 @@
     {
      "d": "2026-12-09",
      "c": 39650
+    },
+    {
+     "d": "2026-12-10",
+     "c": 39500
     }
    ]
   },
@@ -14543,24 +15952,20 @@
    "act_date": "2026-12-02",
    "design_date": "2026-12-03",
    "free_date": null,
-   "ref_price": 21950.0,
+   "ref_price": 22600.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 21900,
-    "r3": -0.10612244897959189,
-    "r5": -0.10061601642710472,
-    "r15": 0.24857468643101477,
+    "date": "2026-12-10",
+    "close": 22800,
+    "r3": 0.04587155963302747,
+    "r5": -0.10059171597633132,
+    "r15": 0.34513274336283195,
     "high15": false
    },
    "window": {
-    "used_sessions": 5,
-    "left_sessions": 5
+    "used_sessions": 6,
+    "left_sessions": 4
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 22650
-    },
     {
      "d": "2026-10-08",
      "c": 20350
@@ -14736,6 +16141,10 @@
     {
      "d": "2026-12-09",
      "c": 21900
+    },
+    {
+     "d": "2026-12-10",
+     "c": 22800
     }
    ]
   },
@@ -14748,24 +16157,20 @@
    "act_date": "2026-12-02",
    "design_date": "2026-12-03",
    "free_date": null,
-   "ref_price": 35800.0,
+   "ref_price": 35650.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 35500,
-    "r3": -0.11360799001248445,
-    "r5": -0.03794037940379402,
-    "r15": 0.3003663003663004,
+    "date": "2026-12-10",
+    "close": 35850,
+    "r3": -0.019151846785225746,
+    "r5": -0.0760309278350515,
+    "r15": 0.2690265486725665,
     "high15": false
    },
    "window": {
-    "used_sessions": 5,
-    "left_sessions": 5
+    "used_sessions": 6,
+    "left_sessions": 4
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 40700
-    },
     {
      "d": "2026-10-08",
      "c": 40900
@@ -14941,6 +16346,10 @@
     {
      "d": "2026-12-09",
      "c": 35500
+    },
+    {
+     "d": "2026-12-10",
+     "c": 35850
     }
    ]
   },
@@ -14953,24 +16362,20 @@
    "act_date": "2026-12-02",
    "design_date": "2026-12-03",
    "free_date": null,
-   "ref_price": 1295.0,
+   "ref_price": 1300.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 1295,
-    "r3": -0.07433881343817017,
-    "r5": -0.1343582887700535,
-    "r15": 0.6928104575163399,
+    "date": "2026-12-10",
+    "close": 1300,
+    "r3": -0.06474820143884896,
+    "r5": -0.0714285714285714,
+    "r15": 0.5240328253223916,
     "high15": false
    },
    "window": {
-    "used_sessions": 5,
-    "left_sessions": 5
+    "used_sessions": 6,
+    "left_sessions": 4
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 1617
-    },
     {
      "d": "2026-10-08",
      "c": 1699
@@ -15146,6 +16551,10 @@
     {
      "d": "2026-12-09",
      "c": 1295
+    },
+    {
+     "d": "2026-12-10",
+     "c": 1300
     }
    ]
   },
@@ -15158,24 +16567,20 @@
    "act_date": "2026-12-02",
    "design_date": "2026-12-03",
    "free_date": null,
-   "ref_price": 966.0,
+   "ref_price": 948.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 966,
-    "r3": 0.08539325842696632,
-    "r5": -0.0435643564356436,
-    "r15": 0.33795013850415523,
+    "date": "2026-12-10",
+    "close": 948,
+    "r3": 0.25231175693527086,
+    "r5": -0.0010537407797681642,
+    "r15": 0.34468085106382973,
     "high15": false
    },
    "window": {
-    "used_sessions": 5,
-    "left_sessions": 5
+    "used_sessions": 6,
+    "left_sessions": 4
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 704
-    },
     {
      "d": "2026-10-08",
      "c": 788
@@ -15351,6 +16756,10 @@
     {
      "d": "2026-12-09",
      "c": 966
+    },
+    {
+     "d": "2026-12-10",
+     "c": 948
     }
    ]
   },
@@ -15363,24 +16772,20 @@
    "act_date": "2026-12-01",
    "design_date": "2026-12-02",
    "free_date": null,
-   "ref_price": 1782.0,
+   "ref_price": 1797.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 1774,
-    "r3": -0.07844155844155842,
-    "r5": -0.08697889861039632,
-    "r15": 0.28643944887599715,
+    "date": "2026-12-10",
+    "close": 1757,
+    "r3": -0.018435754189944142,
+    "r5": -0.08727272727272728,
+    "r15": 0.33409263477600604,
     "high15": false
    },
    "window": {
-    "used_sessions": 6,
-    "left_sessions": 4
+    "used_sessions": 7,
+    "left_sessions": 3
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 2175
-    },
     {
      "d": "2026-10-08",
      "c": 2155
@@ -15556,6 +16961,10 @@
     {
      "d": "2026-12-09",
      "c": 1774
+    },
+    {
+     "d": "2026-12-10",
+     "c": 1757
     }
    ]
   },
@@ -15570,22 +16979,18 @@
    "free_date": null,
    "ref_price": 3425.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 3405,
-    "r3": 0.12376237623762387,
-    "r5": 0.19055944055944063,
-    "r15": 0.12006578947368429,
+    "date": "2026-12-10",
+    "close": 3435,
+    "r3": 0.02844311377245501,
+    "r5": 0.14691151919866452,
+    "r15": 0.3288201160541586,
     "high15": false
    },
    "window": {
-    "used_sessions": 6,
-    "left_sessions": 4
+    "used_sessions": 7,
+    "left_sessions": 3
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 3810
-    },
     {
      "d": "2026-10-08",
      "c": 3855
@@ -15761,6 +17166,10 @@
     {
      "d": "2026-12-09",
      "c": 3405
+    },
+    {
+     "d": "2026-12-10",
+     "c": 3435
     }
    ]
   },
@@ -15773,24 +17182,20 @@
    "act_date": "2026-12-01",
    "design_date": "2026-12-02",
    "free_date": null,
-   "ref_price": 10350.0,
+   "ref_price": 10330.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 10320,
-    "r3": -0.03821062441752099,
-    "r5": -0.10104529616724733,
-    "r15": 0.29323308270676685,
+    "date": "2026-12-10",
+    "close": 10300,
+    "r3": -0.040074557315936676,
+    "r5": -0.10745233968804158,
+    "r15": 0.2203791469194314,
     "high15": false
    },
    "window": {
-    "used_sessions": 6,
-    "left_sessions": 4
+    "used_sessions": 7,
+    "left_sessions": 3
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 28300
-    },
     {
      "d": "2026-10-08",
      "c": 28650
@@ -15966,6 +17371,10 @@
     {
      "d": "2026-12-09",
      "c": 10320
+    },
+    {
+     "d": "2026-12-10",
+     "c": 10300
     }
    ]
   },
@@ -15978,24 +17387,20 @@
    "act_date": "2026-12-01",
    "design_date": "2026-12-02",
    "free_date": null,
-   "ref_price": 2790.0,
+   "ref_price": 2870.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 2790,
-    "r3": 0.05084745762711873,
-    "r5": 0.0,
-    "r15": 0.39569784892446225,
+    "date": "2026-12-10",
+    "close": 2870,
+    "r3": 0.09541984732824438,
+    "r5": 0.03423423423423433,
+    "r15": 0.4620478858889454,
     "high15": false
    },
    "window": {
-    "used_sessions": 6,
-    "left_sessions": 4
+    "used_sessions": 7,
+    "left_sessions": 3
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 3735
-    },
     {
      "d": "2026-10-08",
      "c": 3550
@@ -16171,6 +17576,10 @@
     {
      "d": "2026-12-09",
      "c": 2790
+    },
+    {
+     "d": "2026-12-10",
+     "c": 2870
     }
    ]
   },
@@ -16183,24 +17592,20 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": 17230.0,
+   "ref_price": 18010.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 16910,
-    "r3": 0.044471896232242125,
-    "r5": 0.02298850574712641,
-    "r15": 0.6742574257425742,
-    "high15": false
+    "date": "2026-12-10",
+    "close": 18000,
+    "r3": 0.19047619047619047,
+    "r5": 0.03626943005181338,
+    "r15": 0.7857142857142858,
+    "high15": true
    },
    "window": {
-    "used_sessions": 7,
-    "left_sessions": 3
+    "used_sessions": 8,
+    "left_sessions": 2
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 11490
-    },
     {
      "d": "2026-10-08",
      "c": 11340
@@ -16376,6 +17781,10 @@
     {
      "d": "2026-12-09",
      "c": 16910
+    },
+    {
+     "d": "2026-12-10",
+     "c": 18000
     }
    ]
   },
@@ -16388,24 +17797,20 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": 41050.0,
+   "ref_price": 43000.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 40300,
-    "r3": -0.07674684994272618,
-    "r5": -0.0964125560538116,
-    "r15": 0.22306525037936265,
+    "date": "2026-12-10",
+    "close": 42850,
+    "r3": -0.022805017103762815,
+    "r5": -0.10449320794148376,
+    "r15": 0.2510948905109489,
     "high15": false
    },
    "window": {
-    "used_sessions": 7,
-    "left_sessions": 3
+    "used_sessions": 8,
+    "left_sessions": 2
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 33200
-    },
     {
      "d": "2026-10-08",
      "c": 32900
@@ -16581,6 +17986,10 @@
     {
      "d": "2026-12-09",
      "c": 40300
+    },
+    {
+     "d": "2026-12-10",
+     "c": 42850
     }
    ]
   },
@@ -16593,24 +18002,20 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": 6480.0,
+   "ref_price": 6200.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 6450,
-    "r3": -0.028614457831325324,
-    "r5": -0.03874813710879288,
-    "r15": 0.43492769744160187,
+    "date": "2026-12-10",
+    "close": 6340,
+    "r3": -0.029096477794793296,
+    "r5": -0.06074074074074076,
+    "r15": 0.3995584988962473,
     "high15": false
    },
    "window": {
-    "used_sessions": 7,
-    "left_sessions": 3
+    "used_sessions": 8,
+    "left_sessions": 2
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 7640
-    },
     {
      "d": "2026-10-08",
      "c": 7700
@@ -16786,6 +18191,10 @@
     {
      "d": "2026-12-09",
      "c": 6450
+    },
+    {
+     "d": "2026-12-10",
+     "c": 6340
     }
    ]
   },
@@ -16798,24 +18207,20 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": 23800.0,
+   "ref_price": 25300.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 24200,
-    "r3": 0.11520737327188946,
-    "r5": 0.11009174311926606,
-    "r15": 0.6263440860215055,
+    "date": "2026-12-10",
+    "close": 25500,
+    "r3": 0.16972477064220182,
+    "r5": 0.10151187904967607,
+    "r15": 0.6954787234042554,
     "high15": true
    },
    "window": {
-    "used_sessions": 7,
-    "left_sessions": 3
+    "used_sessions": 8,
+    "left_sessions": 2
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 33700
-    },
     {
      "d": "2026-10-08",
      "c": 31100
@@ -16991,6 +18396,10 @@
     {
      "d": "2026-12-09",
      "c": 24200
+    },
+    {
+     "d": "2026-12-10",
+     "c": 25500
     }
    ]
   },
@@ -17005,22 +18414,18 @@
    "free_date": null,
    "ref_price": 1167.0,
    "latest": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "close": 1167,
-    "r3": -0.019327731092437017,
-    "r5": -0.015189873417721489,
-    "r15": 0.41798298906439846,
+    "r3": -0.002564102564102555,
+    "r5": -0.0347394540942928,
+    "r15": 0.423170731707317,
     "high15": false
    },
    "window": {
-    "used_sessions": 7,
-    "left_sessions": 3
+    "used_sessions": 8,
+    "left_sessions": 2
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 1100
-    },
     {
      "d": "2026-10-08",
      "c": 1103
@@ -17196,6 +18601,10 @@
     {
      "d": "2026-12-09",
      "c": 1167
+    },
+    {
+     "d": "2026-12-10",
+     "c": 1167
     }
    ]
   },
@@ -17208,24 +18617,20 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": 171400.0,
+   "ref_price": 174200.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 171100,
-    "r3": 0.12788398154251812,
-    "r5": 0.20408163265306123,
-    "r15": 0.6611650485436893,
+    "date": "2026-12-10",
+    "close": 175000,
+    "r3": 0.09717868338557989,
+    "r5": 0.1013215859030836,
+    "r15": 0.6084558823529411,
     "high15": false
    },
    "window": {
-    "used_sessions": 7,
-    "left_sessions": 3
+    "used_sessions": 8,
+    "left_sessions": 2
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 145300
-    },
     {
      "d": "2026-10-08",
      "c": 137800
@@ -17401,6 +18806,10 @@
     {
      "d": "2026-12-09",
      "c": 171100
+    },
+    {
+     "d": "2026-12-10",
+     "c": 175000
     }
    ]
   },
@@ -17413,24 +18822,20 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": 4750.0,
+   "ref_price": 5110.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 4850,
-    "r3": 0.04077253218884125,
-    "r5": 0.01041666666666674,
-    "r15": 0.4078374455732947,
-    "high15": false
+    "date": "2026-12-10",
+    "close": 5070,
+    "r3": 0.06512605042016806,
+    "r5": 0.003960396039603964,
+    "r15": 0.4653179190751444,
+    "high15": true
    },
    "window": {
-    "used_sessions": 7,
-    "left_sessions": 3
+    "used_sessions": 8,
+    "left_sessions": 2
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 4905
-    },
     {
      "d": "2026-10-08",
      "c": 4900
@@ -17606,6 +19011,10 @@
     {
      "d": "2026-12-09",
      "c": 4850
+    },
+    {
+     "d": "2026-12-10",
+     "c": 5070
     }
    ]
   },
@@ -17618,24 +19027,20 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": 10260.0,
+   "ref_price": 9950.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 10100,
-    "r3": 0.09902067464635467,
-    "r5": 0.11479028697571736,
-    "r15": 0.4165497896213184,
+    "date": "2026-12-10",
+    "close": 9850,
+    "r3": 0.037934668071654354,
+    "r5": 0.028183716075156573,
+    "r15": 0.3892806770098731,
     "high15": false
    },
    "window": {
-    "used_sessions": 7,
-    "left_sessions": 3
+    "used_sessions": 8,
+    "left_sessions": 2
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 8870
-    },
     {
      "d": "2026-10-08",
      "c": 8450
@@ -17811,6 +19216,10 @@
     {
      "d": "2026-12-09",
      "c": 10100
+    },
+    {
+     "d": "2026-12-10",
+     "c": 9850
     }
    ]
   },
@@ -17823,24 +19232,20 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": 58600.0,
+   "ref_price": 70800.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 59100,
-    "r3": 0.09040590405904059,
-    "r5": -0.02796052631578949,
-    "r15": 0.34624145785877003,
-    "high15": false
+    "date": "2026-12-10",
+    "close": 69900,
+    "r3": 0.2306338028169015,
+    "r5": 0.13843648208469062,
+    "r15": 0.6255813953488372,
+    "high15": true
    },
    "window": {
-    "used_sessions": 7,
-    "left_sessions": 3
+    "used_sessions": 8,
+    "left_sessions": 2
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 54400
-    },
     {
      "d": "2026-10-08",
      "c": 53200
@@ -18016,6 +19421,10 @@
     {
      "d": "2026-12-09",
      "c": 59100
+    },
+    {
+     "d": "2026-12-10",
+     "c": 69900
     }
    ]
   },
@@ -18028,24 +19437,20 @@
    "act_date": "2026-11-30",
    "design_date": "2026-12-01",
    "free_date": null,
-   "ref_price": 23900.0,
+   "ref_price": 27300.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 24000,
-    "r3": 0.13475177304964547,
-    "r5": 0.05726872246696035,
-    "r15": 0.5696533682145193,
-    "high15": false
+    "date": "2026-12-10",
+    "close": 27050,
+    "r3": 0.3067632850241546,
+    "r5": 0.14376321353065546,
+    "r15": 0.7760998030203545,
+    "high15": true
    },
    "window": {
-    "used_sessions": 7,
-    "left_sessions": 3
+    "used_sessions": 8,
+    "left_sessions": 2
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 18250
-    },
     {
      "d": "2026-10-08",
      "c": 17620
@@ -18221,6 +19626,10 @@
     {
      "d": "2026-12-09",
      "c": 24000
+    },
+    {
+     "d": "2026-12-10",
+     "c": 27050
     }
    ]
   },
@@ -18233,24 +19642,20 @@
    "act_date": "2026-11-27",
    "design_date": "2026-11-30",
    "free_date": null,
-   "ref_price": 9140.0,
+   "ref_price": 10320.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 9110,
-    "r3": 0.015607580824972045,
-    "r5": 0.03522727272727266,
-    "r15": 0.5310924369747898,
-    "high15": false
+    "date": "2026-12-10",
+    "close": 10520,
+    "r3": 0.16888888888888887,
+    "r5": 0.14347826086956528,
+    "r15": 0.7860780984719864,
+    "high15": true
    },
    "window": {
-    "used_sessions": 8,
-    "left_sessions": 2
+    "used_sessions": 9,
+    "left_sessions": 1
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 10930
-    },
     {
      "d": "2026-10-08",
      "c": 9810
@@ -18426,6 +19831,10 @@
     {
      "d": "2026-12-09",
      "c": 9110
+    },
+    {
+     "d": "2026-12-10",
+     "c": 10520
     }
    ]
   },
@@ -18438,24 +19847,20 @@
    "act_date": "2026-11-27",
    "design_date": "2026-11-30",
    "free_date": null,
-   "ref_price": 17520.0,
+   "ref_price": 18870.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 17420,
-    "r3": -0.12241813602015117,
-    "r5": -0.07684154742978277,
-    "r15": 0.14304461942257207,
+    "date": "2026-12-10",
+    "close": 19530,
+    "r3": 0.06779661016949157,
+    "r5": -0.10821917808219184,
+    "r15": 0.3792372881355932,
     "high15": false
    },
    "window": {
-    "used_sessions": 8,
-    "left_sessions": 2
+    "used_sessions": 9,
+    "left_sessions": 1
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 16770
-    },
     {
      "d": "2026-10-08",
      "c": 16990
@@ -18631,6 +20036,10 @@
     {
      "d": "2026-12-09",
      "c": 17420
+    },
+    {
+     "d": "2026-12-10",
+     "c": 19530
     }
    ]
   },
@@ -18643,24 +20052,20 @@
    "act_date": "2026-11-27",
    "design_date": "2026-11-30",
    "free_date": null,
-   "ref_price": 65200.0,
+   "ref_price": 65300.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 65000,
-    "r3": 0.07794361525704807,
-    "r5": 0.050080775444264924,
-    "r15": 0.4130434782608696,
+    "date": "2026-12-10",
+    "close": 65800,
+    "r3": 0.024922118380062308,
+    "r5": -0.0060422960725075026,
+    "r15": 0.40748663101604277,
     "high15": false
    },
    "window": {
-    "used_sessions": 8,
-    "left_sessions": 2
+    "used_sessions": 9,
+    "left_sessions": 1
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 70000
-    },
     {
      "d": "2026-10-08",
      "c": 74300
@@ -18836,6 +20241,10 @@
     {
      "d": "2026-12-09",
      "c": 65000
+    },
+    {
+     "d": "2026-12-10",
+     "c": 65800
     }
    ]
   },
@@ -18848,24 +20257,20 @@
    "act_date": "2026-11-27",
    "design_date": "2026-11-30",
    "free_date": null,
-   "ref_price": 6180.0,
+   "ref_price": 6240.0,
    "latest": {
-    "date": "2026-12-09",
-    "close": 6240,
-    "r3": 0.02970297029702973,
-    "r5": 0.009708737864077666,
-    "r15": 0.6442687747035574,
+    "date": "2026-12-10",
+    "close": 6280,
+    "r3": 0.09217391304347822,
+    "r5": -0.047040971168436974,
+    "r15": 0.6227390180878554,
     "high15": false
    },
    "window": {
-    "used_sessions": 8,
-    "left_sessions": 2
+    "used_sessions": 9,
+    "left_sessions": 1
    },
    "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 7040
-    },
     {
      "d": "2026-10-08",
      "c": 6480
@@ -19041,217 +20446,16 @@
     {
      "d": "2026-12-09",
      "c": 6240
-    }
-   ]
-  },
-  {
-   "tier": "caution",
-   "code": "406820",
-   "name": "뷰티스킨",
-   "market": "코스닥",
-   "reason": "투자경고 지정예고",
-   "act_date": "2026-11-25",
-   "design_date": "2026-11-26",
-   "free_date": null,
-   "ref_price": 2080.0,
-   "latest": {
-    "date": "2026-12-09",
-    "close": 2065,
-    "r3": -0.03953488372093028,
-    "r5": -0.15885947046843174,
-    "r15": 0.22479240806642942,
-    "high15": false
-   },
-   "window": {
-    "used_sessions": 10,
-    "left_sessions": 0
-   },
-   "spark": [
-    {
-     "d": "2026-10-07",
-     "c": 2630
     },
     {
-     "d": "2026-10-08",
-     "c": 2385
-    },
-    {
-     "d": "2026-10-12",
-     "c": 2430
-    },
-    {
-     "d": "2026-10-13",
-     "c": 2370
-    },
-    {
-     "d": "2026-10-14",
-     "c": 2335
-    },
-    {
-     "d": "2026-10-15",
-     "c": 2210
-    },
-    {
-     "d": "2026-10-16",
-     "c": 2305
-    },
-    {
-     "d": "2026-10-19",
-     "c": 2310
-    },
-    {
-     "d": "2026-10-20",
-     "c": 2180
-    },
-    {
-     "d": "2026-10-21",
-     "c": 2145
-    },
-    {
-     "d": "2026-10-22",
-     "c": 2005
-    },
-    {
-     "d": "2026-10-23",
-     "c": 1951
-    },
-    {
-     "d": "2026-10-26",
-     "c": 1903
-    },
-    {
-     "d": "2026-10-27",
-     "c": 1901
-    },
-    {
-     "d": "2026-10-28",
-     "c": 1928
-    },
-    {
-     "d": "2026-10-29",
-     "c": 1819
-    },
-    {
-     "d": "2026-10-30",
-     "c": 1763
-    },
-    {
-     "d": "2026-11-02",
-     "c": 1824
-    },
-    {
-     "d": "2026-11-03",
-     "c": 1777
-    },
-    {
-     "d": "2026-11-04",
-     "c": 1743
-    },
-    {
-     "d": "2026-11-05",
-     "c": 1722
-    },
-    {
-     "d": "2026-11-06",
-     "c": 1640
-    },
-    {
-     "d": "2026-11-09",
-     "c": 1584
-    },
-    {
-     "d": "2026-11-10",
-     "c": 1639
-    },
-    {
-     "d": "2026-11-11",
-     "c": 1714
-    },
-    {
-     "d": "2026-11-12",
-     "c": 1706
-    },
-    {
-     "d": "2026-11-13",
-     "c": 1688
-    },
-    {
-     "d": "2026-11-16",
-     "c": 1625
-    },
-    {
-     "d": "2026-11-17",
-     "c": 1545
-    },
-    {
-     "d": "2026-11-18",
-     "c": 1686
-    },
-    {
-     "d": "2026-11-19",
-     "c": 2005
-    },
-    {
-     "d": "2026-11-20",
-     "c": 1896
-    },
-    {
-     "d": "2026-11-23",
-     "c": 1950
-    },
-    {
-     "d": "2026-11-24",
-     "c": 2025
-    },
-    {
-     "d": "2026-11-25",
-     "c": 2435
-    },
-    {
-     "d": "2026-11-26",
-     "c": 2325
-    },
-    {
-     "d": "2026-11-27",
-     "c": 2255
-    },
-    {
-     "d": "2026-11-30",
-     "c": 2295
-    },
-    {
-     "d": "2026-12-01",
-     "c": 2270
-    },
-    {
-     "d": "2026-12-02",
-     "c": 2455
-    },
-    {
-     "d": "2026-12-03",
-     "c": 2270
-    },
-    {
-     "d": "2026-12-04",
-     "c": 2150
-    },
-    {
-     "d": "2026-12-07",
-     "c": 2175
-    },
-    {
-     "d": "2026-12-08",
-     "c": 2185
-    },
-    {
-     "d": "2026-12-09",
-     "c": 2065
+     "d": "2026-12-10",
+     "c": 6280
     }
    ]
   }
  ],
  "caution": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "rows": [
    {
     "reasons": [
@@ -19260,21 +20464,9 @@
     "code": "446440",
     "name": "에피바이오텍",
     "market": "코넥스",
-    "ref_price": 9500.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
-    "kind": "주권"
-   },
-   {
-    "reasons": [
-     "소수지점/계좌"
-    ],
-    "code": "122830",
-    "name": "원포유",
-    "market": "코넥스",
-    "ref_price": 2485.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
+    "ref_price": 9200.0,
+    "act_date": "2026-12-10",
+    "design_date": "2026-12-11",
     "kind": "주권"
    },
    {
@@ -19282,133 +20474,122 @@
      "매매관여과다종목",
      "소수지점/계좌"
     ],
-    "code": "297890",
-    "name": "HB솔루션",
-    "market": "코스닥",
-    "ref_price": 1722.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
+    "code": "122830",
+    "name": "원포유",
+    "market": "코넥스",
+    "ref_price": 2500.0,
+    "act_date": "2026-12-10",
+    "design_date": "2026-12-11",
+    "kind": "주권"
+   },
+   {
+    "reasons": [
+     "투자경고 지정예고"
+    ],
+    "code": "217880",
+    "name": "틸론",
+    "market": "코넥스",
+    "ref_price": 1432.0,
+    "act_date": "2026-12-10",
+    "design_date": "2026-12-11",
     "kind": "주권"
    },
    {
     "reasons": [
      "소수지점/계좌"
     ],
-    "code": "160550",
-    "name": "NEW",
+    "code": "083790",
+    "name": "CG인바이츠",
     "market": "코스닥",
-    "ref_price": 1260.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
+    "ref_price": 325.0,
+    "act_date": "2026-12-10",
+    "design_date": "2026-12-11",
     "kind": "주권"
    },
    {
     "reasons": [
+     "매매관여과다종목"
+    ],
+    "code": "123010",
+    "name": "MSDI",
+    "market": "코스닥",
+    "ref_price": 3185.0,
+    "act_date": "2026-12-10",
+    "design_date": "2026-12-11",
+    "kind": "주권"
+   },
+   {
+    "reasons": [
+     "투자경고 지정예고"
+    ],
+    "code": "438700",
+    "name": "버넥트",
+    "market": "코스닥",
+    "ref_price": 1626.0,
+    "act_date": "2026-12-10",
+    "design_date": "2026-12-11",
+    "kind": "주권"
+   },
+   {
+    "reasons": [
+     "투자경고 지정예고"
+    ],
+    "code": "065170",
+    "name": "비엘팜텍",
+    "market": "코스닥",
+    "ref_price": 1783.0,
+    "act_date": "2026-12-10",
+    "design_date": "2026-12-11",
+    "kind": "주권"
+   },
+   {
+    "reasons": [
+     "종가급변"
+    ],
+    "code": "252500",
+    "name": "세화피앤씨",
+    "market": "코스닥",
+    "ref_price": 2410.0,
+    "act_date": "2026-12-10",
+    "design_date": "2026-12-11",
+    "kind": "주권"
+   },
+   {
+    "reasons": [
+     "매매관여과다종목",
      "소수지점/계좌"
     ],
-    "code": "019550",
-    "name": "SBI인베스트먼트",
+    "code": "260930",
+    "name": "씨티케이",
     "market": "코스닥",
-    "ref_price": 589.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
-    "kind": "주권"
-   },
-   {
-    "reasons": [
-     "소수지점/계좌"
-    ],
-    "code": "187790",
-    "name": "나노",
-    "market": "코스닥",
-    "ref_price": 1923.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
-    "kind": "주권"
-   },
-   {
-    "reasons": [
-     "소수지점/계좌"
-    ],
-    "code": "069140",
-    "name": "누리플랜",
-    "market": "코스닥",
-    "ref_price": 1952.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
-    "kind": "주권"
-   },
-   {
-    "reasons": [
-     "투자경고 지정해제"
-    ],
-    "code": "010170",
-    "name": "대한광통신",
-    "market": "코스닥",
-    "ref_price": 15370.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
+    "ref_price": 2650.0,
+    "act_date": "2026-12-10",
+    "design_date": "2026-12-11",
     "kind": "주권"
    },
    {
     "reasons": [
      "소수계좌 매수관여 과다"
     ],
-    "code": "457600",
-    "name": "벡트로보틱스",
+    "code": "0015N0",
+    "name": "아로마티카",
     "market": "코스닥",
-    "ref_price": 2640.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
+    "ref_price": 10320.0,
+    "act_date": "2026-12-10",
+    "design_date": "2026-12-11",
     "kind": "주권"
    },
    {
     "reasons": [
-     "소수지점/계좌",
-     "매매관여과다종목"
+     "소수계좌 매수관여 과다",
+     "투자경고 지정예고"
     ],
-    "code": "099390",
-    "name": "브레인즈컴퍼니",
+    "code": "010280",
+    "name": "아이티센엔텍",
     "market": "코스닥",
-    "ref_price": 3855.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
-    "kind": "주권"
-   },
-   {
-    "reasons": [
-     "소수지점/계좌"
-    ],
-    "code": "094840",
-    "name": "슈프리마에이치큐",
-    "market": "코스닥",
-    "ref_price": 14000.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
-    "kind": "주권"
-   },
-   {
-    "reasons": [
-     "소수지점/계좌"
-    ],
-    "code": "408900",
-    "name": "스튜디오미르",
-    "market": "코스닥",
-    "ref_price": 848.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
-    "kind": "주권"
-   },
-   {
-    "reasons": [
-     "소수지점/계좌"
-    ],
-    "code": "067390",
-    "name": "아스트",
-    "market": "코스닥",
-    "ref_price": 4720.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
+    "ref_price": 10820.0,
+    "act_date": "2026-12-10",
+    "design_date": "2026-12-11",
     "kind": "주권"
    },
    {
@@ -19418,59 +20599,33 @@
     "code": "069920",
     "name": "엑시온그룹",
     "market": "코스닥",
-    "ref_price": 1399.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
+    "ref_price": 1350.0,
+    "act_date": "2026-12-10",
+    "design_date": "2026-12-11",
     "kind": "주권"
    },
    {
     "reasons": [
-     "소수지점/계좌",
-     "매매관여과다종목"
+     "투자경고 지정예고"
     ],
-    "code": "309930",
-    "name": "온길 넥스트",
+    "code": "239340",
+    "name": "이스트에이드",
     "market": "코스닥",
-    "ref_price": 1040.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
+    "ref_price": 2500.0,
+    "act_date": "2026-12-10",
+    "design_date": "2026-12-11",
     "kind": "주권"
    },
    {
     "reasons": [
-     "매매관여과다종목"
+     "투자경고 지정예고"
     ],
-    "code": "338840",
-    "name": "와이바이오로직스",
+    "code": "289220",
+    "name": "자이언트스텝",
     "market": "코스닥",
-    "ref_price": 11750.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
-    "kind": "주권"
-   },
-   {
-    "reasons": [
-     "소수지점/계좌",
-     "매매관여과다종목"
-    ],
-    "code": "089850",
-    "name": "유비벨록스",
-    "market": "코스닥",
-    "ref_price": 4430.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
-    "kind": "주권"
-   },
-   {
-    "reasons": [
-     "단일계좌거래량"
-    ],
-    "code": "009730",
-    "name": "이렘",
-    "market": "코스닥",
-    "ref_price": 1155.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
+    "ref_price": 1994.0,
+    "act_date": "2026-12-10",
+    "design_date": "2026-12-11",
     "kind": "주권"
    },
    {
@@ -19480,58 +20635,9 @@
     "code": "170790",
     "name": "파이오링크",
     "market": "코스닥",
-    "ref_price": 19310.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
-    "kind": "주권"
-   },
-   {
-    "reasons": [
-     "투자경고 지정예고"
-    ],
-    "code": "041460",
-    "name": "한국전자인증",
-    "market": "코스닥",
-    "ref_price": 5300.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
-    "kind": "주권"
-   },
-   {
-    "reasons": [
-     "매매관여과다종목"
-    ],
-    "code": "006840",
-    "name": "AK홀딩스",
-    "market": "코스피",
-    "ref_price": 9130.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
-    "kind": "주권"
-   },
-   {
-    "reasons": [
-     "매매관여과다종목",
-     "소수지점/계좌"
-    ],
-    "code": "432320",
-    "name": "KB스타리츠",
-    "market": "코스피",
-    "ref_price": 1342.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
-    "kind": "주권"
-   },
-   {
-    "reasons": [
-     "매매관여과다종목"
-    ],
-    "code": "002380",
-    "name": "KCC",
-    "market": "코스피",
-    "ref_price": 459000.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
+    "ref_price": 19470.0,
+    "act_date": "2026-12-10",
+    "design_date": "2026-12-11",
     "kind": "주권"
    },
    {
@@ -19541,88 +20647,25 @@
     "code": "0030R0",
     "name": "대신밸류리츠",
     "market": "코스피",
-    "ref_price": 2885.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
-    "kind": "주권"
-   },
-   {
-    "reasons": [
-     "매매관여과다종목",
-     "소수지점/계좌"
-    ],
-    "code": "004690",
-    "name": "삼천리",
-    "market": "코스피",
-    "ref_price": 162100.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
-    "kind": "주권"
-   },
-   {
-    "reasons": [
-     "소수지점/계좌"
-    ],
-    "code": "004360",
-    "name": "세방",
-    "market": "코스피",
-    "ref_price": 12890.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
-    "kind": "주권"
-   },
-   {
-    "reasons": [
-     "소수지점/계좌"
-    ],
-    "code": "57MAFL",
-    "name": "한국MAFLKOSPI200콜",
-    "market": "코스피",
-    "ref_price": 15.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
-    "kind": "ELW"
-   },
-   {
-    "reasons": [
-     "매매관여과다종목"
-    ],
-    "code": "000880",
-    "name": "한화",
-    "market": "코스피",
-    "ref_price": 96100.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
-    "kind": "주권"
-   },
-   {
-    "reasons": [
-     "매매관여과다종목",
-     "소수지점/계좌"
-    ],
-    "code": "00088K",
-    "name": "한화3우B",
-    "market": "코스피",
-    "ref_price": 28750.0,
-    "act_date": "2026-12-09",
-    "design_date": "2026-12-10",
+    "ref_price": 2800.0,
+    "act_date": "2026-12-10",
+    "design_date": "2026-12-11",
     "kind": "주권"
    }
   ],
   "reason_counts": {
-   "소수지점/계좌": 19,
-   "매매관여과다종목": 11,
-   "소수계좌 매수관여 과다": 3,
-   "투자경고 지정해제": 1,
-   "단일계좌거래량": 1,
-   "투자경고 지정예고": 1
+   "투자경고 지정예고": 6,
+   "소수지점/계좌": 5,
+   "소수계좌 매수관여 과다": 4,
+   "매매관여과다종목": 3,
+   "종가급변": 1
   },
   "repeat": [
    {
     "code": "096870",
     "name": "엘디티",
     "market": "코스닥",
-    "ref_price": 1528.0,
+    "ref_price": 1551.0,
     "days": 7,
     "last_date": "2026-12-03",
     "reasons": {
@@ -19630,8 +20673,8 @@
      "매매관여과다종목": 1
     },
     "warn_threshold": true,
-    "r15": -0.37632653061224486,
-    "close": 1528,
+    "r15": -0.37960000000000005,
+    "close": 1551,
     "high15": false,
     "preannounce_ready": false
    },
@@ -19639,15 +20682,15 @@
     "code": "056730",
     "name": "CNT85",
     "market": "코스닥",
-    "ref_price": 643.0,
+    "ref_price": 618.0,
     "days": 6,
     "last_date": "2026-12-02",
     "reasons": {
      "소수지점/계좌": 6
     },
     "warn_threshold": true,
-    "r15": -0.21871202916160393,
-    "close": 643,
+    "r15": -0.2157360406091371,
+    "close": 618,
     "high15": false,
     "preannounce_ready": false
    },
@@ -19655,18 +20698,34 @@
     "code": "026910",
     "name": "광진실업",
     "market": "코스닥",
-    "ref_price": 1416.0,
-    "days": 6,
+    "ref_price": 1552.0,
+    "days": 5,
     "last_date": "2026-12-09",
     "reasons": {
-     "소수지점/계좌": 5,
-     "단일계좌거래량": 1,
+     "소수지점/계좌": 4,
      "투자경고 지정예고": 1
     },
     "warn_threshold": true,
-    "r15": 0.05921052631578938,
-    "close": 1449,
+    "r15": 0.28271405492730217,
+    "close": 1588,
     "high15": false,
+    "preannounce_ready": false
+   },
+   {
+    "code": "340360",
+    "name": "다보링크",
+    "market": "코스닥",
+    "ref_price": 373.0,
+    "days": 5,
+    "last_date": "2026-12-03",
+    "reasons": {
+     "소수지점/계좌": 3,
+     "매매관여과다종목": 2
+    },
+    "warn_threshold": true,
+    "r15": 0.5477178423236515,
+    "close": 373,
+    "high15": true,
     "preannounce_ready": false
    },
    {
@@ -19674,10 +20733,10 @@
     "name": "더코디",
     "market": "코스닥",
     "ref_price": 1699.0,
-    "days": 6,
+    "days": 5,
     "last_date": "2026-11-30",
     "reasons": {
-     "소수지점/계좌": 5,
+     "소수지점/계좌": 4,
      "매매관여과다종목": 1
     },
     "warn_threshold": true,
@@ -19690,72 +20749,38 @@
     "code": "900270",
     "name": "헝셩그룹",
     "market": "코스닥",
-    "ref_price": 1612.0,
-    "days": 6,
+    "ref_price": 1636.0,
+    "days": 5,
     "last_date": "2026-11-26",
     "reasons": {
-     "소수지점/계좌": 6
+     "소수지점/계좌": 5
     },
     "warn_threshold": true,
-    "r15": 0.16333808844507836,
-    "close": 1631,
+    "r15": 0.27364341085271326,
+    "close": 1643,
     "high15": false,
     "preannounce_ready": false
    },
    {
-    "code": "340360",
-    "name": "다보링크",
+    "code": "123010",
+    "name": "MSDI",
     "market": "코스닥",
-    "ref_price": 352.0,
-    "days": 5,
-    "last_date": "2026-12-03",
+    "ref_price": 3185.0,
+    "days": 4,
+    "last_date": "2026-12-11",
     "reasons": {
      "소수지점/계좌": 3,
-     "매매관여과다종목": 2
-    },
-    "warn_threshold": true,
-    "r15": 0.1932203389830509,
-    "close": 352,
-    "high15": false,
-    "preannounce_ready": false
-   },
-   {
-    "code": "450520",
-    "name": "인스웨이브",
-    "market": "코스닥",
-    "ref_price": 2110.0,
-    "days": 5,
-    "last_date": "2026-11-25",
-    "reasons": {
-     "소수지점/계좌": 5,
-     "투자경고 지정예고": 1
-    },
-    "warn_threshold": true,
-    "r15": 0.17191818684355997,
-    "close": 2120,
-    "high15": false,
-    "preannounce_ready": false
-   },
-   {
-    "code": "069140",
-    "name": "누리플랜",
-    "market": "코스닥",
-    "ref_price": 1952.0,
-    "days": 4,
-    "last_date": "2026-12-10",
-    "reasons": {
-     "소수지점/계좌": 4,
      "매매관여과다종목": 1
     },
     "warn_threshold": false
    },
    {
-    "code": "054090",
-    "name": "삼진엘앤디",
+    "code": "069140",
+    "name": "누리플랜",
     "market": "코스닥",
-    "ref_price": 690.0,
+    "ref_price": 1840.0,
     "days": 4,
-    "last_date": "2026-11-27",
+    "last_date": "2026-12-10",
     "reasons": {
      "소수지점/계좌": 4,
      "매매관여과다종목": 1
@@ -19766,7 +20791,7 @@
     "code": "001000",
     "name": "신라섬유",
     "market": "코스닥",
-    "ref_price": 1900.0,
+    "ref_price": 1872.0,
     "days": 4,
     "last_date": "2026-12-02",
     "reasons": {
@@ -19779,7 +20804,7 @@
     "code": "036710",
     "name": "심텍홀딩스",
     "market": "코스닥",
-    "ref_price": 7250.0,
+    "ref_price": 7460.0,
     "days": 4,
     "last_date": "2026-12-02",
     "reasons": {
@@ -19791,7 +20816,7 @@
     "code": "191410",
     "name": "육일씨엔에쓰",
     "market": "코스닥",
-    "ref_price": 2610.0,
+    "ref_price": 2845.0,
     "days": 4,
     "last_date": "2026-11-30",
     "reasons": {
@@ -19804,7 +20829,7 @@
     "code": "009730",
     "name": "이렘",
     "market": "코스닥",
-    "ref_price": 1155.0,
+    "ref_price": 1152.0,
     "days": 4,
     "last_date": "2026-12-10",
     "reasons": {
@@ -19814,10 +20839,23 @@
     "warn_threshold": false
    },
    {
+    "code": "450520",
+    "name": "인스웨이브",
+    "market": "코스닥",
+    "ref_price": 2180.0,
+    "days": 4,
+    "last_date": "2026-11-25",
+    "reasons": {
+     "소수지점/계좌": 4,
+     "투자경고 지정예고": 1
+    },
+    "warn_threshold": false
+   },
+   {
     "code": "127120",
     "name": "제이에스링크",
     "market": "코스닥",
-    "ref_price": 20100.0,
+    "ref_price": 23950.0,
     "days": 4,
     "last_date": "2026-12-04",
     "reasons": {
@@ -19831,7 +20869,7 @@
     "code": "389030",
     "name": "지니너스",
     "market": "코스닥",
-    "ref_price": 1588.0,
+    "ref_price": 1684.0,
     "days": 4,
     "last_date": "2026-12-04",
     "reasons": {
@@ -19841,23 +20879,10 @@
     "warn_threshold": false
    },
    {
-    "code": "033250",
-    "name": "체시스",
-    "market": "코스피",
-    "ref_price": 4780.0,
-    "days": 4,
-    "last_date": "2026-12-01",
-    "reasons": {
-     "소수지점/계좌": 4,
-     "매매관여과다종목": 1
-    },
-    "warn_threshold": false
-   },
-   {
     "code": "0053F0",
     "name": "티앤이코리아",
     "market": "코스닥",
-    "ref_price": 22000.0,
+    "ref_price": 21350.0,
     "days": 4,
     "last_date": "2026-12-03",
     "reasons": {
@@ -19867,10 +20892,23 @@
     "warn_threshold": false
    },
    {
+    "code": "170790",
+    "name": "파이오링크",
+    "market": "코스닥",
+    "ref_price": 19470.0,
+    "days": 4,
+    "last_date": "2026-12-11",
+    "reasons": {
+     "소수계좌 매수관여 과다": 4,
+     "투자경고 지정예고": 1
+    },
+    "warn_threshold": false
+   },
+   {
     "code": "065650",
     "name": "하이퍼코퍼레이션",
     "market": "코스닥",
-    "ref_price": 1486.0,
+    "ref_price": 1530.0,
     "days": 4,
     "last_date": "2026-12-09",
     "reasons": {
@@ -19882,7 +20920,7 @@
     "code": "353190",
     "name": "휴럼",
     "market": "코스닥",
-    "ref_price": 1243.0,
+    "ref_price": 1267.0,
     "days": 4,
     "last_date": "2026-12-01",
     "reasons": {
@@ -19892,10 +20930,22 @@
     "warn_threshold": false
    },
    {
+    "code": "083790",
+    "name": "CG인바이츠",
+    "market": "코스닥",
+    "ref_price": 325.0,
+    "days": 3,
+    "last_date": "2026-12-11",
+    "reasons": {
+     "소수지점/계좌": 3
+    },
+    "warn_threshold": false
+   },
+   {
     "code": "418620",
     "name": "E8",
     "market": "코스닥",
-    "ref_price": 1530.0,
+    "ref_price": 1492.0,
     "days": 3,
     "last_date": "2026-11-25",
     "reasons": {
@@ -19907,21 +20957,9 @@
     "code": "0099X0",
     "name": "IBKS제25호스팩",
     "market": "코스닥",
-    "ref_price": 1580.0,
+    "ref_price": 1555.0,
     "days": 3,
     "last_date": "2026-11-30",
-    "reasons": {
-     "소수지점/계좌": 3
-    },
-    "warn_threshold": false
-   },
-   {
-    "code": "123010",
-    "name": "MSDI",
-    "market": "코스닥",
-    "ref_price": 3155.0,
-    "days": 3,
-    "last_date": "2026-11-25",
     "reasons": {
      "소수지점/계좌": 3
     },
@@ -19955,10 +20993,22 @@
     "warn_threshold": false
    },
    {
+    "code": "054090",
+    "name": "삼진엘앤디",
+    "market": "코스닥",
+    "ref_price": 676.0,
+    "days": 3,
+    "last_date": "2026-11-27",
+    "reasons": {
+     "소수지점/계좌": 3
+    },
+    "warn_threshold": false
+   },
+   {
     "code": "386380",
     "name": "스카이랩스",
     "market": "코스닥",
-    "ref_price": 6300.0,
+    "ref_price": 6440.0,
     "days": 3,
     "last_date": "2026-12-09",
     "reasons": {
@@ -19970,7 +21020,7 @@
     "code": "208640",
     "name": "썸에이지",
     "market": "코스닥",
-    "ref_price": 2730.0,
+    "ref_price": 2675.0,
     "days": 3,
     "last_date": "2026-11-24",
     "reasons": {
@@ -19984,21 +21034,9 @@
     "code": "092040",
     "name": "아미코젠",
     "market": "코스닥",
-    "ref_price": 1229.0,
+    "ref_price": 1270.0,
     "days": 3,
     "last_date": "2026-12-03",
-    "reasons": {
-     "소수지점/계좌": 3
-    },
-    "warn_threshold": false
-   },
-   {
-    "code": "460470",
-    "name": "아이빔테크놀로지",
-    "market": "코스닥",
-    "ref_price": 1584.0,
-    "days": 3,
-    "last_date": "2026-11-23",
     "reasons": {
      "소수지점/계좌": 3
     },
@@ -20008,7 +21046,7 @@
     "code": "158430",
     "name": "아톤",
     "market": "코스닥",
-    "ref_price": 9170.0,
+    "ref_price": 9680.0,
     "days": 3,
     "last_date": "2026-12-08",
     "reasons": {
@@ -20020,21 +21058,9 @@
     "code": "321820",
     "name": "아티스트컴퍼니",
     "market": "코스닥",
-    "ref_price": 4255.0,
+    "ref_price": 4335.0,
     "days": 3,
     "last_date": "2026-12-09",
-    "reasons": {
-     "소수지점/계좌": 3
-    },
-    "warn_threshold": false
-   },
-   {
-    "code": "179530",
-    "name": "애드바이오텍",
-    "market": "코스닥",
-    "ref_price": 853.0,
-    "days": 3,
-    "last_date": "2026-11-23",
     "reasons": {
      "소수지점/계좌": 3
     },
@@ -20044,11 +21070,24 @@
     "code": "156100",
     "name": "엘앤케이바이오",
     "market": "코스닥",
-    "ref_price": 4870.0,
+    "ref_price": 4775.0,
     "days": 3,
     "last_date": "2026-11-30",
     "reasons": {
      "소수지점/계좌": 3
+    },
+    "warn_threshold": false
+   },
+   {
+    "code": "122830",
+    "name": "원포유",
+    "market": "코넥스",
+    "ref_price": 2500.0,
+    "days": 3,
+    "last_date": "2026-12-11",
+    "reasons": {
+     "소수지점/계좌": 3,
+     "매매관여과다종목": 1
     },
     "warn_threshold": false
    },
@@ -20068,7 +21107,7 @@
     "code": "060230",
     "name": "제이케이시냅스",
     "market": "코스닥",
-    "ref_price": 814.0,
+    "ref_price": 758.0,
     "days": 3,
     "last_date": "2026-11-26",
     "reasons": {
@@ -20080,9 +21119,22 @@
     "code": "303030",
     "name": "지니틱스",
     "market": "코스닥",
-    "ref_price": 1194.0,
+    "ref_price": 1214.0,
     "days": 3,
     "last_date": "2026-12-09",
+    "reasons": {
+     "소수지점/계좌": 3,
+     "매매관여과다종목": 1
+    },
+    "warn_threshold": false
+   },
+   {
+    "code": "033250",
+    "name": "체시스",
+    "market": "코스피",
+    "ref_price": 4780.0,
+    "days": 3,
+    "last_date": "2026-12-01",
     "reasons": {
      "소수지점/계좌": 3,
      "매매관여과다종목": 1
@@ -20093,7 +21145,7 @@
     "code": "487400",
     "name": "케이앤에스아이앤씨",
     "market": "코스닥",
-    "ref_price": 4100.0,
+    "ref_price": 4130.0,
     "days": 3,
     "last_date": "2026-12-01",
     "reasons": {
@@ -20106,7 +21158,7 @@
     "code": "115180",
     "name": "큐리언트",
     "market": "코스닥",
-    "ref_price": 20800.0,
+    "ref_price": 22400.0,
     "days": 3,
     "last_date": "2026-12-04",
     "reasons": {
@@ -20116,28 +21168,15 @@
     "warn_threshold": false
    },
    {
-    "code": "170790",
-    "name": "파이오링크",
-    "market": "코스닥",
-    "ref_price": 19310.0,
-    "days": 3,
-    "last_date": "2026-12-10",
-    "reasons": {
-     "소수계좌 매수관여 과다": 3,
-     "투자경고 지정예고": 1
-    },
-    "warn_threshold": false
-   },
-   {
     "code": "065690",
     "name": "파커스",
     "market": "코스닥",
-    "ref_price": 2595.0,
+    "ref_price": 2605.0,
     "days": 3,
     "last_date": "2026-12-09",
     "reasons": {
-     "매매관여과다종목": 3,
-     "소수지점/계좌": 3
+     "소수지점/계좌": 3,
+     "매매관여과다종목": 3
     },
     "warn_threshold": false
    }
@@ -20153,8 +21192,8 @@
    "act_date": "2026-11-24",
    "design_date": "2026-11-25",
    "free_date": "2026-12-10",
-   "ref_price": 15370.0,
-   "held_sessions": null
+   "ref_price": 16880.0,
+   "held_sessions": 11
   },
   {
    "tier": "warning",
@@ -20165,7 +21204,7 @@
    "act_date": "2026-11-19",
    "design_date": "2026-11-20",
    "free_date": "2026-12-04",
-   "ref_price": 4135.0,
+   "ref_price": 4175.0,
    "held_sessions": 10
   },
   {
@@ -20177,7 +21216,7 @@
    "act_date": "2026-11-24",
    "design_date": "2026-11-25",
    "free_date": "2026-12-03",
-   "ref_price": 2730.0,
+   "ref_price": 2675.0,
    "held_sessions": 6
   },
   {
@@ -20189,7 +21228,7 @@
    "act_date": "2026-11-16",
    "design_date": "2026-11-17",
    "free_date": "2026-12-01",
-   "ref_price": 2380.0,
+   "ref_price": 2375.0,
    "held_sessions": 10
   },
   {
@@ -20201,7 +21240,7 @@
    "act_date": "2026-11-05",
    "design_date": "2026-11-06",
    "free_date": "2026-11-30",
-   "ref_price": 82000.0,
+   "ref_price": 79000.0,
    "held_sessions": 16
   },
   {
@@ -20213,7 +21252,7 @@
    "act_date": "2026-11-09",
    "design_date": "2026-11-10",
    "free_date": "2026-11-26",
-   "ref_price": 4905.0,
+   "ref_price": 6370.0,
    "held_sessions": 12
   },
   {
@@ -20225,7 +21264,7 @@
    "act_date": "2026-11-11",
    "design_date": "2026-11-12",
    "free_date": "2026-11-26",
-   "ref_price": 63800.0,
+   "ref_price": 67400.0,
    "held_sessions": 10
   },
   {
@@ -20237,7 +21276,7 @@
    "act_date": "2026-11-11",
    "design_date": "2026-11-12",
    "free_date": "2026-11-26",
-   "ref_price": 1457.0,
+   "ref_price": 1455.0,
    "held_sessions": 10
   },
   {
@@ -20249,7 +21288,7 @@
    "act_date": "2026-11-09",
    "design_date": "2026-11-10",
    "free_date": "2026-11-24",
-   "ref_price": 2700.0,
+   "ref_price": 1410.0,
    "held_sessions": 10
   },
   {
@@ -20261,7 +21300,7 @@
    "act_date": "2026-11-09",
    "design_date": "2026-11-10",
    "free_date": "2026-11-24",
-   "ref_price": 1717.0,
+   "ref_price": 1765.0,
    "held_sessions": 10
   },
   {
@@ -20273,7 +21312,7 @@
    "act_date": "2026-11-06",
    "design_date": "2026-11-09",
    "free_date": "2026-11-23",
-   "ref_price": 2230.0,
+   "ref_price": 2065.0,
    "held_sessions": 10
   },
   {
@@ -20285,7 +21324,7 @@
    "act_date": "2026-11-04",
    "design_date": "2026-11-05",
    "free_date": "2026-11-20",
-   "ref_price": 5360.0,
+   "ref_price": 5290.0,
    "held_sessions": 11
   },
   {
@@ -20297,7 +21336,7 @@
    "act_date": "2026-10-26",
    "design_date": "2026-10-27",
    "free_date": "2026-11-10",
-   "ref_price": 2770.0,
+   "ref_price": 2480.0,
    "held_sessions": 10
   },
   {
@@ -20309,7 +21348,7 @@
    "act_date": "2026-10-23",
    "design_date": "2026-10-26",
    "free_date": "2026-11-09",
-   "ref_price": 28850.0,
+   "ref_price": 30600.0,
    "held_sessions": 10
   },
   {
@@ -20321,7 +21360,7 @@
    "act_date": "2026-10-23",
    "design_date": "2026-10-26",
    "free_date": "2026-11-09",
-   "ref_price": 3910.0,
+   "ref_price": 3960.0,
    "held_sessions": 10
   },
   {
@@ -20333,7 +21372,7 @@
    "act_date": "2026-10-13",
    "design_date": "2026-10-14",
    "free_date": "2026-11-02",
-   "ref_price": 1457.0,
+   "ref_price": 1455.0,
    "held_sessions": 13
   },
   {
@@ -20345,7 +21384,7 @@
    "act_date": "2026-10-15",
    "design_date": "2026-10-16",
    "free_date": "2026-10-30",
-   "ref_price": 1155.0,
+   "ref_price": 1152.0,
    "held_sessions": 10
   },
   {
@@ -20357,7 +21396,7 @@
    "act_date": "2026-10-15",
    "design_date": "2026-10-16",
    "free_date": "2026-10-30",
-   "ref_price": 1486.0,
+   "ref_price": 1530.0,
    "held_sessions": 10
   },
   {
@@ -20369,7 +21408,7 @@
    "act_date": "2026-10-08",
    "design_date": "2026-10-12",
    "free_date": "2026-10-29",
-   "ref_price": 3085.0,
+   "ref_price": 3055.0,
    "held_sessions": 13
   },
   {
@@ -20381,7 +21420,7 @@
    "act_date": "2026-10-13",
    "design_date": "2026-10-14",
    "free_date": "2026-10-29",
-   "ref_price": 1245.0,
+   "ref_price": 1269.0,
    "held_sessions": 11
   },
   {
@@ -20393,7 +21432,7 @@
    "act_date": "2026-10-14",
    "design_date": "2026-10-15",
    "free_date": "2026-10-29",
-   "ref_price": 211000.0,
+   "ref_price": 209500.0,
    "held_sessions": 10
   },
   {
@@ -20417,7 +21456,7 @@
    "act_date": "2026-10-13",
    "design_date": "2026-10-14",
    "free_date": "2026-10-28",
-   "ref_price": 6140.0,
+   "ref_price": 6210.0,
    "held_sessions": 10
   },
   {
@@ -20429,7 +21468,7 @@
    "act_date": "2026-10-13",
    "design_date": "2026-10-14",
    "free_date": "2026-10-28",
-   "ref_price": 57100.0,
+   "ref_price": 57900.0,
    "held_sessions": 10
   },
   {
@@ -20441,7 +21480,7 @@
    "act_date": "2026-10-12",
    "design_date": "2026-10-13",
    "free_date": "2026-10-27",
-   "ref_price": 39600.0,
+   "ref_price": 39350.0,
    "held_sessions": 10
   },
   {
@@ -20453,7 +21492,7 @@
    "act_date": "2026-10-12",
    "design_date": "2026-10-13",
    "free_date": "2026-10-27",
-   "ref_price": 1930.0,
+   "ref_price": 1934.0,
    "held_sessions": 10
   },
   {
@@ -20465,7 +21504,7 @@
    "act_date": "2026-09-29",
    "design_date": "2026-09-30",
    "free_date": "2026-10-26",
-   "ref_price": 3195.0,
+   "ref_price": 3290.0,
    "held_sessions": 16
   },
   {
@@ -20477,7 +21516,7 @@
    "act_date": "2026-10-06",
    "design_date": "2026-10-07",
    "free_date": "2026-10-22",
-   "ref_price": 25150.0,
+   "ref_price": 26300.0,
    "held_sessions": 10
   },
   {
@@ -20489,7 +21528,7 @@
    "act_date": "2026-10-06",
    "design_date": "2026-10-07",
    "free_date": "2026-10-22",
-   "ref_price": 995.0,
+   "ref_price": 1020.0,
    "held_sessions": 10
   },
   {
@@ -20501,7 +21540,7 @@
    "act_date": "2026-10-06",
    "design_date": "2026-10-07",
    "free_date": "2026-10-22",
-   "ref_price": 6840.0,
+   "ref_price": 6850.0,
    "held_sessions": 10
   },
   {
@@ -20513,7 +21552,7 @@
    "act_date": "2026-10-01",
    "design_date": "2026-10-02",
    "free_date": "2026-10-21",
-   "ref_price": 202.0,
+   "ref_price": 218.0,
    "held_sessions": 11
   },
   {
@@ -20525,7 +21564,7 @@
    "act_date": "2026-10-02",
    "design_date": "2026-10-06",
    "free_date": "2026-10-21",
-   "ref_price": 7320.0,
+   "ref_price": 7500.0,
    "held_sessions": 10
   },
   {
@@ -20537,7 +21576,7 @@
    "act_date": "2026-10-01",
    "design_date": "2026-10-02",
    "free_date": "2026-10-20",
-   "ref_price": 30800.0,
+   "ref_price": 30250.0,
    "held_sessions": 10
   },
   {
@@ -20549,7 +21588,7 @@
    "act_date": "2026-09-23",
    "design_date": "2026-09-28",
    "free_date": "2026-10-16",
-   "ref_price": 9440.0,
+   "ref_price": 9430.0,
    "held_sessions": 12
   },
   {
@@ -20561,7 +21600,7 @@
    "act_date": "2026-09-29",
    "design_date": "2026-09-30",
    "free_date": "2026-10-16",
-   "ref_price": 337000.0,
+   "ref_price": 348000.0,
    "held_sessions": 10
   },
   {
@@ -20573,7 +21612,7 @@
    "act_date": "2026-09-29",
    "design_date": "2026-09-30",
    "free_date": "2026-10-16",
-   "ref_price": 46150.0,
+   "ref_price": 44250.0,
    "held_sessions": 10
   },
   {
@@ -20585,7 +21624,7 @@
    "act_date": "2026-09-29",
    "design_date": "2026-09-30",
    "free_date": "2026-10-16",
-   "ref_price": 10460.0,
+   "ref_price": 10420.0,
    "held_sessions": 10
   },
   {
@@ -20597,7 +21636,7 @@
    "act_date": "2026-09-22",
    "design_date": "2026-09-23",
    "free_date": "2026-10-15",
-   "ref_price": 20150.0,
+   "ref_price": 20250.0,
    "held_sessions": 12
   },
   {
@@ -20609,7 +21648,7 @@
    "act_date": "2026-09-28",
    "design_date": "2026-09-29",
    "free_date": "2026-10-15",
-   "ref_price": 2845.0,
+   "ref_price": 2890.0,
    "held_sessions": 10
   },
   {
@@ -20621,19 +21660,19 @@
    "act_date": "2026-09-23",
    "design_date": "2026-09-28",
    "free_date": "2026-10-14",
-   "ref_price": 81300.0,
+   "ref_price": 82700.0,
    "held_sessions": 10
   }
  ],
  "stats": {
-  "warning": 27,
+  "warning": 30,
   "risk": 1,
-  "caution": 29,
-  "preannounce": 54,
+  "caution": 16,
+  "preannounce": 56,
   "release_confirmed": 0,
-  "upcoming_warning": 3,
+  "upcoming_warning": 2,
   "release_ready": 0,
-  "before_judge": 26,
+  "before_judge": 29,
   "halted": 3
  },
  "verify": {
@@ -20647,7 +21686,7 @@
    "8": 4,
    "9": 3,
    "10": 702,
-   "11": 97,
+   "11": 98,
    "12": 53,
    "13": 37,
    "14": 29,
@@ -20663,6 +21702,6 @@
    "27": 1,
    "100": 1
   },
-  "n": 1009
+  "n": 1010
  }
 }
